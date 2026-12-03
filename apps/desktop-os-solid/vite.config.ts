@@ -47,10 +47,34 @@ export default defineConfig(({ command }) => ({
               new URL('../../packages/core/src/undo.ts', import.meta.url),
             ),
             '@iris-ui-kit/core/grid': fileURLToPath(
-              new URL('../../packages/core/src/grid.ts', import.meta.url),
+              new URL('../../packages/core/src/grid-surface.ts', import.meta.url),
+            ),
+            '@iris-ui-kit/core/table': fileURLToPath(
+              new URL('../../packages/core/src/table.ts', import.meta.url),
+            ),
+            '@iris-ui-kit/core/form': fileURLToPath(
+              new URL('../../packages/core/src/form-surface.ts', import.meta.url),
+            ),
+            '@iris-ui-kit/core/data': fileURLToPath(
+              new URL('../../packages/core/src/data-surface.ts', import.meta.url),
+            ),
+            '@iris-ui-kit/core/admin': fileURLToPath(
+              new URL('../../packages/core/src/admin-surface.ts', import.meta.url),
+            ),
+            '@iris-ui-kit/core/viz': fileURLToPath(
+              new URL('../../packages/core/src/viz-surface.ts', import.meta.url),
+            ),
+            '@iris-ui-kit/core/io': fileURLToPath(
+              new URL('../../packages/core/src/io-surface.ts', import.meta.url),
+            ),
+            '@iris-ui-kit/core/advanced': fileURLToPath(
+              new URL('../../packages/core/src/advanced-surface.ts', import.meta.url),
             ),
             '@iris-ui-kit/core': src('core'),
             '@iris-ui-kit/tokens': src('tokens'),
+            '@iris-ui-kit/solid/table': fileURLToPath(
+              new URL('../../packages/solid/src/primitives/table/index.ts', import.meta.url),
+            ),
             '@iris-ui-kit/solid': src('solid'),
           },
         }

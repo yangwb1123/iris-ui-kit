@@ -79,7 +79,19 @@ const server = await createServer({
   configFile: false,
   root: appRoot,
   plugins: [solid({ ssr: true })],
-  resolve: { alias: { '@iris-ui-kit/solid': irisSolidSrc } },
+  resolve: {
+    alias: {
+      '@iris-ui-kit/solid/table': resolve(
+        appRoot,
+        '../../packages/solid/src/primitives/table/index.ts',
+      ),
+      '@iris-ui-kit/core/grid': resolve(appRoot, '../../packages/core/src/grid-surface.ts'),
+      '@iris-ui-kit/core/table': resolve(appRoot, '../../packages/core/src/table.ts'),
+      '@iris-ui-kit/core/advanced': resolve(appRoot, '../../packages/core/src/advanced-surface.ts'),
+      '@iris-ui-kit/core': resolve(appRoot, '../../packages/core/src/index.ts'),
+      '@iris-ui-kit/solid': irisSolidSrc,
+    },
+  },
   server: { middlewareMode: true, hmr: false },
   ssr: { noExternal: [/solid-js/, /@solidjs/, /@iris-ui-kit/] },
   optimizeDeps: { noDiscovery: true, include: [] },

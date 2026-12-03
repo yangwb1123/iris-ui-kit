@@ -1,6 +1,7 @@
 import { createEffect, createSignal, createUniqueId, onCleanup, Show, type JSX } from 'solid-js'
 import { Portal } from 'solid-js/web'
-import { getMenuSubDirection, nextEnabledIndex } from '@iris-ui-kit/core'
+import { getMenuSubDirection } from '@iris-ui-kit/core'
+import { nextEnabledIndex } from '@iris-ui-kit/core/grid'
 import { useFloating } from '../../floating/useFloating'
 import { useDirection } from '../../theme'
 import { useDismiss } from '../../floating/useDismiss'

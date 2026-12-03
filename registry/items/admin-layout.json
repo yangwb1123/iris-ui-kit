@@ -28,7 +28,7 @@
       "source": "../templates/admin-layout/preferences.ts",
       "target": "templates/admin-layout/preferences.ts",
       "type": "source",
-      "integrity": "sha256-af04d7a571736aa11263ff68cb2bca691cbc1622e4340a50d0f17be07e578dd0"
+      "integrity": "sha256-cccce90598e15201f0e3766262661024544226433f06cf2e028f1062b9b9d755"
     },
     {
       "source": "../templates/admin-layout/react/AdminLayout.tsx",
@@ -41,7 +41,7 @@
       "source": "../templates/admin-layout/react/AdminLayoutSettings.tsx",
       "target": "templates/admin-layout/AdminLayoutSettings.tsx",
       "type": "source",
-      "integrity": "sha256-5ab0535f8d9497482676453a7d91af80317d6dd75b52dfcdf694b825d3872f6e",
+      "integrity": "sha256-90d5aa51175d60923198de332cc1c8389ca0fe3677689e875f368c32c8b2dd17",
       "frameworks": ["react"]
     },
     {
@@ -55,7 +55,7 @@
       "source": "../templates/admin-layout/vue/AdminLayoutSettings.vue",
       "target": "templates/admin-layout/AdminLayoutSettings.vue",
       "type": "source",
-      "integrity": "sha256-6c28090da54d710524a5dcaf10091343fb6993de3ae93652c323cfcf9afb8449",
+      "integrity": "sha256-e94e853d86863e5d80d9c62327ef3441a158c964a6f6af41623117922044f33d",
       "frameworks": ["vue"]
     },
     {
@@ -69,7 +69,7 @@
       "source": "../templates/admin-layout/solid/AdminLayoutSettings.tsx",
       "target": "templates/admin-layout/AdminLayoutSettings.tsx",
       "type": "source",
-      "integrity": "sha256-f031426abe589fe9658d675bfb31bfba5cc35a960d18fb27f2c9d86fa3a47e54",
+      "integrity": "sha256-99c3a830208696c918125ed899545eabddb64f64ebba01ddd7adb846e2389037",
       "frameworks": ["solid"]
     },
     {
@@ -83,7 +83,7 @@
       "source": "../templates/admin-layout/svelte/AdminLayoutSettings.svelte",
       "target": "templates/admin-layout/AdminLayoutSettings.svelte",
       "type": "source",
-      "integrity": "sha256-51c34dbf284414a749b3ab51adaa1352958f330f675ccee22efe9a869dbe7fb6",
+      "integrity": "sha256-cbe0aa489d131851535a8ae0a19eb7244d933d28b0eae46863b019238988d197",
       "frameworks": ["svelte"]
     }
   ],

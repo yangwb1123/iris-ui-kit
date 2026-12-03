@@ -1,6 +1,6 @@
 import { h, type Ref, type VNode } from 'vue'
 import type { IrisListItem } from '../list/List'
-import type { Virtualizer, VirtualizerState } from '@iris-ui-kit/core'
+import type { Virtualizer, VirtualizerState } from '@iris-ui-kit/core/grid'
 
 export interface VirtualSelectListboxContext {
   items: IrisListItem<unknown>[]

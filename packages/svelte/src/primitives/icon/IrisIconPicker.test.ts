@@ -1,7 +1,7 @@
 import { cleanup, fireEvent, render } from '@testing-library/svelte'
 import { flushSync } from 'svelte'
 import { afterEach, describe, expect, it, vi } from 'vitest'
-import { createIconRegistry } from '@iris-ui-kit/icons'
+import { createIconRegistry } from '@iris-ui-kit/icons/registry'
 import IrisIconPicker from './IrisIconPicker.svelte'
 
 afterEach(cleanup)

@@ -2,7 +2,7 @@ import { afterEach, describe, expect, it } from 'vitest'
 import { render, cleanup } from '@testing-library/svelte'
 import { flushSync } from 'svelte'
 import { fireEvent, screen } from '@testing-library/svelte'
-import { createFormStore } from '@iris-ui-kit/core'
+import { createFormStore } from '@iris-ui-kit/core/form'
 import FieldArrayHarness from './FieldArrayHarness.svelte'
 
 afterEach(cleanup)

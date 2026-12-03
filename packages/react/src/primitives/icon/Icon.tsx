@@ -1,11 +1,7 @@
 import * as React from 'react'
-import {
-  defaultIconRegistry,
-  normalizeIconNodes,
-  resolveThemedIcon,
-  type IrisIconNode,
-  type IrisIconRegistry,
-} from '@iris-ui-kit/icons'
+import { normalizeIconNodes, type IrisIconNode } from '@iris-ui-kit/icons'
+import { defaultIconRegistry, type IrisIconRegistry } from '@iris-ui-kit/icons/registry'
+import { resolveThemedIcon } from '@iris-ui-kit/icons/theme'
 import { useThemeOptional } from '../../theme'
 
 const REACT_SVG_ATTR_NAMES: Record<string, string> = {

@@ -7,7 +7,7 @@ import {
   type PropType,
   type VNode,
 } from 'vue'
-import { createSortable, type SortableRect } from '@iris-ui-kit/core'
+import { createSortable, type SortableRect } from '@iris-ui-kit/core/advanced'
 import { createKanban, type KanbanConfig, type KanbanColumn, type KanbanCard } from '../core'
 
 export type { KanbanCard, KanbanColumn, KanbanConfig, KanbanState, KanbanStore } from '../core'

@@ -10,13 +10,13 @@ import {
 } from 'vue'
 import {
   branchTrail,
-  createExpansion,
   findNavPath,
   isBranch,
   visibleNav,
   firstLeaf,
   type NavNode,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/admin'
+import { createExpansion } from '@iris-ui-kit/core/table'
 import { IrisIcon } from '../primitives/icon/Icon'
 import { useI18n } from '../i18n'
 import { installNavMenuStyles } from './styles'

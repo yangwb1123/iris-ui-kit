@@ -8,7 +8,7 @@
 import { describe, expect, it } from 'vitest'
 import { createSSRApp, h } from 'vue'
 import { renderToString } from '@vue/server-renderer'
-import { createPlugin } from '@iris-ui-kit/core'
+import { createPlugin } from '@iris-ui-kit/core/advanced'
 import { IrisProvider } from './IrisProvider'
 
 const examplePlugin = createPlugin({

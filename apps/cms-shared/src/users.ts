@@ -1,16 +1,18 @@
 import {
   createClientFetcher,
+  type DataViewColumn,
+  type ResourceQuery,
+} from '@iris-ui-kit/core/data'
+import {
   createDisposableScope,
   createEventBus,
   createOutbox,
   createReconnectingSource,
   createResilientFetcher,
-  type DataViewColumn,
   type EventBus,
   type OutboxStorage,
   type RealtimeConnect,
-  type ResourceQuery,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/advanced'
 
 import { browserStorage, type KeyValueStorage } from './storage'
 

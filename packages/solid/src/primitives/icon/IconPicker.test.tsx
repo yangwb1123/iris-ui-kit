@@ -1,7 +1,7 @@
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import { createSignal } from 'solid-js'
 import { cleanup, fireEvent, render, screen } from '@solidjs/testing-library'
-import { createIconRegistry } from '@iris-ui-kit/icons'
+import { createIconRegistry } from '@iris-ui-kit/icons/registry'
 import { IrisIconPicker } from './IconPicker'
 
 afterEach(cleanup)

@@ -4,7 +4,7 @@ import {
   type ResourceController,
   type ResourceControllerConfig,
   type ResourceState,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/data'
 
 export interface UseResourceController<T> extends ResourceController<T> {
   /** The live resource state as a reactive ref (rows, total, page, loading, selectedKeys). */

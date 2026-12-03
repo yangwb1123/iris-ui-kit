@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it } from 'vitest'
 import { act, cleanup, fireEvent, render } from '@testing-library/react'
-import { createAuditLog, createPerfStats } from '@iris-ui-kit/core'
+import { createAuditLog, createPerfStats } from '@iris-ui-kit/core/advanced'
 import { IrisTable } from './Table'
 import { TablePerfPanel } from './PerfPanel'
 import type { IrisTableColumn } from './types'

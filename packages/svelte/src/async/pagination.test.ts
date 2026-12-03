@@ -1,6 +1,6 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest'
 import { get } from 'svelte/store'
-import type { PageQuery, PageResult } from '@iris-ui-kit/core'
+import type { PageQuery, PageResult } from '@iris-ui-kit/core/data'
 
 const lifecycle = vi.hoisted(() => ({
   destroy: undefined as (() => void) | undefined,

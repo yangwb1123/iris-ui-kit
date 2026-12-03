@@ -1,9 +1,6 @@
 <script lang="ts">
-  import {
-    createTreeSelection,
-    flattenTreeSelectionNodes,
-    resolveDataState,
-  } from '@iris-ui-kit/core'
+  import { resolveDataState } from '@iris-ui-kit/core'
+  import { createTreeSelection, flattenTreeSelectionNodes } from '@iris-ui-kit/core/table'
   import { useI18n } from '../../i18n'
   import type { IrisTreeNode, IrisTreeSelectionMode } from './types'
 

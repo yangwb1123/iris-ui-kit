@@ -23,7 +23,8 @@ import {
 import { sql } from '@codemirror/lang-sql'
 import { json } from '@codemirror/lang-json'
 import { javascript } from '@codemirror/lang-javascript'
-import { createStore, createPlugin, type Store } from '@iris-ui-kit/core'
+import { createStore, type Store } from '@iris-ui-kit/core'
+import { createPlugin } from '@iris-ui-kit/core/advanced'
 import { diffViewPlugin } from './diff-extension'
 
 /**

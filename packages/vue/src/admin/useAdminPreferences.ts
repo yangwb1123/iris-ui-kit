@@ -1,5 +1,5 @@
 import { computed, onBeforeUnmount, onMounted, ref, type ComputedRef, type Ref } from 'vue'
-import type { AdminPreferences, AdminPreferencesState } from '@iris-ui-kit/core'
+import type { AdminPreferences, AdminPreferencesState } from '@iris-ui-kit/core/admin'
 
 export interface UseAdminPreferencesReturn {
   state: ComputedRef<AdminPreferencesState>

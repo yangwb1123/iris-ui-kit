@@ -2,7 +2,7 @@ import { afterEach, describe, expect, it, vi } from 'vitest'
 import { render, fireEvent, cleanup } from '@testing-library/svelte'
 import IrisNavMenu from './NavMenu.svelte'
 import NavMenuI18nHarness from './NavMenuI18nHarness.svelte'
-import type { NavNode } from '@iris-ui-kit/core'
+import type { NavNode } from '@iris-ui-kit/core/admin'
 
 afterEach(cleanup)
 

@@ -1,5 +1,5 @@
 import { getContext, setContext } from 'svelte'
-import type { Placement } from '@iris-ui-kit/core'
+import type { Placement } from '@iris-ui-kit/core/advanced'
 
 export const POPOVER_KEY = Symbol('iris-ui:popover')
 

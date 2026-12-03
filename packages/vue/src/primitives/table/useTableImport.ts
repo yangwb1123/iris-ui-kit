@@ -1,5 +1,5 @@
 import { ref, watch, type Ref } from 'vue'
-import { rowsFromCsv } from '@iris-ui-kit/core'
+import { rowsFromCsv } from '@iris-ui-kit/core/table'
 
 type Row = Record<string, unknown>
 

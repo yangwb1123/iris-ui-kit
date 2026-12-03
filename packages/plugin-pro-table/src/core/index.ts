@@ -9,7 +9,8 @@
  * framework entries are render-only adapters that read this store.
  */
 
-export type { SortDirection, SortState, TreeRow } from '@iris-ui-kit/core'
+export type { SortState } from '@iris-ui-kit/core/grid'
+export type { SortDirection, TreeRow } from '@iris-ui-kit/core/data'
 
 export type {
   CellEditEvent,

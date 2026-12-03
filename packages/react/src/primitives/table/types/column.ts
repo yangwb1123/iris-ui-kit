@@ -91,7 +91,7 @@ export interface IrisTableColumn<Row = Record<string, unknown>> {
    * `'date'` (String passthrough, left), `'status'` (UPPERCASE text, center).
    * User fields always win over the preset defaults (defined-fields-only
    * merge); localized formatting stays the caller's job. */
-  preset?: import('@iris-ui-kit/core').ColumnPreset
+  preset?: import('@iris-ui-kit/core/table').ColumnPreset
   /**
    * Native datalist suggestions while editing (batch AM, iris 独有): `true`
    * builds the option list from the DISTINCT cell values of this column over
@@ -120,7 +120,7 @@ export interface IrisTableColumn<Row = Record<string, unknown>> {
    * `required` / `min` / `max` / `type` / `pattern` / `validator` (sync or
    * async). Rules run first; the legacy `validate` callback runs after.
    */
-  editRules?: import('@iris-ui-kit/core').EditRule<Row>[]
+  editRules?: import('@iris-ui-kit/core/advanced').EditRule<Row>[]
   /**
    * Aggregate this column in the table's summary/footer row. Any column with a
    * `summary` op makes the footer row appear; columns without one render blank.

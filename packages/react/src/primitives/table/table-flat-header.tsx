@@ -1,5 +1,6 @@
 import * as React from 'react'
-import { columnLetter, DEFAULT_COLUMN_MIN_WIDTH, resolveTableSortInfo } from '@iris-ui-kit/core'
+import { columnLetter } from '@iris-ui-kit/core/viz'
+import { DEFAULT_COLUMN_MIN_WIDTH, resolveTableSortInfo } from '@iris-ui-kit/core/table'
 import type { IrisTableSortDirection } from './types'
 import { IrisCheckbox } from '../checkbox/Checkbox'
 import { IrisIcon } from '../icon'
@@ -33,6 +34,8 @@ export function FlatTableHeader<Row extends Record<string, unknown>>(
     columnFadeStyle,
     pinOf,
     pinnedStyle,
+    stickyHeader,
+    leadingTrackStyle,
     showHeaderOverflow,
     columnDrag,
     handleColDragPointerDown,
@@ -75,7 +78,19 @@ export function FlatTableHeader<Row extends Record<string, unknown>>(
   } = props
   return showHeader && !grouped ? (
     /* Header row (flat) */
-    <div role="row" data-iris-table-row="header" style={{ display: 'grid', gridTemplateColumns }}>
+    <div
+      role="row"
+      data-iris-table-row="header"
+      style={{
+        display: 'grid',
+        gridTemplateColumns,
+        width: 'max-content',
+        minWidth: '100%',
+        ...(stickyHeader
+          ? { position: 'sticky', top: 0, zIndex: 4, background: 'var(--iris-surface)' }
+          : null),
+      }}
+    >
       {rowDragEnabled ? (
         <div
           role="columnheader"
@@ -84,6 +99,7 @@ export function FlatTableHeader<Row extends Record<string, unknown>>(
             ...baseCellStyle,
             background: 'var(--iris-surface)',
             borderBottom: borderStyle,
+            ...leadingTrackStyle('rowDrag', 'var(--iris-surface)'),
           }}
         />
       ) : null}
@@ -96,6 +112,7 @@ export function FlatTableHeader<Row extends Record<string, unknown>>(
             background: 'var(--iris-surface)',
             borderBottom: borderStyle,
             justifyContent: 'center',
+            ...leadingTrackStyle('sequence', 'var(--iris-surface)'),
           }}
         />
       ) : null}
@@ -107,6 +124,7 @@ export function FlatTableHeader<Row extends Record<string, unknown>>(
             ...baseCellStyle,
             background: 'var(--iris-surface)',
             borderBottom: borderStyle,
+            ...leadingTrackStyle('detail', 'var(--iris-surface)'),
           }}
         />
       ) : null}
@@ -119,6 +137,7 @@ export function FlatTableHeader<Row extends Record<string, unknown>>(
             background: 'var(--iris-surface)',
             borderBottom: borderStyle,
             justifyContent: 'center',
+            ...leadingTrackStyle('selection', 'var(--iris-surface)'),
           }}
         >
           <IrisCheckbox

@@ -3,7 +3,7 @@
     createKeyboardNav,
     type KeyboardNavAction,
     type KeyboardNavController,
-  } from '@iris-ui-kit/core'
+  } from '@iris-ui-kit/core/advanced'
   import { setAccordionContext } from './context'
 
   type AccordionValue = string | string[] | null

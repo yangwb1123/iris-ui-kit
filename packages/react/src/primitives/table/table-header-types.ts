@@ -1,5 +1,6 @@
 import type * as React from 'react'
-import type { GridLeadingTrack, HeaderCell } from '@iris-ui-kit/core'
+import type { GridLeadingTrack } from '@iris-ui-kit/core/grid'
+import type { HeaderCell } from '@iris-ui-kit/core/table'
 import type { UseI18nReturn } from '../../i18n'
 import type {
   IrisTableColumn,
@@ -34,6 +35,11 @@ export interface TableHeaderBaseProps<Row extends Record<string, unknown>> {
   columnFadeStyle: (column: IrisTableColumn<Row>) => React.CSSProperties | null
   pinOf: (column: IrisTableColumn<Row>) => 'left' | 'right' | null
   pinnedStyle: (key: string) => React.CSSProperties | null
+  stickyHeader: boolean
+  leadingTrackStyle: (
+    track: 'rowDrag' | 'sequence' | 'detail' | 'selection',
+    background?: string,
+  ) => React.CSSProperties | null
   showHeaderOverflow: boolean
   columnDrag?: unknown
   handleColDragPointerDown: (event: React.PointerEvent, key: string) => void

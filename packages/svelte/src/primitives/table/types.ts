@@ -1,10 +1,10 @@
+import type { ResilientFetcherOptions } from '@iris-ui-kit/core/advanced'
 import type {
-  ResilientFetcherOptions,
   TableNamedView,
   TableTab,
   TableViewConfig,
   TableViewSnapshot,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/table'
 
 export type IrisTableSortDirection = 'asc' | 'desc'
 
@@ -88,7 +88,7 @@ export interface IrisTableColumn<Row = Record<string, unknown>> {
    * Declarative edit rules (vxe-grid editRules parity) — required/min/max/
    * type/pattern/validator (sync or async). Runs before `validate`.
    */
-  editRules?: import('@iris-ui-kit/core').EditRule<Row>[]
+  editRules?: import('@iris-ui-kit/core/advanced').EditRule<Row>[]
   /**
    * Aggregate this column in the table's summary/footer row. Any column with a
    * `summary` op makes the footer row appear; columns without one render blank.
@@ -188,6 +188,14 @@ export interface IrisTableContextMenuConfig {
 export interface IrisTableRowDrag {
   /** Called with the reordered row array after a drop. */
   onReorder: (rows: Array<Record<string, unknown>>) => void
+}
+
+/** Managed scroll viewport (iris 独有): one bounded scroll owner for the body.
+ * Ignored while `virtualScroll` owns the height/scroll surface. */
+export interface IrisTableViewport {
+  height?: number | string
+  minHeight?: number | string
+  maxHeight?: number | string
 }
 
 export interface IrisTableVirtualOptions {

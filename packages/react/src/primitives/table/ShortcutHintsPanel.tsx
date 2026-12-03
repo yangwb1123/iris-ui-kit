@@ -1,7 +1,11 @@
 import * as React from 'react'
 import { createPortal } from 'react-dom'
 import { useFloating } from '../../floating/useFloating'
-import { formatKeyBindings, TABLE_KEY_ACTIONS, type NormalizedTableKeymap } from '@iris-ui-kit/core'
+import {
+  formatKeyBindings,
+  TABLE_KEY_ACTIONS,
+  type NormalizedTableKeymap,
+} from '@iris-ui-kit/core/advanced'
 
 export interface TableShortcutHintsPanelProps {
   open: boolean

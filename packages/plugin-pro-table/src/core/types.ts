@@ -1,12 +1,7 @@
-import type {
-  AggregateSpec,
-  HeaderCell,
-  SortState,
-  Store,
-  TableHtmlOptions,
-  TreeRow,
-  VirtualWindow,
-} from '@iris-ui-kit/core'
+import type { Store } from '@iris-ui-kit/core'
+import type { SortState, VirtualWindow } from '@iris-ui-kit/core/grid'
+import type { AggregateSpec, TreeRow } from '@iris-ui-kit/core/data'
+import type { HeaderCell, TableHtmlOptions } from '@iris-ui-kit/core/table'
 
 export type CellEditor = 'text' | 'number'
 

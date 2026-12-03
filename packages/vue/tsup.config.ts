@@ -27,6 +27,26 @@ function buildEntries(): Record<string, string> {
     const path = join('src', 'primitives', name, 'index.ts')
     if (existsSync(path)) entries[name] = path
   }
+  // Hot areas: expose a few heavy primitive surfaces alone so consumers
+  // importing only those do not pull the whole barrel. Keep this list small —
+  // per-primitive .d.ts for every component exhausts the dts worker.
+  for (const name of [
+    'table',
+    'cascader',
+    'color-picker',
+    'month-picker',
+    'transfer',
+    'command-palette',
+    'tree-select',
+    'carousel',
+    'mentions',
+    'tour',
+    'masonry',
+    'watermark',
+  ]) {
+    const path = join('src', 'primitives', name, 'index.ts')
+    if (existsSync(path)) entries[name] = path
+  }
   return entries
 }
 
@@ -70,5 +90,10 @@ export default defineConfig({
     '@iris-ui-kit/theme',
     '@iris-ui-kit/tokens',
     '@iris-ui-kit/icons',
+    // Runtime dependency: resolved once by the consumer's bundler, not copied
+    // into every adapter entry (it was ~48KB raw / ~13KB gzip per package).
+    '@floating-ui/dom',
+    '@floating-ui/core',
+    '@floating-ui/utils',
   ],
 })

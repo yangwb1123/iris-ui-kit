@@ -40,13 +40,12 @@ import {
   IrisPopover,
   IrisPopoverTrigger,
   IrisPopoverContent,
-  IrisTable,
-  type IrisTableColumn,
   useForm,
   useField,
   IrisForm,
   IrisFormField,
 } from '@iris-ui-kit/react'
+import { IrisTable, type IrisTableColumn } from '@iris-ui-kit/react/table'
 import { createThemeStore } from '@iris-ui-kit/theme'
 import { lightTheme, darkTheme } from '@iris-ui-kit/tokens'
 

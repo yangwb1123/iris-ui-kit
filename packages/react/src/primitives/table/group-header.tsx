@@ -39,6 +39,8 @@ export function TableGroupHeader({
       style={{
         display: 'grid',
         gridTemplateColumns,
+        width: 'max-content',
+        minWidth: '100%',
         background: 'var(--iris-surface)',
         borderBottom: borderStyle,
         fontWeight: 600,

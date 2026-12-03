@@ -1,4 +1,4 @@
-import { firstLeaf, type NavNode } from '@iris-ui-kit/core'
+import { firstLeaf, type NavNode } from '@iris-ui-kit/core/admin'
 import type {
   AdminAppSchema,
   AdminColumn,

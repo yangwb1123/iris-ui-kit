@@ -1,11 +1,10 @@
 import * as React from 'react'
 import {
-  createSelectionModel,
   createKeyboardNav,
   type KeyboardNavController,
   type KeyboardNavAction,
-  type SelectionModel,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/advanced'
+import { createSelectionModel, type SelectionModel } from '@iris-ui-kit/core/table'
 import { useStore } from '../../useStore'
 
 export type IrisSegmentedSize = 'sm' | 'md' | 'lg'

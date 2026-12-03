@@ -1,11 +1,10 @@
 import { createEffect, createSignal, on, onCleanup, type Accessor } from 'solid-js'
 import {
   createRemoteTableSource,
-  mergeFilterValues,
-  mergeFormFilters,
   type RemoteTableSource,
   type RemoteTableSourceState,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/data'
+import { mergeFilterValues, mergeFormFilters } from '@iris-ui-kit/core/table'
 import type { IrisTableProps } from './props'
 import type { IrisTableSortState } from './types'
 

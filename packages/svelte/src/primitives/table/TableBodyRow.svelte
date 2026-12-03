@@ -1,5 +1,8 @@
 <script lang="ts">
-  import { tableDisplayText, type GridSpanPlan, type I18n, type TreeRow } from '@iris-ui-kit/core'
+  import { type I18n } from '@iris-ui-kit/core'
+  import { type GridSpanPlan } from '@iris-ui-kit/core/grid'
+  import { type TreeRow } from '@iris-ui-kit/core/data'
+  import { tableDisplayText } from '@iris-ui-kit/core/table'
   import type { Snippet } from 'svelte'
   import TableCellEditor from './TableCellEditor.svelte'
   import TableDragHandle from './TableDragHandle.svelte'
@@ -47,6 +50,7 @@
     gridTemplate,
     pinOf,
     pinnedStyle,
+    leadingTrackStyle,
     columnFade,
     keyboardNavigation,
     cellRange,
@@ -107,6 +111,10 @@
     gridTemplate: () => string
     pinOf: (column: IrisTableColumn) => 'left' | 'right' | null
     pinnedStyle: (key: string) => string
+    leadingTrackStyle: (
+      track: 'rowDrag' | 'sequence' | 'detail' | 'selection',
+      background?: string,
+    ) => string
     columnFade: TableColumnFadeController
     keyboardNavigation: boolean
     cellRange: boolean
@@ -177,7 +185,7 @@
     ? (event) => handleTableRowKeyDown(event, renderedRow, index, onRowClick)
     : undefined}
   tabindex={onRowClick ? 0 : undefined}
-  style="display: grid; grid-template-columns: {gridTemplate()};{fillHeight
+  style="display: grid; grid-template-columns: {gridTemplate()}; width: max-content; min-width: 100%;{fillHeight
     ? ' height: 100%;'
     : ''} background: {current
     ? 'var(--iris-surface-selected)'
@@ -197,13 +205,18 @@
       active={rowDragSnapshot.activeId === String(id)}
       over={rowDragSnapshot.overId === String(id)}
       onPress={(event) => handleRowDragPointerDown(event, String(id))}
+      style={leadingTrackStyle('rowDrag')}
     />
   {/if}
   {#if seq}
     <div
       role="cell"
       data-iris-table-cell="__seq"
-      style="display: flex; align-items: center; justify-content: center; padding: 8px; font-size: var(--iris-font-size-md, 14px); border-bottom: 1px solid var(--iris-border); color: var(--iris-muted); user-select: none"
+      style="display: flex; align-items: center; justify-content: center; padding: 8px; font-size: var(--iris-font-size-md, 14px); border-bottom: 1px solid var(--iris-border); color: var(--iris-muted); user-select: none;{leadingTrackStyle(
+        'sequence',
+      )
+        ? ' ' + leadingTrackStyle('sequence')
+        : ''}"
     >
       {seqValue(index)}
     </div>
@@ -212,7 +225,11 @@
     <div
       role="cell"
       data-iris-table-cell="__expand"
-      style="display: flex; align-items: center; justify-content: center; padding: 8px; font-size: var(--iris-font-size-md, 14px); border-bottom: 1px solid var(--iris-border)"
+      style="display: flex; align-items: center; justify-content: center; padding: 8px; font-size: var(--iris-font-size-md, 14px); border-bottom: 1px solid var(--iris-border);{leadingTrackStyle(
+        'detail',
+      )
+        ? ' ' + leadingTrackStyle('detail')
+        : ''}"
     >
       {#if isRowExpandable(row, index)}
         <button
@@ -238,7 +255,11 @@
   {#if showSelection}
     <div
       role="cell"
-      style="display: flex; align-items: center; justify-content: center; padding: 8px; border-bottom: 1px solid var(--iris-border)"
+      style="display: flex; align-items: center; justify-content: center; padding: 8px; border-bottom: 1px solid var(--iris-border);{leadingTrackStyle(
+        'selection',
+      )
+        ? ' ' + leadingTrackStyle('selection')
+        : ''}"
     >
       <input
         type="checkbox"

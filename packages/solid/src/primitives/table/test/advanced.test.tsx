@@ -236,6 +236,42 @@ describe('IrisTable column virtualization', () => {
     // The far pinned column (index 7) renders despite being outside the window.
     expect(document.querySelector('[data-iris-table-header="c7"]')).not.toBeNull()
   })
+
+  it('keeps full-width grid rows and sticky utility tracks aligned with left-pinned leaves', () => {
+    const cols: IrisTableColumn[] = [
+      { key: 'name', title: 'Name', width: 100, pinned: 'left' },
+      { key: 'age', title: 'Age', width: 500 },
+    ]
+    const rows = [{ id: 1, name: 'Alice', age: 30 }]
+    render(() => (
+      <IrisTable
+        columns={cols}
+        data={rows}
+        rowKey="id"
+        seq
+        rowDrag={{ onReorder: () => {} }}
+        selectable="multi"
+      />
+    ))
+    const headerRow = document.querySelector('[data-iris-table-header-row]') as HTMLElement
+    const bodyRow = document.querySelector('[data-iris-table-row-key="1"]') as HTMLElement
+    expect(headerRow.style.width).toBe('max-content')
+    expect(headerRow.style.minWidth).toBe('100%')
+    expect(bodyRow.style.width).toBe('max-content')
+    expect(bodyRow.style.minWidth).toBe('100%')
+    expect(
+      (document.querySelector('[data-iris-table-header="__drag"]') as HTMLElement).style
+        .insetInlineStart,
+    ).toBe('0px')
+    expect(
+      (document.querySelector('[data-iris-table-header="__seq"]') as HTMLElement).style
+        .insetInlineStart,
+    ).toBe('40px')
+    expect(
+      (document.querySelector('[data-iris-table-header="name"]') as HTMLElement).style
+        .insetInlineStart,
+    ).toBe('140px')
+  })
 })
 
 describe('IrisTable column resize', () => {

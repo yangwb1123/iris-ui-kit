@@ -13,7 +13,7 @@
     startOfDay,
     startOfMonth,
   } from './dateUtils'
-  import { createCalendarNav } from '@iris-ui-kit/core'
+  import { createCalendarNav } from '@iris-ui-kit/core/viz'
   import { toStore } from '../../useStore'
   import { useI18n } from '../../i18n'
 

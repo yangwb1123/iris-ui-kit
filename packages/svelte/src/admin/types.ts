@@ -1,5 +1,5 @@
 import type { Snippet } from 'svelte'
-import type { NavNode, TabItem, TabsNav } from '@iris-ui-kit/core'
+import type { NavNode, TabItem, TabsNav } from '@iris-ui-kit/core/admin'
 
 // ── NavMenu ─────────────────────────────────────────────────────────────────────
 export interface IrisNavMenuProps {

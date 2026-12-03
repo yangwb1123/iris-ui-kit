@@ -1,4 +1,4 @@
-import { createPlugin } from '@iris-ui-kit/core'
+import { createPlugin } from '@iris-ui-kit/core/advanced'
 
 /** CSS custom properties the charts read; overridable by the host theme. */
 export const chartTokens: Record<string, string> = {

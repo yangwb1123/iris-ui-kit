@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 /* global console */
 // Bundle-size budget gate (ROADMAP #5). Gzips each library's built ESM entry
-// and fails if it exceeds its budget — a tripwire against the "components keep
+// (or its reachable chunk graph, see entryGraphGzipKb) and fails if it exceeds
+// its budget — a tripwire against the "components keep
 // getting fatter" regression. Zero dependencies (node:zlib); run after build:
 //
 //   pnpm turbo run build && pnpm size
@@ -382,6 +383,62 @@ const IMPORT_PROBES = [
     },
   })),
 ]
+/**
+ * Peer externals for the entry-graph measurement below. The published
+ * `dist/index.js` may re-export sibling chunks after a package splits its
+ * entries; gzipping that one file would MISS the chunks a consumer actually
+ * downloads. Bundling the entry with these peers external restores the real
+ * cost while keeping the same (unminified) scale the budgets were set on.
+ */
+/** Barrels that re-export non-JS modules (Svelte components / JSON) cannot be
+ * bundled by esbuild; their tiny barrel budgets stay single-file checks and the
+ * real Svelte runtime cost is covered by `svelte-published` below. */
+const SINGLE_FILE_ENTRIES = new Set(['svelte', 'manifest'])
+
+// `@floating-ui/*` is a declared runtime dependency, resolved by the consumer's
+// bundler; adapters no longer copy it into dist, so the entry graph must not
+// re-bundle it here either.
+const ENTRY_EXTERNALS = {
+  react: ['react', 'react-dom', 'react/jsx-runtime', '@iris-ui-kit/*', '@floating-ui/*'],
+  vue: ['vue', '@iris-ui-kit/*', '@floating-ui/*'],
+  solid: ['solid-js', 'solid-js/web', 'solid-js/store', '@iris-ui-kit/*', '@floating-ui/*'],
+  svelte: ['svelte', 'svelte/*', '@iris-ui-kit/*', '@floating-ui/*'],
+}
+
+/**
+ * Gzip the entry's reachable graph (no minify, peers external). Returns null
+ * when esbuild is unavailable or the bundle fails — the caller fails closed
+ * instead of silently falling back to the single file size.
+ */
+function entryGraphGzipKb(pkg, entry) {
+  if (SINGLE_FILE_ENTRIES.has(pkg)) return gzipSync(readFileSync(entry)).length / KB
+  if (!ESBUILD_BIN) return null
+  const dir = mkdtempSync(join(tmpdir(), 'iris-size-entry-'))
+  try {
+    const out = join(dir, 'bundle.js')
+    execFileSync(
+      ESBUILD_BIN,
+      [
+        entry,
+        '--bundle',
+        '--format=esm',
+        '--tree-shaking=true',
+        '--platform=browser',
+        '--target=es2022',
+        `--outfile=${out}`,
+        '--log-level=silent',
+        ...(ENTRY_EXTERNALS[pkg] ?? ['@iris-ui-kit/*']).map((e) => `--external:${e}`),
+      ],
+      { stdio: 'ignore' },
+    )
+    return gzipSync(readFileSync(out)).length / KB
+  } catch {
+    return null
+  } finally {
+    rmSync(dir, { recursive: true, force: true })
+  }
+}
+
 const baselinePath = join(repoRoot, 'scripts', 'size-baseline.json')
 const baseline = existsSync(baselinePath) ? JSON.parse(readFileSync(baselinePath, 'utf8')) : {}
 const current = {}
@@ -404,14 +461,23 @@ for (const [pkg, budgetKb] of Object.entries(BUDGETS)) {
     failed = true
     continue
   }
-  const gzipKb = gzipSync(readFileSync(entry)).length / KB
+  const gzipKb = entryGraphGzipKb(pkg, entry)
+  if (gzipKb === null) {
+    rows.push({
+      pkg,
+      status: 'ERROR',
+      detail: 'entry graph could not be measured (esbuild unavailable or bundle failed)',
+    })
+    failed = true
+    continue
+  }
   current[pkg] = Number(gzipKb.toFixed(2))
   const over = gzipKb > budgetKb
   if (over) failed = true
   rows.push({
     pkg,
     status: over ? 'OVER' : 'ok',
-    detail: `${gzipKb.toFixed(1)}KB / ${budgetKb}KB gzip${deltaOf(pkg, gzipKb)}`,
+    detail: `${gzipKb.toFixed(1)}KB / ${budgetKb}KB gzip (entry graph)${deltaOf(pkg, gzipKb)}`,
   })
 }
 

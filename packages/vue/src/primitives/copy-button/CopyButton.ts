@@ -1,5 +1,5 @@
 import { defineComponent, h, onBeforeUnmount, ref, type PropType } from 'vue'
-import { copyText } from '@iris-ui-kit/core'
+import { copyText } from '@iris-ui-kit/core/io'
 import { useI18n } from '../../i18n'
 
 export type IrisCopyButtonSize = 'sm' | 'md' | 'lg'

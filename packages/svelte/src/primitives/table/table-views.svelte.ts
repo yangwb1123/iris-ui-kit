@@ -1,5 +1,5 @@
 import { onMount } from 'svelte'
-import { readTableViews, writeTableViews } from '@iris-ui-kit/core'
+import { readTableViews, writeTableViews } from '@iris-ui-kit/core/table'
 import type { IrisTableProps } from './props'
 import type {
   IrisTableNamedView,

@@ -145,6 +145,35 @@ export interface PinnedColumnOffset {
   offset: number
 }
 
+/** Widths of the optional utility tracks rendered before leaf columns. */
+export interface LeadingTrackWidths {
+  rowDrag?: number
+  sequence?: number
+  detail?: number
+  selection?: number
+}
+
+/**
+ * Sticky offsets for leading utility tracks when at least one leaf column is
+ * pinned left. Tracks accumulate in render order; absent/invalid widths do not
+ * reserve space. With no left-pinned leaf, no utility track becomes sticky.
+ */
+export function computePinnedLeadingTrackOffsets(
+  widths: LeadingTrackWidths,
+  hasLeftPinnedColumn: boolean,
+): Partial<Record<keyof LeadingTrackWidths, number>> {
+  if (!hasLeftPinnedColumn) return {}
+  const offsets: Partial<Record<keyof LeadingTrackWidths, number>> = {}
+  let offset = 0
+  for (const key of ['rowDrag', 'sequence', 'detail', 'selection'] as const) {
+    const width = widths[key]
+    if (typeof width !== 'number' || !Number.isFinite(width) || width <= 0) continue
+    offsets[key] = offset
+    offset += width
+  }
+  return offsets
+}
+
 /**
  * Compute sticky offsets for an already-flattened leaf sequence. Left offsets
  * start after leading tracks; right offsets accumulate from the far edge.

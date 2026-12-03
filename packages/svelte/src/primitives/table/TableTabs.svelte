@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { uniqueTableTabs, type TableTab } from '@iris-ui-kit/core'
+  import { uniqueTableTabs, type TableTab } from '@iris-ui-kit/core/table'
 
   let {
     tabs,

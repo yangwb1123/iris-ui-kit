@@ -1,32 +1,36 @@
 <script lang="ts">
   import { onMount, untrack } from 'svelte'
   import {
+    computeGridSpanPlan,
+    computeResponsiveColumnLayout,
+    computeVisibleColumnIndices,
+    reorderTreeRows,
+    type GridSpanPlan,
+  } from '@iris-ui-kit/core/grid'
+  import {
+    compareStates,
+    createRemoteTableSource,
+    type RemoteTableSource,
+    type RemoteTableSourceState,
+  } from '@iris-ui-kit/core/data'
+  import {
     applyColumnOrder,
     applyDetectedColumnDefaults,
     buildHeaderMatrix,
-    computeGridSpanPlan,
-    compareStates,
     createTableMultiSortComparator,
     createTableSortComparator,
     sortTableRows,
     computePinnedColumnOffsets,
-    computeResponsiveColumnLayout,
-    computeVisibleColumnIndices,
     resolveColumnWidth,
-    createRemoteTableSource,
     detectColumnType,
     flattenLeafColumns,
     mergeFormFilters,
     reorderRowsInList,
     resolveRowDragProjection,
     resolveTableRowKey,
-    reorderTreeRows,
     toCsvRows,
     type DetectedColumnType,
-    type GridSpanPlan,
-    type RemoteTableSource,
-    type RemoteTableSourceState,
-  } from '@iris-ui-kit/core'
+  } from '@iris-ui-kit/core/table'
   import { useI18n } from '../../i18n'
   import {
     useGridCore,
@@ -159,6 +163,9 @@
     onDataChange,
     tableRef,
     virtualScroll,
+    viewport,
+    stickyHeader = false,
+    stickyFooter = false,
     columnVirtualization = false,
     resizableColumns = false,
     columnWidths,
@@ -1426,6 +1433,9 @@
   {bodyData}
   {flatTree}
   {virtualScroll}
+  {viewport}
+  {stickyHeader}
+  {stickyFooter}
   {rowId}
   {currentRowKey}
   onCurrentRowChange={onCurrentRowChange ? emitCurrentRowChange : undefined}

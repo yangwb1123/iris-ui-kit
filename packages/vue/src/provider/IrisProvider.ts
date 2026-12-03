@@ -10,7 +10,11 @@ import {
   type PropType,
   type VNode,
 } from 'vue'
-import { runPlugins, type CollectedRegistrations, type IrisPlugin } from '@iris-ui-kit/core'
+import {
+  runPlugins,
+  type CollectedRegistrations,
+  type IrisPlugin,
+} from '@iris-ui-kit/core/advanced'
 import { applyCssVars, type ApplyCssVarsResult, type ThemeStore } from '@iris-ui-kit/theme'
 import type { SkinEngine } from '@iris-ui-kit/skins'
 import { ThemeProvider } from '../theme'

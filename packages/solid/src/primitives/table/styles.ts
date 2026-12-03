@@ -3,7 +3,7 @@ import {
   COLUMN_RESIZE_STEP,
   DEFAULT_COLUMN_MIN_WIDTH,
   DEFAULT_COLUMN_WIDTH,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/table'
 
 export const DEFAULT_COL_WIDTH = DEFAULT_COLUMN_WIDTH
 export const DEFAULT_MIN_WIDTH = DEFAULT_COLUMN_MIN_WIDTH

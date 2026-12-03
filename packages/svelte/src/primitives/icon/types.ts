@@ -1,4 +1,5 @@
-import type { IrisIconPickerCategory, IrisIconRegistry } from '@iris-ui-kit/icons'
+import type { IrisIconRegistry } from '@iris-ui-kit/icons/registry'
+import type { IrisIconPickerCategory } from '@iris-ui-kit/icons/picker'
 
 export interface IrisIconProps {
   /** Semantic icon name resolved via the registry (e.g. 'check', 'chevron-down'). */

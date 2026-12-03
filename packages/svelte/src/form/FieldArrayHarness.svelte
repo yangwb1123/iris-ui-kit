@@ -1,6 +1,6 @@
 <script lang="ts">
   import { untrack } from 'svelte'
-  import type { FormStore, FormValues } from '@iris-ui-kit/core'
+  import type { FormStore, FormValues } from '@iris-ui-kit/core/form'
   import type { UseFieldArrayReturn } from './useFieldArray'
   import { setFormContext } from './context'
   import { useFieldArray } from './useFieldArray'

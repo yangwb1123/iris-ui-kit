@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { createPlugin, type IrisPlugin } from '@iris-ui-kit/core'
+  import { createPlugin, type IrisPlugin } from '@iris-ui-kit/core/advanced'
   import IrisProvider from '../../provider/IrisProvider.svelte'
   import IrisTable from './IrisTable.svelte'
   import type { IrisTableProxyConfig } from './types'

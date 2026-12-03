@@ -1,10 +1,9 @@
 import {
   createSortable,
-  reorderColumnsInList,
-  reorderRowsInList,
   type SortableController,
   type SortableRect,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/advanced'
+import { reorderColumnsInList, reorderRowsInList } from '@iris-ui-kit/core/table'
 import type { IrisTableColumn, IrisTableColumnDrag, IrisTableRowDrag } from './types'
 
 export interface TableDragBridgeOptions {

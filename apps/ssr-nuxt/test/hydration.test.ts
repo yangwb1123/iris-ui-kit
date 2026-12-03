@@ -46,8 +46,8 @@ import {
   IrisDialogTitle,
   IrisDialogDescription,
   IrisDialogClose,
-  IrisTable,
 } from '@iris-ui-kit/vue'
+import { IrisTable } from '@iris-ui-kit/vue/table'
 import { createThemeStore } from '@iris-ui-kit/theme'
 import { lightTheme, darkTheme } from '@iris-ui-kit/tokens'
 

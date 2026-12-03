@@ -1,10 +1,10 @@
 import * as React from 'react'
+import { type FormulaTables } from '@iris-ui-kit/core/viz'
 import {
   isTableColumnEditable,
   materializeTableFormulaValues,
   toCsv,
-  type FormulaTables,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/table'
 import type { IrisTableColumn } from './types'
 import { LOCKED_CELL_STRIPE, READONLY_CELL_DOTS } from './table-css'
 

@@ -9,7 +9,7 @@ import {
   type GridEditingValidation,
   type GridFeature,
 } from '@iris-ui-kit/core/grid'
-import type { CellEditState } from '@iris-ui-kit/core'
+import type { CellEditState } from '@iris-ui-kit/core/table'
 import { useStoreSelector } from '../useStore'
 
 export interface UseGridEditingOptions<Row extends Record<string, unknown>> extends Omit<

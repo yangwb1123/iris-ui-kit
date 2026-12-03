@@ -1,7 +1,7 @@
 import { afterEach, describe, expect, it } from 'vitest'
 import { render, cleanup } from '@testing-library/svelte'
 import { flushSync } from 'svelte'
-import { createTabsNav } from '@iris-ui-kit/core'
+import { createTabsNav } from '@iris-ui-kit/core/admin'
 import TabsNavProbe from './TabsNavProbe.svelte'
 import type { UseTabsNavReturn } from './useTabsNav'
 

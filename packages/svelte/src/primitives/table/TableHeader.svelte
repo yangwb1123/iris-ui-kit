@@ -1,11 +1,7 @@
 <script lang="ts">
-  import {
-    leadingGridTrack,
-    resolveColumnWidth,
-    type GridLeadingTrack,
-    type HeaderCell,
-    type I18n,
-  } from '@iris-ui-kit/core'
+  import { type I18n } from '@iris-ui-kit/core'
+  import { leadingGridTrack, type GridLeadingTrack } from '@iris-ui-kit/core/grid'
+  import { resolveColumnWidth, type HeaderCell } from '@iris-ui-kit/core/table'
   import type { Snippet } from 'svelte'
   import TableDragSpacer from './TableDragSpacer.svelte'
   import IrisIcon from '../icon/IrisIcon.svelte'
@@ -54,6 +50,8 @@
     pinnedBoundaryKey,
     pinOf,
     pinnedStyle,
+    stickyHeader,
+    leadingTrackStyle,
     resolvePinnedCount,
     commitPinnedCount,
     t,
@@ -93,6 +91,11 @@
     pinnedBoundaryKey: string | null
     pinOf: (column: IrisTableColumn) => 'left' | 'right' | null
     pinnedStyle: (key: string) => string
+    stickyHeader: boolean
+    leadingTrackStyle: (
+      track: 'rowDrag' | 'sequence' | 'detail' | 'selection',
+      background?: string,
+    ) => string
     resolvePinnedCount: (dx: number) => number
     commitPinnedCount: (count: number) => void
     t: Translate
@@ -144,7 +147,9 @@
     role="row"
     data-iris-table-row="header"
     data-iris-table-header-grouped=""
-    style="display: grid; grid-template-columns: {gridTemplate()}; grid-template-rows: repeat({headerMatrix.length}, auto)"
+    style="display: grid; grid-template-columns: {gridTemplate()}; grid-template-rows: repeat({headerMatrix.length}, auto); width: max-content; min-width: 100%;{stickyHeader
+      ? ' position: sticky; top: 0; z-index: 4; background: var(--iris-surface);'
+      : ''}"
   >
     {#if rowDrag}
       <TableDragSpacer
@@ -152,7 +157,12 @@
         header
         style="grid-column: {utilityTrack(
           'rowDrag',
-        )}; grid-row: 1 / -1; background: var(--iris-surface); border-bottom: 1px solid var(--iris-border)"
+        )}; grid-row: 1 / -1; background: var(--iris-surface); border-bottom: 1px solid var(--iris-border);{leadingTrackStyle(
+          'rowDrag',
+          'var(--iris-surface)',
+        )
+          ? ' ' + leadingTrackStyle('rowDrag', 'var(--iris-surface)')
+          : ''}"
       />
     {/if}
     {#if seq}
@@ -161,7 +171,12 @@
         data-iris-table-header="__seq"
         style="grid-column: {utilityTrack(
           'sequence',
-        )}; grid-row: 1 / -1; display: flex; align-items: center; justify-content: center; padding: 8px; background: var(--iris-surface); border-bottom: 1px solid var(--iris-border)"
+        )}; grid-row: 1 / -1; display: flex; align-items: center; justify-content: center; padding: 8px; background: var(--iris-surface); border-bottom: 1px solid var(--iris-border);{leadingTrackStyle(
+          'sequence',
+          'var(--iris-surface)',
+        )
+          ? ' ' + leadingTrackStyle('sequence', 'var(--iris-surface)')
+          : ''}"
       ></div>
     {/if}
     {#if hasDetail}
@@ -169,7 +184,12 @@
         role="columnheader"
         style="grid-column: {utilityTrack(
           'detail',
-        )}; grid-row: 1 / -1; background: var(--iris-surface); border-bottom: 1px solid var(--iris-border)"
+        )}; grid-row: 1 / -1; background: var(--iris-surface); border-bottom: 1px solid var(--iris-border);{leadingTrackStyle(
+          'detail',
+          'var(--iris-surface)',
+        )
+          ? ' ' + leadingTrackStyle('detail', 'var(--iris-surface)')
+          : ''}"
       ></div>
     {/if}
     {#if showSelection}
@@ -177,7 +197,12 @@
         role="columnheader"
         style="grid-column: {utilityTrack(
           'selection',
-        )}; grid-row: 1 / -1; display: flex; align-items: center; justify-content: center; padding: 8px; background: var(--iris-surface); border-bottom: 1px solid var(--iris-border)"
+        )}; grid-row: 1 / -1; display: flex; align-items: center; justify-content: center; padding: 8px; background: var(--iris-surface); border-bottom: 1px solid var(--iris-border);{leadingTrackStyle(
+          'selection',
+          'var(--iris-surface)',
+        )
+          ? ' ' + leadingTrackStyle('selection', 'var(--iris-surface)')
+          : ''}"
       >
         {#if selectable === 'multi'}
           <input
@@ -262,33 +287,55 @@
   <div
     role="row"
     data-iris-table-header-row
-    style="display: grid; grid-template-columns: {gridTemplate()}"
+    style="display: grid; grid-template-columns: {gridTemplate()}; width: max-content; min-width: 100%;{stickyHeader
+      ? ' position: sticky; top: 0; z-index: 4; background: var(--iris-surface);'
+      : ''}"
   >
     {#if rowDrag}
       <TableDragSpacer
         role="columnheader"
         header
-        style="display: flex; align-items: center; justify-content: center; padding: 8px; background: var(--iris-surface); border-bottom: 1px solid var(--iris-border)"
+        style="display: flex; align-items: center; justify-content: center; padding: 8px; background: var(--iris-surface); border-bottom: 1px solid var(--iris-border);{leadingTrackStyle(
+          'rowDrag',
+          'var(--iris-surface)',
+        )
+          ? ' ' + leadingTrackStyle('rowDrag', 'var(--iris-surface)')
+          : ''}"
       />
     {/if}
     {#if seq}
       <div
         role="columnheader"
         data-iris-table-header="__seq"
-        style="display: flex; align-items: center; justify-content: center; padding: 8px; background: var(--iris-surface); border-bottom: 1px solid var(--iris-border)"
+        style="display: flex; align-items: center; justify-content: center; padding: 8px; background: var(--iris-surface); border-bottom: 1px solid var(--iris-border);{leadingTrackStyle(
+          'sequence',
+          'var(--iris-surface)',
+        )
+          ? ' ' + leadingTrackStyle('sequence', 'var(--iris-surface)')
+          : ''}"
       ></div>
     {/if}
     {#if hasDetail}
       <div
         role="columnheader"
         data-iris-table-header="__expand"
-        style="display: flex; align-items: center; justify-content: center; padding: 8px; background: var(--iris-surface); border-bottom: 1px solid var(--iris-border)"
+        style="display: flex; align-items: center; justify-content: center; padding: 8px; background: var(--iris-surface); border-bottom: 1px solid var(--iris-border);{leadingTrackStyle(
+          'detail',
+          'var(--iris-surface)',
+        )
+          ? ' ' + leadingTrackStyle('detail', 'var(--iris-surface)')
+          : ''}"
       ></div>
     {/if}
     {#if showSelection}
       <div
         role="columnheader"
-        style="display: flex; align-items: center; justify-content: center; padding: 8px; background: var(--iris-surface); border-bottom: 1px solid var(--iris-border)"
+        style="display: flex; align-items: center; justify-content: center; padding: 8px; background: var(--iris-surface); border-bottom: 1px solid var(--iris-border);{leadingTrackStyle(
+          'selection',
+          'var(--iris-surface)',
+        )
+          ? ' ' + leadingTrackStyle('selection', 'var(--iris-surface)')
+          : ''}"
       >
         {#if selectable === 'multi'}
           <input

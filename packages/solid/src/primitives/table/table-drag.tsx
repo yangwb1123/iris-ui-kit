@@ -1,9 +1,5 @@
-import {
-  createSortable,
-  reorderColumnsInList,
-  reorderRowsInList,
-  type SortableRect,
-} from '@iris-ui-kit/core'
+import { createSortable, type SortableRect } from '@iris-ui-kit/core/advanced'
+import { reorderColumnsInList, reorderRowsInList } from '@iris-ui-kit/core/table'
 import type { Accessor } from 'solid-js'
 import { useStore } from '../../useStore'
 import type { IrisTableColumn } from './types'

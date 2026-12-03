@@ -57,7 +57,7 @@ import {
   paginate,
   type DataViewColumn,
   type DataSourceQuery,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/data'
 import { useDataSource } from './data/useDataSource'
 import { IrisTabs } from './primitives/tabs/Tabs'
 import { IrisTabsList } from './primitives/tabs/TabsList'

@@ -1,6 +1,6 @@
 'use client'
 
-import { IrisTable, type IrisTableColumn } from '@iris-ui-kit/react'
+import { IrisTable, type IrisTableColumn } from '@iris-ui-kit/react/table'
 
 export interface TeamRow extends Record<string, unknown> {
   id: number

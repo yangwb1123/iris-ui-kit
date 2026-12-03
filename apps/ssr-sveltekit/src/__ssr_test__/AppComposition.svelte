@@ -17,8 +17,8 @@
     IrisDialogTitle,
     IrisDialogDescription,
     IrisDialogClose,
-    IrisTable,
   } from '@iris-ui-kit/svelte'
+  import { IrisTable } from '@iris-ui-kit/svelte/table'
   import { createThemeStore } from '@iris-ui-kit/theme'
   import { lightTheme, darkTheme } from '@iris-ui-kit/tokens'
 

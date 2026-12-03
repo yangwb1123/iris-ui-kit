@@ -1,5 +1,5 @@
 import * as React from 'react'
-import { createCalendarNav } from '@iris-ui-kit/core'
+import { createCalendarNav } from '@iris-ui-kit/core/viz'
 import { useI18n } from '../../i18n'
 import { useStore } from '../../useStore'
 import {

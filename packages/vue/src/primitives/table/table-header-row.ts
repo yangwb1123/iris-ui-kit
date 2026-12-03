@@ -1,9 +1,5 @@
-import {
-  clampColumnWidth,
-  resolveColumnWidth,
-  type HeaderCell,
-  type SortableState,
-} from '@iris-ui-kit/core'
+import { type SortableState } from '@iris-ui-kit/core/advanced'
+import { clampColumnWidth, resolveColumnWidth, type HeaderCell } from '@iris-ui-kit/core/table'
 import { h, shallowRef, type ExtractPropTypes, type Slots, type VNode } from 'vue'
 import type { UseI18nReturn } from '../../i18n'
 import { IrisCheckbox } from '../checkbox/Checkbox'
@@ -49,6 +45,11 @@ export interface TableHeaderRowContext {
   pinnedDragHandle: (column: TableColumn) => VNode | null
   pinOf: (column: TableColumn) => 'left' | 'right' | null
   pinnedStyle: (key: string) => Record<string, string>
+  stickyHeader: boolean
+  leadingTrackStyle: (
+    track: 'rowDrag' | 'sequence' | 'detail' | 'selection',
+    background?: string,
+  ) => Record<string, string>
   columnFadeAttr: (column: TableColumn) => 'in' | 'out' | undefined
   columnFadeStyle: (column: TableColumn) => Record<string, string> | null
   columnFadeAttrs: (column: TableColumn) => ColumnFadeAttrs
@@ -90,6 +91,8 @@ export function renderTableHeaderRow(ctx: TableHeaderRowContext): VNode {
         pinnedColumnsControlled: ctx.props.pinnedColumns !== undefined,
         columnPinMenu: ctx.props.columnPinMenu,
         pinnedStyle: ctx.pinnedStyle,
+        stickyHeader: ctx.stickyHeader,
+        leadingTrackStyle: ctx.leadingTrackStyle,
         onHeaderContextMenu: ctx.props.columnPinMenu ? ctx.handleHeaderContextMenu : undefined,
         columnFadeAttr: ctx.columnFadeAttr,
         columnFadeStyle: ctx.columnFadeStyle,
@@ -113,6 +116,7 @@ export function renderTableHeaderRow(ctx: TableHeaderRowContext): VNode {
           padding: '8px',
           background: 'var(--iris-surface)',
           borderBottom: '1px solid var(--iris-border)',
+          ...ctx.leadingTrackStyle('rowDrag', 'var(--iris-surface)'),
         },
       }),
     )
@@ -130,6 +134,7 @@ export function renderTableHeaderRow(ctx: TableHeaderRowContext): VNode {
           padding: '8px',
           background: 'var(--iris-surface)',
           borderBottom: '1px solid var(--iris-border)',
+          ...ctx.leadingTrackStyle('sequence', 'var(--iris-surface)'),
         },
       }),
     )
@@ -147,6 +152,7 @@ export function renderTableHeaderRow(ctx: TableHeaderRowContext): VNode {
           padding: '8px',
           background: 'var(--iris-surface)',
           borderBottom: '1px solid var(--iris-border)',
+          ...ctx.leadingTrackStyle('detail', 'var(--iris-surface)'),
         },
       }),
     )
@@ -165,6 +171,7 @@ export function renderTableHeaderRow(ctx: TableHeaderRowContext): VNode {
             padding: '8px 12px',
             background: 'var(--iris-surface)',
             borderBottom: '1px solid var(--iris-border)',
+            ...ctx.leadingTrackStyle('selection', 'var(--iris-surface)'),
           },
         },
         ctx.props.selectable === 'multi'
@@ -297,6 +304,16 @@ export function renderTableHeaderRow(ctx: TableHeaderRowContext): VNode {
       style: {
         display: 'grid',
         gridTemplateColumns: ctx.gridTemplate,
+        width: 'max-content',
+        minWidth: '100%',
+        ...(ctx.stickyHeader
+          ? {
+              position: 'sticky',
+              top: '0',
+              zIndex: '4',
+              background: 'var(--iris-surface)',
+            }
+          : {}),
       },
     },
     headerCells,

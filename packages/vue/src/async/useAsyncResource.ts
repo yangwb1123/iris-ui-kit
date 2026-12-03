@@ -15,7 +15,7 @@ import {
   type AsyncResourceConfig,
   type AsyncState,
   type AsyncStatus,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/data'
 
 export interface UseAsyncResourceOptions<T> extends AsyncResourceConfig<T> {
   /** Run `load()` (no params) once on mount. Default `false`. */

@@ -4,7 +4,7 @@ import {
   type RealtimeStatus,
   type RealtimeHandlers,
   type RealtimeOptions,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/advanced'
 
 /**
  * Solid bridge for `createReconnectingSource` — a realtime subscription with

@@ -19,6 +19,7 @@ import type {
   IrisTableSortState,
   IrisTableDensity,
   IrisTableToolbarConfig,
+  IrisTableViewport,
   IrisTableVirtualOptions,
   IrisTableTab,
   IrisTableViewConfig,
@@ -215,6 +216,13 @@ export interface IrisTableProps<Row extends Record<string, unknown> = Record<str
   /** Literal, case-insensitive query for display-only text-cell highlighting: mask → formatter ?? raw, with each string occurrence wrapped in `<mark data-iris-search-hit>`. Empty/absent is off and fail-closed; no bar, match state, callback, or write-back; renderCell remains untouched. Additive — default off. */
   searchHighlight?: string
   virtualScroll?: IrisTableVirtualOptions
+  /** Managed scroll viewport (iris 独有): bounded single scroll owner;
+   * ignored while `virtualScroll` owns the surface. Additive — default off. */
+  viewport?: IrisTableViewport
+  /** Pin the header row to the top of the scroll surface. Default off. */
+  stickyHeader?: boolean
+  /** Pin the summary row to the bottom of the scroll surface. Default off. */
+  stickyFooter?: boolean
   columnVirtualization?: boolean
   style?: JSX.CSSProperties
 }

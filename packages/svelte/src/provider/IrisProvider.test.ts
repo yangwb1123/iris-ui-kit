@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it } from 'vitest'
 import { render, cleanup } from '@testing-library/svelte'
-import { createPlugin } from '@iris-ui-kit/core'
+import { createPlugin } from '@iris-ui-kit/core/advanced'
 import IrisProviderHarness from './IrisProviderHarness.svelte'
 
 afterEach(cleanup)

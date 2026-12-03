@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import { act, cleanup, fireEvent, render } from '@testing-library/react'
-import { createTabsNav, type NavNode } from '@iris-ui-kit/core'
+import { createTabsNav, type NavNode } from '@iris-ui-kit/core/admin'
 import { IrisAdminLayout } from './AdminLayout'
 
 afterEach(cleanup)

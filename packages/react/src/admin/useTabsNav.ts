@@ -1,5 +1,5 @@
 import { useStore } from '../useStore'
-import type { TabsNav, TabItem } from '@iris-ui-kit/core'
+import type { TabsNav, TabItem } from '@iris-ui-kit/core/admin'
 
 export interface UseTabsNavReturn {
   tabs: TabItem[]

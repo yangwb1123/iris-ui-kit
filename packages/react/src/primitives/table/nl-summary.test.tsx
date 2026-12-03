@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import { act, cleanup, fireEvent, render } from '@testing-library/react'
-import { summarizeColumn } from '@iris-ui-kit/core'
+import { summarizeColumn } from '@iris-ui-kit/core/viz'
 import { IrisTable } from './Table'
 import type { IrisTableColumn, IrisTableContextMenuParams } from './types'
 

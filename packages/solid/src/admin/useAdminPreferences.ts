@@ -1,5 +1,5 @@
 import { onMount, type Accessor } from 'solid-js'
-import type { AdminPreferences, AdminPreferencesState } from '@iris-ui-kit/core'
+import type { AdminPreferences, AdminPreferencesState } from '@iris-ui-kit/core/admin'
 import { useStore } from '../useStore'
 
 export interface UseAdminPreferencesReturn {

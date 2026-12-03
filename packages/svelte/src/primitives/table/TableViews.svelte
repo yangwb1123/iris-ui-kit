@@ -1,10 +1,10 @@
 <script lang="ts">
+  import { type I18n } from '@iris-ui-kit/core'
   import {
     TABLE_VIEWS_SAVE_ITEM,
-    type I18n,
     type TableNamedView,
     type TableViewConfig,
-  } from '@iris-ui-kit/core'
+  } from '@iris-ui-kit/core/table'
   import type { IrisTableViewSnapshot } from './types'
 
   let {

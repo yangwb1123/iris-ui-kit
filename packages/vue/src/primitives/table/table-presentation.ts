@@ -5,6 +5,10 @@ import { tableProps } from './props'
 import type { IrisTableDensity } from './types'
 
 type TableRuntimeProps = Readonly<ExtractPropTypes<typeof tableProps>>
+
+/** number → px; CSS length strings pass through. */
+const cssSize = (value: number | string): string =>
+  typeof value === 'number' ? `${value}px` : value
 type TableRow = Record<string, unknown>
 type Translate = UseI18nReturn['t']
 
@@ -48,6 +52,15 @@ export interface TablePresentationContext {
 /** Compose the table surface with its surrounding Vue adapter chrome. */
 export function renderTablePresentation(ctx: TablePresentationContext): VNode | VNode[] {
   const virtualBodyOwnsHeader = ctx.headerRow === null && Boolean(ctx.props.virtualScroll)
+  const viewport = virtualBodyOwnsHeader ? undefined : ctx.props.viewport
+  const viewportStyle: Record<string, string> = viewport
+    ? {
+        overflow: 'auto',
+        ...(viewport.height !== undefined ? { height: cssSize(viewport.height) } : {}),
+        ...(viewport.minHeight !== undefined ? { minHeight: cssSize(viewport.minHeight) } : {}),
+        ...(viewport.maxHeight !== undefined ? { maxHeight: cssSize(viewport.maxHeight) } : {}),
+      }
+    : {}
   const rootNodes = [
     ctx.renderTabs(ctx.props.tableTabs),
     ctx.renderViews(),
@@ -80,6 +93,7 @@ export function renderTablePresentation(ctx: TablePresentationContext): VNode | 
         'data-printable': ctx.props.printable ? 'true' : undefined,
         'data-virtual': ctx.props.virtualScroll ? '' : undefined,
         'data-column-virtualized': ctx.props.columnVirtualization ? 'true' : undefined,
+        'data-iris-viewport': viewport ? '' : undefined,
         onKeydown:
           ctx.props.keyboardNavigation || ctx.props.cellRange || ctx.props.clipConfig
             ? (e: KeyboardEvent) => ctx.handleRootKeyDown(e)
@@ -115,6 +129,7 @@ export function renderTablePresentation(ctx: TablePresentationContext): VNode | 
               ? 'auto'
               : 'hidden',
           ...(ctx.responsiveOverflow && !virtualBodyOwnsHeader ? { overflowX: 'auto' } : {}),
+          ...viewportStyle,
           ...((ctx.attrs.style as Record<string, string> | undefined) ?? {}),
         },
       },

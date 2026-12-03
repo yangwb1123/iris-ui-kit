@@ -1,7 +1,7 @@
 import { describe, it, expect, afterEach, vi } from 'vitest'
 import { createSignal } from 'solid-js'
 import { render, cleanup, fireEvent, waitFor } from '@solidjs/testing-library'
-import { createPlugin } from '@iris-ui-kit/core'
+import { createPlugin } from '@iris-ui-kit/core/advanced'
 import { IrisProvider } from '../../provider'
 import { IrisTour } from './IrisTour'
 

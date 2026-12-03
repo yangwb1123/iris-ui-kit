@@ -1,7 +1,8 @@
 import * as React from 'react'
 import { installFloatingAnimations, ANIM_TOOLTIP } from '../../floating/animations'
 import { createPortal } from 'react-dom'
-import { createHoverIntent, type Placement } from '@iris-ui-kit/core'
+import { createHoverIntent } from '@iris-ui-kit/core'
+import { type Placement } from '@iris-ui-kit/core/advanced'
 import { useFloating } from '../../floating/useFloating'
 import { IrisSlot } from '../slot/Slot'
 

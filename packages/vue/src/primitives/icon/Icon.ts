@@ -1,11 +1,7 @@
 import { defineComponent, h, inject, type PropType, type VNode } from 'vue'
-import {
-  defaultIconRegistry,
-  normalizeIconNodes,
-  resolveThemedIcon,
-  type IrisIconNode,
-  type IrisIconRegistry,
-} from '@iris-ui-kit/icons'
+import { normalizeIconNodes, type IrisIconNode } from '@iris-ui-kit/icons'
+import { defaultIconRegistry, type IrisIconRegistry } from '@iris-ui-kit/icons/registry'
+import { resolveThemedIcon } from '@iris-ui-kit/icons/theme'
 import { IrisThemeKey } from '../../theme'
 
 /**

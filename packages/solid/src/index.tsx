@@ -14,7 +14,6 @@ export * from './skins'
 
 // ── Layouts + admin ───────────────────────────────────────────────────────────
 export * from './layouts'
-export * from './admin'
 
 // ── Primitives ───────────────────────────────────────────────────────────────
 export * from './floating'
@@ -42,7 +41,6 @@ export * from './primitives/list'
 export * from './primitives/card'
 export * from './primitives/image'
 export * from './primitives/aspect-ratio'
-export * from './primitives/watermark'
 export * from './primitives/accordion'
 export * from './primitives/checkbox'
 export * from './primitives/radio'
@@ -91,27 +89,16 @@ export * from './primitives/splitter'
 export * from './primitives/resizer'
 export * from './primitives/dragger'
 export * from './primitives/drag'
-export * from './primitives/masonry'
 export * from './primitives/marquee'
 export * from './primitives/virtual-scroll'
-export * from './primitives/table'
-export * from './primitives/tour'
 
 // ── Tier 5: Complex & Modules ─────────────────────────────────────────────────
 export * from './primitives/slot'
 export * from './primitives/calendar'
 export * from './primitives/date-picker'
-export * from './primitives/month-picker'
 export * from './primitives/date-range-picker'
 export * from './primitives/time-picker'
-export * from './primitives/command-palette'
-export * from './primitives/color-picker'
-export * from './primitives/mentions'
-export * from './primitives/cascader'
 export * from './primitives/tree'
-export * from './primitives/tree-select'
-export * from './primitives/transfer'
-export * from './primitives/carousel'
 
 // ── Utility modules ──────────────────────────────────────────────────────────
 export * from './behaviors'
@@ -133,19 +120,20 @@ export * from './error-boundary'
 // ── Framework-agnostic re-exports (mirror @iris-ui-kit/react / @iris-ui-kit/vue) ───────
 export {
   createStore,
-  createMachine,
-  composeEventHandlers,
-  generateId,
-  // NB: @iris-ui-kit/core's `mergeProps` is intentionally NOT re-exported here —
+  createMachine, // NB: @iris-ui-kit/core's `mergeProps` is intentionally NOT re-exported here —
   // it would shadow Solid's own `mergeProps`. Import it from @iris-ui-kit/core if needed.
   type Store,
   type Machine,
+} from '@iris-ui-kit/core'
+export {
+  composeEventHandlers,
+  generateId,
   type Side,
   type Align,
   type Placement,
   type Size,
   type Variant,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/advanced'
 
 export {
   applyTheme,

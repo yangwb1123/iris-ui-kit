@@ -9,7 +9,7 @@ import {
   watchEffect,
   type PropType,
 } from 'vue'
-import { createVirtualizer, type Virtualizer, type VirtualizerState } from '@iris-ui-kit/core'
+import { createVirtualizer, type Virtualizer, type VirtualizerState } from '@iris-ui-kit/core/grid'
 
 export interface IrisMentionOption {
   label: string

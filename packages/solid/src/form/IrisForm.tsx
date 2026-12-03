@@ -1,5 +1,5 @@
 import { type JSX } from 'solid-js'
-import type { FormStore, FormValues } from '@iris-ui-kit/core'
+import type { FormStore, FormValues } from '@iris-ui-kit/core/form'
 import { FormContext } from './context'
 
 /** Focus (and best-effort scroll to) the first errored named control in DOM order. */

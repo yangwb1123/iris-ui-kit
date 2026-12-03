@@ -1,5 +1,5 @@
 import { type ExtractPropTypes, h, type Slots, type VNode } from 'vue'
-import type { TreeRow } from '@iris-ui-kit/core'
+import type { TreeRow } from '@iris-ui-kit/core/data'
 import type { UseI18nReturn } from '../../i18n'
 import { IrisVirtualScroll } from '../virtual-scroll/VirtualScroll'
 import { tableProps } from './props'
@@ -47,6 +47,7 @@ function leadSummaryCells(ctx: TableBodyContentContext): VNode[] {
           alignItems: 'center',
           justifyContent: 'center',
           padding: '8px 12px',
+          ...ctx.leadingTrackStyle('rowDrag', 'var(--iris-surface)'),
         },
       }),
     )
@@ -62,6 +63,7 @@ function leadSummaryCells(ctx: TableBodyContentContext): VNode[] {
           alignItems: 'center',
           justifyContent: 'center',
           padding: '8px 12px',
+          ...ctx.leadingTrackStyle('sequence', 'var(--iris-surface)'),
         },
       }),
     )
@@ -77,6 +79,7 @@ function leadSummaryCells(ctx: TableBodyContentContext): VNode[] {
           alignItems: 'center',
           justifyContent: 'center',
           padding: '8px 12px',
+          ...ctx.leadingTrackStyle('detail', 'var(--iris-surface)'),
         },
       }),
     )
@@ -92,6 +95,7 @@ function leadSummaryCells(ctx: TableBodyContentContext): VNode[] {
           alignItems: 'center',
           justifyContent: 'center',
           padding: '8px 12px',
+          ...ctx.leadingTrackStyle('selection', 'var(--iris-surface)'),
         },
       }),
     )
@@ -132,6 +136,8 @@ export function renderTableBodyContent(ctx: TableBodyContentContext): TableBodyC
           getCellValue: ctx.getCellValue,
           pinOf: ctx.pinOf,
           pinnedStyle: ctx.pinnedStyle,
+          stickyFooter: ctx.props.stickyFooter,
+          leadingTrackStyle: ctx.leadingTrackStyle,
         })
       : null
 
@@ -193,6 +199,8 @@ export function renderTableBodyContent(ctx: TableBodyContentContext): TableBodyC
                 style: {
                   display: 'grid',
                   gridTemplateColumns: ctx.gridTemplate,
+                  width: 'max-content',
+                  minWidth: '100%',
                 },
               },
               [

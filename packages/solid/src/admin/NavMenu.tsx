@@ -1,14 +1,14 @@
 import { createEffect, createSignal, For, Show, type JSX } from 'solid-js'
 import {
   branchTrail,
-  createExpansion,
   findNavNode,
   findNavPath,
   firstLeaf,
   isBranch,
   visibleNav,
   type NavNode,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/admin'
+import { createExpansion } from '@iris-ui-kit/core/table'
 import { IrisIcon } from '../primitives/icon'
 import { useStore } from '../useStore'
 import { useI18n } from '../i18n'

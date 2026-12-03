@@ -1,14 +1,13 @@
+import { createStore, type Store } from '@iris-ui-kit/core'
 import {
-  createStore,
   readTableViews,
   TABLE_VIEWS_SAVE_ITEM,
   writeTableViews,
-  type Store,
   type TableNamedView,
   type TableViewConfig,
   type TableViewSnapshot,
   type TableViewStorage,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/table'
 import type { GridFeature, GridMethod } from '@iris-ui-kit/core/grid'
 
 export interface GridViewsState<Snapshot extends TableViewSnapshot> {

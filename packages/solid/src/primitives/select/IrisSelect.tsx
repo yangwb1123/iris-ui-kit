@@ -15,15 +15,13 @@ import { useDismiss } from '../../floating/useDismiss'
 import { useI18n } from '../../i18n'
 import { SelectOptions } from './SelectOptions'
 import { SELECT_LISTBOX_MAX_HEIGHT, SELECT_ROW_HEIGHT, SELECT_SIZE_MAP } from './select-constants'
+import { createVirtualizer, type Virtualizer, type VirtualizerState } from '@iris-ui-kit/core/grid'
 import {
   createKeyboardNav,
-  createVirtualizer,
   type KeyboardNavAction,
   type Placement,
   type Size,
-  type Virtualizer,
-  type VirtualizerState,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/advanced'
 
 export type IrisSelectSize = Size
 

@@ -16,13 +16,11 @@ import {
   IrisPagination,
   IrisSelect,
   IrisStack,
-  IrisTable,
   useResourceController,
   useToast,
   type IrisSelectItem,
-  type IrisTableColumn,
-  type IrisTableSortState,
 } from '@iris-ui-kit/react'
+import { IrisTable, type IrisTableColumn, type IrisTableSortState } from '@iris-ui-kit/react/table'
 import {
   createUser,
   fetchUsers,

@@ -1,6 +1,6 @@
 <script lang="ts">
   // Test fixture: drives IrisAdminLayout with a content render-prop Snippet.
-  import type { NavNode, TabsNav } from '@iris-ui-kit/core'
+  import type { NavNode, TabsNav } from '@iris-ui-kit/core/admin'
   import IrisAdminLayout from './AdminLayout.svelte'
   import type { IrisAdminContentWidth, IrisAdminLayoutMode, IrisAdminMenuAlign } from './types'
 

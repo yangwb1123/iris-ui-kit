@@ -1,5 +1,9 @@
 import * as React from 'react'
-import { composeFeatures, hasComposableFeatures, type ComposableFeature } from '@iris-ui-kit/core'
+import {
+  composeFeatures,
+  hasComposableFeatures,
+  type ComposableFeature,
+} from '@iris-ui-kit/core/advanced'
 import { IrisResizable, type IrisResizableProps } from './Resizable'
 import { IrisMovable, type IrisMovableProps } from './Movable'
 import { IrisSortable, type IrisSortableProps } from './Sortable'

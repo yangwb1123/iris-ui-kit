@@ -1,6 +1,6 @@
 <script lang="ts">
   import { onMount } from 'svelte'
-  import type { CellEditState } from '@iris-ui-kit/core'
+  import type { CellEditState } from '@iris-ui-kit/core/table'
   import type {
     GridCore,
     GridEditingCommit,

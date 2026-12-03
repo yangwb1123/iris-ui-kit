@@ -1,5 +1,5 @@
 import { describe, it, expect, vi } from 'vitest'
-import { runPlugins } from '@iris-ui-kit/core'
+import { runPlugins } from '@iris-ui-kit/core/advanced'
 import {
   createProTableStore,
   pinnedStyle,

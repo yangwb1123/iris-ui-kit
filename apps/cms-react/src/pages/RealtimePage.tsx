@@ -3,7 +3,7 @@ import {
   createReconnectingSource,
   type RealtimeSource,
   type RealtimeStatus,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/advanced'
 import { IrisBadge } from '@iris-ui-kit/react'
 
 interface StockTick {

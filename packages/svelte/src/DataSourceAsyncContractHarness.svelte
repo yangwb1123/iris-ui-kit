@@ -20,7 +20,7 @@
   //
   // Svelte-5 reserved-word note: the bridge's reactive accessor is `ds.state`; we
   // deliberately do NOT introduce a local `$state`-backed variable named `state`.
-  import { createClientDataSource, type DataViewColumn } from '@iris-ui-kit/core'
+  import { createClientDataSource, type DataViewColumn } from '@iris-ui-kit/core/data'
   import { useDataSource } from './data/useDataSource.svelte'
 
   interface DsRow extends Record<string, unknown> {

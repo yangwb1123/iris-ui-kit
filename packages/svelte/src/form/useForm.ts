@@ -7,7 +7,7 @@ import {
   type FormState,
   type FormStore,
   type FormValues,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/form'
 
 export interface UseFormReturn<V extends FormValues> {
   form: FormStore<V>

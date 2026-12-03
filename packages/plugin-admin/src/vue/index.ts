@@ -1,5 +1,5 @@
 import { computed, defineComponent, h, ref, type PropType, type VNode } from 'vue'
-import { IrisAdminLayout } from '@iris-ui-kit/vue'
+import { IrisAdminLayout } from '@iris-ui-kit/vue/admin'
 import {
   firstNavLeafKey,
   normalizeAdminSchema,

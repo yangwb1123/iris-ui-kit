@@ -1,6 +1,6 @@
 import { createMemo, createSignal, For, onCleanup, type JSX } from 'solid-js'
 import { FormContext } from '@iris-ui-kit/solid/form'
-import type { FormStore, FormValues } from '@iris-ui-kit/core'
+import type { FormStore, FormValues } from '@iris-ui-kit/core/form'
 import { type FieldSpec, type FormBuilder } from '../core'
 import { FieldControl } from './fields'
 import { FormBuilderActions } from './form-actions'

@@ -11,7 +11,8 @@ import {
   type PropType,
   type VNode,
 } from 'vue'
-import { createHoverIntent, type Placement } from '@iris-ui-kit/core'
+import { createHoverIntent } from '@iris-ui-kit/core'
+import { type Placement } from '@iris-ui-kit/core/advanced'
 import { useFloating } from '../floating/useFloating'
 import { composeRefs, findFirstElement, mergeSlotProps } from '../slot/Slot'
 /**

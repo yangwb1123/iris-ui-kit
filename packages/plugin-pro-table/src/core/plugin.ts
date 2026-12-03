@@ -1,4 +1,4 @@
-import { createPlugin } from '@iris-ui-kit/core'
+import { createPlugin } from '@iris-ui-kit/core/advanced'
 import { proTableTokens } from './view'
 
 /**

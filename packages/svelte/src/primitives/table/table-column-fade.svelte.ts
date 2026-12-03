@@ -8,7 +8,7 @@ import {
   startColumnFade,
   type ColumnFadeEntry,
   type ColumnFadeOverlay,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/table'
 import { onDestroy, tick } from 'svelte'
 import type { IrisTableColumn } from './types'
 

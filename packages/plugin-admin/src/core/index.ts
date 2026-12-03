@@ -1,7 +1,7 @@
-import { createPlugin } from '@iris-ui-kit/core'
+import { createPlugin } from '@iris-ui-kit/core/advanced'
 import { adminMessageDefaults } from './types'
 
-export type { NavNode } from '@iris-ui-kit/core'
+export type { NavNode } from '@iris-ui-kit/core/admin'
 export {
   adminMessageDefaults,
   type AdminActionHandler,

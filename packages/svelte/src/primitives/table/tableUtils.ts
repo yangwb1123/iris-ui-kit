@@ -1,8 +1,9 @@
+import { computeVisibleColumnIndices, resolveGridTemplateColumns } from '@iris-ui-kit/core/grid'
+import { type FormulaTables } from '@iris-ui-kit/core/viz'
 import {
   applyTableMask,
   clampColumnWidth,
   COLUMN_RESIZE_STEP,
-  computeVisibleColumnIndices,
   DEFAULT_COLUMN_MIN_WIDTH,
   DEFAULT_COLUMN_WIDTH,
   filterTableRows,
@@ -12,10 +13,8 @@ import {
   materializeTableFormulaValues,
   resolveColumnWidth,
   resolveTableColumnValue,
-  resolveGridTemplateColumns,
   resolveInitialWidth,
-  type FormulaTables,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/table'
 import type {
   IrisTableColumn,
   IrisTableSortState,

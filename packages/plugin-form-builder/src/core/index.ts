@@ -1,13 +1,13 @@
 import {
   createFormStore,
-  createPlugin,
   type FieldErrors,
   type FormState,
   type FormStore,
   type FormValues,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/form'
+import { createPlugin } from '@iris-ui-kit/core/advanced'
 
-export type { FormValues } from '@iris-ui-kit/core'
+export type { FormValues } from '@iris-ui-kit/core/form'
 
 /**
  * `@iris-ui-kit/plugin-form-builder` — render a working, validated form from a

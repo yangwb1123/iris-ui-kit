@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react'
-import { createDisposableScope, type DisposableScope } from '@iris-ui-kit/core'
+import { createDisposableScope, type DisposableScope } from '@iris-ui-kit/core/advanced'
 
 /**
  * React bridge for `createDisposableScope` — creates a disposable scope that

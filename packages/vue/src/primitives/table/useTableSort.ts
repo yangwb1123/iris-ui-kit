@@ -1,10 +1,10 @@
 import { computed, ref, toValue, type ComputedRef, type MaybeRefOrGetter, type Ref } from 'vue'
+import { type FormulaTables } from '@iris-ui-kit/core/viz'
 import {
   createTableMultiSortComparator,
   createTableSortComparator,
   sortTableRows,
-  type FormulaTables,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/table'
 import { getCellValue } from './table-helpers'
 import type { IrisTableColumn, IrisTableSortState } from './types'
 

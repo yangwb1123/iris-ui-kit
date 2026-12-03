@@ -1,10 +1,10 @@
 import * as React from 'react'
-import { createSelectionModel, type SelectionModel } from '@iris-ui-kit/core'
+import { createSelectionModel, type SelectionModel } from '@iris-ui-kit/core/table'
 import {
   createKeyboardNav,
   type KeyboardNavAction,
   type KeyboardNavController,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/advanced'
 import { useStore } from '../../useStore'
 import {
   ToggleGroupContext,

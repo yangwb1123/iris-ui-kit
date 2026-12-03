@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { defineComponent, h, nextTick } from 'vue'
 import { mount } from '@vue/test-utils'
-import type { GroupedViewConfig } from '@iris-ui-kit/core'
+import type { GroupedViewConfig } from '@iris-ui-kit/core/data'
 import { useGroupedView, type UseGroupedView } from './useGroupedView'
 
 interface Row extends Record<string, unknown> {

@@ -1,4 +1,5 @@
-import { createStore, createPlugin } from '@iris-ui-kit/core'
+import { createStore } from '@iris-ui-kit/core'
+import { createPlugin } from '@iris-ui-kit/core/advanced'
 
 /**
  * `@iris-ui-kit/plugin-kanban` — render a drag-and-drop Kanban board from a

@@ -1,7 +1,9 @@
 <script lang="ts">
-  import { compareValues, createReconnectingSource, createDisposableScope } from '@iris-ui-kit/core'
+  import { compareValues } from '@iris-ui-kit/core/data'
+  import { createReconnectingSource, createDisposableScope } from '@iris-ui-kit/core/advanced'
   import { onMount, onDestroy } from 'svelte'
-  import { IrisBadge, type IrisTableColumn, type IrisTableSortState } from '@iris-ui-kit/svelte'
+  import { IrisBadge } from '@iris-ui-kit/svelte'
+  import { type IrisTableColumn, type IrisTableSortState } from '@iris-ui-kit/svelte/table'
 
   interface Row extends Record<string, unknown> {
     id: number

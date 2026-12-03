@@ -1,4 +1,4 @@
-import { splitSearchHits } from '@iris-ui-kit/core'
+import { splitSearchHits } from '@iris-ui-kit/core/viz'
 import type { JSX } from 'solid-js'
 import { SEARCH_HIT_STYLE } from './styles'
 

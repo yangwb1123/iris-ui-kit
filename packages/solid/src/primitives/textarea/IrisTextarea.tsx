@@ -1,5 +1,5 @@
 import { createEffect, createSignal, mergeProps, onMount, splitProps, type JSX } from 'solid-js'
-import type { Size } from '@iris-ui-kit/core'
+import type { Size } from '@iris-ui-kit/core/advanced'
 
 export type IrisTextareaSize = Size
 

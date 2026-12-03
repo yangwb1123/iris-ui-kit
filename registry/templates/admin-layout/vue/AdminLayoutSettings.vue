@@ -1,11 +1,10 @@
 <script setup lang="ts">
+import { IrisButton, IrisCard } from '@iris-ui-kit/vue'
 import {
-  IrisButton,
-  IrisCard,
   useAdminPreferences,
   type AdminPreferences,
   type AdminPreferencesState,
-} from '@iris-ui-kit/vue'
+} from '@iris-ui-kit/vue/admin'
 
 const props = defineProps<{ preferences: AdminPreferences }>()
 const preferences = useAdminPreferences(props.preferences, false)

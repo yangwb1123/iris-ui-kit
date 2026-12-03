@@ -1,5 +1,5 @@
 import { createCmsNavigation } from '@iris-ui-kit/cms-shared'
-import type { NavNode } from '@iris-ui-kit/vue'
+import { type NavNode } from '@iris-ui-kit/vue/admin'
 
 /**
  * Shared workspace navigation plus dedicated component showcase pages.

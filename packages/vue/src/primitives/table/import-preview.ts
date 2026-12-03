@@ -1,5 +1,5 @@
 import { h, Teleport, type VNode } from 'vue'
-import { previewColumnsFromRows } from '@iris-ui-kit/core'
+import { previewColumnsFromRows } from '@iris-ui-kit/core/table'
 import type { UseI18nReturn } from '../../i18n'
 
 type Translate = UseI18nReturn['t']

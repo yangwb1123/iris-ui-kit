@@ -1,11 +1,7 @@
 <script lang="ts">
-  import {
-    createSelectionModel,
-    createKeyboardNav,
-    resolveDataState,
-    type KeyboardNavAction,
-    type SelectionKey,
-  } from '@iris-ui-kit/core'
+  import { resolveDataState } from '@iris-ui-kit/core'
+  import { createKeyboardNav, type KeyboardNavAction } from '@iris-ui-kit/core/advanced'
+  import { createSelectionModel, type SelectionKey } from '@iris-ui-kit/core/table'
   import { toStore } from '../../useStore'
   import { styleToString, mergeStyle } from '../../internal/style'
   import { useI18n } from '../../i18n'

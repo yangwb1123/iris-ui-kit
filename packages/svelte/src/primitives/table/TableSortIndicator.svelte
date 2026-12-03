@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { resolveTableSortInfo } from '@iris-ui-kit/core'
+  import { resolveTableSortInfo } from '@iris-ui-kit/core/table'
   import IrisIcon from '../icon/IrisIcon.svelte'
   import type { IrisTableColumn, IrisTableSortState } from './types'
 

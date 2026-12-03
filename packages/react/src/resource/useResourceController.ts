@@ -4,7 +4,7 @@ import {
   type ResourceController,
   type ResourceControllerConfig,
   type ResourceState,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/data'
 import { useStore } from '../useStore'
 
 export interface UseResourceController<T> extends ResourceController<T> {

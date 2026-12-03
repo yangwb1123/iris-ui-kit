@@ -1,6 +1,7 @@
-import type { FilterOperator, FilterRule, Store } from '@iris-ui-kit/core'
+import type { Store } from '@iris-ui-kit/core'
+import type { FilterOperator, FilterRule } from '@iris-ui-kit/core/data'
 
-export type { FilterOperator, FilterRule } from '@iris-ui-kit/core'
+export type { FilterOperator, FilterRule } from '@iris-ui-kit/core/data'
 
 export type QueryColumnType = 'string' | 'number' | 'date' | 'enum' | 'boolean'
 

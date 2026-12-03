@@ -2,7 +2,7 @@ import * as React from 'react'
 import { createPortal } from 'react-dom'
 import { useFloating } from '../../floating/useFloating'
 import { useDismiss } from '../../floating/useDismiss'
-import { valueDistribution } from '@iris-ui-kit/core'
+import { valueDistribution } from '@iris-ui-kit/core/viz'
 
 /** Values shown before the "其余 N 个" fold (vxe has no equivalent — batch AM). */
 const DISTRIBUTION_TOP = 20

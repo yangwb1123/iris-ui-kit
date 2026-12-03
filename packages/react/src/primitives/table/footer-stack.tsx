@@ -153,6 +153,8 @@ export function TableFooterStack<Row extends Record<string, unknown>>({
             style={{
               display: 'grid',
               gridTemplateColumns,
+              width: 'max-content',
+              minWidth: '100%',
               fontWeight: 600,
               borderTop: rowIndex === 0 ? '2px solid var(--iris-border)' : borderStyle,
               background: 'var(--iris-surface)',
@@ -215,6 +217,8 @@ export function TableFooterStack<Row extends Record<string, unknown>>({
               style={{
                 display: 'grid',
                 gridTemplateColumns,
+                width: 'max-content',
+                minWidth: '100%',
                 fontWeight: 600,
                 background: 'var(--iris-surface)',
               }}

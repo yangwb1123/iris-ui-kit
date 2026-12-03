@@ -9,7 +9,7 @@
  *   </IrisSortable>
  */
 import * as React from 'react'
-import { createSortable, type SortableState } from '@iris-ui-kit/core'
+import { createSortable, type SortableState } from '@iris-ui-kit/core/advanced'
 
 export interface IrisSortableProps<T = string> {
   items: readonly T[]

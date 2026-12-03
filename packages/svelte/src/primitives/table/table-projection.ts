@@ -1,4 +1,4 @@
-import { reconcileProjectedRows } from '@iris-ui-kit/core'
+import { reconcileProjectedRows } from '@iris-ui-kit/core/table'
 type TableRow = Record<string, unknown>
 
 export function createTableClipboardRowReconciler(options: {

@@ -1,5 +1,5 @@
 import * as React from 'react'
-import { createSelectionModel, type SelectionModel } from '@iris-ui-kit/core'
+import { createSelectionModel, type SelectionModel } from '@iris-ui-kit/core/table'
 import { useStore } from '../../useStore'
 import { useI18n } from '../../i18n'
 import { IrisVirtualScroll } from '../virtual-scroll/VirtualScroll'

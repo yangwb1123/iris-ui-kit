@@ -1,11 +1,7 @@
 import { createSignal, onCleanup, type JSX } from 'solid-js'
-import { createReconnectingSource, createDisposableScope } from '@iris-ui-kit/core'
-import {
-  IrisTable,
-  IrisBadge,
-  type IrisTableColumn,
-  type IrisTableSortState,
-} from '@iris-ui-kit/solid'
+import { createReconnectingSource, createDisposableScope } from '@iris-ui-kit/core/advanced'
+import { IrisBadge } from '@iris-ui-kit/solid'
+import { IrisTable, type IrisTableColumn, type IrisTableSortState } from '@iris-ui-kit/solid/table'
 
 interface Row extends Record<string, unknown> {
   id: number

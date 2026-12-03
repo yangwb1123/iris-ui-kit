@@ -1,5 +1,5 @@
 import { computed, defineComponent, h, ref, watch, type PropType } from 'vue'
-import { createKeyboardNav } from '@iris-ui-kit/core'
+import { createKeyboardNav } from '@iris-ui-kit/core/advanced'
 import { useI18n } from '../../i18n'
 import { useDataState } from '../../motion'
 

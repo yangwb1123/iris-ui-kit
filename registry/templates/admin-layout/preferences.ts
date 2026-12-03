@@ -3,7 +3,7 @@ import {
   createTabsNav,
   localStorageAdminPreferencesStorage,
   type TabItem,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/admin'
 
 /** Persistent chrome preferences for the installed admin layout. */
 export function createAdminLayoutPreferences(storageKey = 'admin-layout-preferences') {

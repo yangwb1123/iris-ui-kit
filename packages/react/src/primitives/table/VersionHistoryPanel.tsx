@@ -1,7 +1,8 @@
 import * as React from 'react'
 import { createPortal } from 'react-dom'
 import { useFloating } from '../../floating/useFloating'
-import { formatClock, type VersionHistory } from '@iris-ui-kit/core'
+import { formatClock } from '@iris-ui-kit/core'
+import { type VersionHistory } from '@iris-ui-kit/core/advanced'
 
 interface TableVersionHistoryPanelProps<Row extends Record<string, unknown>> {
   open: boolean

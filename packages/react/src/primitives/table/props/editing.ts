@@ -1,4 +1,4 @@
-import type * as Core from '@iris-ui-kit/core'
+import type { IrisTableKeyAction } from '@iris-ui-kit/core/advanced'
 import type * as TableTypes from '../types'
 export interface IrisTableEditingProps<
   Row extends Record<string, unknown> = Record<string, unknown>,
@@ -259,7 +259,7 @@ export interface IrisTableEditingProps<
    * invalid specs (`''` / `'Meta'` / `'Ctrl+'` …) are dropped fail-closed —
    * the action keeps its default. Modifiers match exactly: `Ctrl+Shift+Z`
    * redoes, `Alt+Ctrl+Z` is inert. Additive — default off (defaults unchanged). */
-  keymap?: Partial<Record<Core.IrisTableKeyAction, string>>
+  keymap?: Partial<Record<IrisTableKeyAction, string>>
   /** Batch DJ (iris 独有 — vxe keyboardConfig has no focus gate): shortcut
    * scope for the table's WINDOW keydown listeners (undo/redo, clip
    * copy/paste, fnr Ctrl+F + Escape, batch-edit Escape). `hotkeyScope`

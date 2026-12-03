@@ -1,6 +1,6 @@
 <script lang="ts">
   import { setContext } from 'svelte'
-  import { runPlugins } from '@iris-ui-kit/core'
+  import { runPlugins } from '@iris-ui-kit/core/advanced'
   import { applyCssVars } from '@iris-ui-kit/theme'
   import ThemeProvider from '../theme/ThemeProvider.svelte'
   import SkinProvider from '../skins/SkinProvider.svelte'

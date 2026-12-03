@@ -1,7 +1,7 @@
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import { cleanup, fireEvent, render, waitFor } from '@testing-library/svelte'
 import IrisTable from './IrisTable.svelte'
-import { TABLE_VIEWS_SAVE_ITEM } from '@iris-ui-kit/core'
+import { TABLE_VIEWS_SAVE_ITEM } from '@iris-ui-kit/core/table'
 
 afterEach(cleanup)
 

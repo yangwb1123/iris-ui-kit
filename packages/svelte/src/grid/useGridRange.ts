@@ -5,7 +5,7 @@ import {
   type GridRangeChange,
   type GridRangeModel,
 } from '@iris-ui-kit/core/grid'
-import type { CellRange, CellRangeState } from '@iris-ui-kit/core'
+import type { CellRange, CellRangeState } from '@iris-ui-kit/core/advanced'
 import { toStore } from '../useStore'
 
 export interface UseGridRangeOptions {

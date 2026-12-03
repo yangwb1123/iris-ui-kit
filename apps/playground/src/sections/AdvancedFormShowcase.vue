@@ -3,15 +3,14 @@ import { computed, ref } from 'vue'
 import {
   IrisSlider,
   IrisRangeSlider,
-  IrisColorPicker,
   IrisFileUpload,
   IrisSelect,
   IrisFormField,
-  IrisTransfer,
   type IrisFileUploadFile,
-  type IrisTransferItem,
   type IrisRangeSliderValue,
 } from '@iris-ui-kit/vue'
+import { IrisTransfer, type IrisTransferItem } from '@iris-ui-kit/vue/transfer'
+import { IrisColorPicker } from '@iris-ui-kit/vue/color-picker'
 
 const volume = ref(40)
 const range = ref<IrisRangeSliderValue>([20, 80])

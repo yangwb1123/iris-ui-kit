@@ -1,11 +1,11 @@
 import { describe, expect, it, vi } from 'vitest'
+import { createIconRegistry } from './registry'
 import {
-  createIconRegistry,
   createIconifyProvider,
-  renderIconSvg,
   type IconifyFetch,
   type IconifyFetchResponse,
-} from './index'
+} from './iconify-provider'
+import { renderIconSvg } from './render'
 
 function iconifyResponse(prefix: string, icons: Record<string, unknown>): IconifyFetchResponse {
   return {

@@ -1,4 +1,5 @@
-import { createStore, type FilterOperator, type FilterRule } from '@iris-ui-kit/core'
+import { createStore } from '@iris-ui-kit/core'
+import { type FilterOperator, type FilterRule } from '@iris-ui-kit/core/data'
 import {
   compileQuery,
   filterByQuery,

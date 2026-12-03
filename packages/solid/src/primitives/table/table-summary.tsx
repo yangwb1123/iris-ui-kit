@@ -1,4 +1,4 @@
-import { projectTableSummary } from '@iris-ui-kit/core'
+import { projectTableSummary } from '@iris-ui-kit/core/table'
 import { createMemo, For, Show, type Accessor, type JSX } from 'solid-js'
 import type { IrisTableColumn } from './types'
 import type { TableColumnFadeController } from './table-column-fade'
@@ -12,6 +12,11 @@ interface TableSummaryProps<Row extends Record<string, unknown>> {
   getCellValue: (row: Row, column: IrisTableColumn<Row>) => unknown
   pinOf: (column: IrisTableColumn<Row>) => 'left' | 'right' | null
   pinnedStyle: (key: string) => JSX.CSSProperties | null
+  stickyFooter: boolean
+  leadingTrackStyle: (
+    track: 'rowDrag' | 'sequence' | 'detail' | 'selection',
+    background?: string,
+  ) => JSX.CSSProperties | null
   rowDrag?: { onReorder: (rows: Row[]) => void }
   seq?: boolean
   hasDetail: Accessor<boolean>
@@ -46,19 +51,51 @@ export function TableSummary<Row extends Record<string, unknown>>(
           'font-weight': '600',
           'border-top': '2px solid var(--iris-border)',
           background: 'var(--iris-surface)',
+          width: 'max-content',
+          'min-width': '100%',
+          ...(props.stickyFooter
+            ? {
+                position: 'sticky',
+                bottom: '0',
+                'z-index': 3,
+                background: 'var(--iris-surface)',
+              }
+            : {}),
         }}
       >
         <Show when={props.rowDrag}>
-          <div role="cell" data-iris-table-cell="__drag" style={spacerStyle} />
+          <div
+            role="cell"
+            data-iris-table-cell="__drag"
+            style={{ ...spacerStyle, ...props.leadingTrackStyle('rowDrag', 'var(--iris-surface)') }}
+          />
         </Show>
         <Show when={props.seq}>
-          <div role="cell" data-iris-table-cell="__seq" style={spacerStyle} />
+          <div
+            role="cell"
+            data-iris-table-cell="__seq"
+            style={{
+              ...spacerStyle,
+              ...props.leadingTrackStyle('sequence', 'var(--iris-surface)'),
+            }}
+          />
         </Show>
         <Show when={props.hasDetail()}>
-          <div role="cell" data-iris-table-cell="__expand" style={spacerStyle} />
+          <div
+            role="cell"
+            data-iris-table-cell="__expand"
+            style={{ ...spacerStyle, ...props.leadingTrackStyle('detail', 'var(--iris-surface)') }}
+          />
         </Show>
         <Show when={props.selectable !== 'none'}>
-          <div role="cell" data-iris-table-cell="__selection" style={spacerStyle} />
+          <div
+            role="cell"
+            data-iris-table-cell="__selection"
+            style={{
+              ...spacerStyle,
+              ...props.leadingTrackStyle('selection', 'var(--iris-surface)'),
+            }}
+          />
         </Show>
         <For each={props.leafColumns()}>
           {(column, colIndexAccessor) => {

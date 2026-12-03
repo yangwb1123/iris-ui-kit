@@ -1,4 +1,4 @@
-import type { NavNode } from '@iris-ui-kit/core'
+import type { NavNode } from '@iris-ui-kit/core/admin'
 import { isCmsWorkspaceRoute } from './workspace-controller'
 import type { CmsWorkspaceRoute } from './workspace-types'
 

@@ -1,5 +1,5 @@
 import * as React from 'react'
-import { type VirtualizerState } from '@iris-ui-kit/core'
+import { type VirtualizerState } from '@iris-ui-kit/core/grid'
 import type { IrisSelectItem } from './types'
 import { SelectOption } from './SelectOption'
 

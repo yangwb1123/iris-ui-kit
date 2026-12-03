@@ -1,5 +1,5 @@
-import * as core from '@iris-ui-kit/core'
-import type { Virtualizer } from '@iris-ui-kit/core'
+import * as core from '@iris-ui-kit/core/grid'
+import type { Virtualizer } from '@iris-ui-kit/core/grid'
 import { describe, it, expect, afterEach, vi } from 'vitest'
 import { render, cleanup } from '@testing-library/svelte'
 import { tick } from 'svelte'

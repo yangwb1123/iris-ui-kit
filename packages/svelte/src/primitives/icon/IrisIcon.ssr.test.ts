@@ -1,7 +1,7 @@
 // @vitest-environment node
 import { describe, expect, it } from 'vitest'
 import { render } from 'svelte/server'
-import { createIconRegistry } from '@iris-ui-kit/icons'
+import { createIconRegistry } from '@iris-ui-kit/icons/registry'
 import IrisIcon from './IrisIcon.svelte'
 
 const SVG_NS = 'http://www.w3.org/2000/svg'

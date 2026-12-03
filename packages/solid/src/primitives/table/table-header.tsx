@@ -3,8 +3,8 @@ import {
   countLeadingGridTracks,
   leadingGridTrack,
   type GridLeadingTrack,
-  type HeaderCell,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/grid'
+import { type HeaderCell } from '@iris-ui-kit/core/table'
 import type { IrisTableColumn } from './types'
 import type { TableColumnFadeController } from './table-column-fade'
 import { PinnedDragHandle } from './table-pinned-drag-handle'
@@ -39,6 +39,11 @@ export interface GroupedHeaderProps<Row extends TableRow> {
   columnFade: TableColumnFadeController<Row>
   pinOf: (column: IrisTableColumn<Row>) => 'left' | 'right' | null
   pinnedStyle: (key: string) => JSX.CSSProperties | null
+  stickyHeader: boolean
+  leadingTrackStyle: (
+    track: 'rowDrag' | 'sequence' | 'detail' | 'selection',
+    background?: string,
+  ) => JSX.CSSProperties | null
   pinnedDrag: boolean | undefined
   pinnedBoundaryKey: Accessor<string | null>
   resolvePinnedCount: (dx: number) => number
@@ -72,13 +77,28 @@ export function TableGroupedHeader<Row extends TableRow>(
           display: 'grid',
           'grid-template-columns': props.gridTemplate(),
           'grid-template-rows': `repeat(${props.matrix()!.length}, auto)`,
+          width: 'max-content',
+          'min-width': '100%',
+          ...(props.stickyHeader
+            ? {
+                position: 'sticky',
+                top: '0',
+                'z-index': 4,
+                background: 'var(--iris-surface)',
+              }
+            : {}),
         }}
       >
         <Show when={props.rowDrag}>
           <div
             role="columnheader"
             data-iris-table-header="__drag"
-            style={{ 'grid-column': utilityTrack('rowDrag'), 'grid-row': '1 / -1' }}
+            style={{
+              'grid-column': utilityTrack('rowDrag'),
+              'grid-row': '1 / -1',
+              background: 'var(--iris-surface)',
+              ...props.leadingTrackStyle('rowDrag', 'var(--iris-surface)'),
+            }}
           />
         </Show>
         <Show when={props.seq}>
@@ -94,6 +114,7 @@ export function TableGroupedHeader<Row extends TableRow>(
               padding: '8px',
               background: 'var(--iris-surface)',
               'border-bottom': '1px solid var(--iris-border)',
+              ...props.leadingTrackStyle('sequence', 'var(--iris-surface)'),
             }}
           />
         </Show>
@@ -103,6 +124,8 @@ export function TableGroupedHeader<Row extends TableRow>(
             style={{
               'grid-column': utilityTrack('detail'),
               'grid-row': '1 / -1',
+              background: 'var(--iris-surface)',
+              ...props.leadingTrackStyle('detail', 'var(--iris-surface)'),
             }}
           />
         </Show>
@@ -118,6 +141,7 @@ export function TableGroupedHeader<Row extends TableRow>(
               padding: '8px',
               background: 'var(--iris-surface)',
               'border-bottom': '1px solid var(--iris-border)',
+              ...props.leadingTrackStyle('selection', 'var(--iris-surface)'),
             }}
           >
             <Show when={props.selectable === 'multi'}>
@@ -253,6 +277,11 @@ export interface FlatHeaderProps<Row extends TableRow> {
   columnFade: TableColumnFadeController<Row>
   pinOf: (column: IrisTableColumn<Row>) => 'left' | 'right' | null
   pinnedStyle: (key: string) => JSX.CSSProperties | null
+  stickyHeader: boolean
+  leadingTrackStyle: (
+    track: 'rowDrag' | 'sequence' | 'detail' | 'selection',
+    background?: string,
+  ) => JSX.CSSProperties | null
   pinnedDrag: boolean | undefined
   pinnedBoundaryKey: Accessor<string | null>
   resolvePinnedCount: (dx: number) => number
@@ -275,6 +304,16 @@ export function TableFlatHeader<Row extends TableRow>(props: FlatHeaderProps<Row
         style={{
           display: 'grid',
           'grid-template-columns': props.gridTemplate(),
+          width: 'max-content',
+          'min-width': '100%',
+          ...(props.stickyHeader
+            ? {
+                position: 'sticky',
+                top: '0',
+                'z-index': 4,
+                background: 'var(--iris-surface)',
+              }
+            : {}),
         }}
       >
         <Show when={props.rowDrag}>
@@ -288,6 +327,7 @@ export function TableFlatHeader<Row extends TableRow>(props: FlatHeaderProps<Row
               padding: '8px',
               background: 'var(--iris-surface)',
               'border-bottom': '1px solid var(--iris-border)',
+              ...props.leadingTrackStyle('rowDrag', 'var(--iris-surface)'),
             }}
           />
         </Show>
@@ -302,6 +342,7 @@ export function TableFlatHeader<Row extends TableRow>(props: FlatHeaderProps<Row
               padding: '8px',
               background: 'var(--iris-surface)',
               'border-bottom': '1px solid var(--iris-border)',
+              ...props.leadingTrackStyle('sequence', 'var(--iris-surface)'),
             }}
           />
         </Show>
@@ -316,6 +357,7 @@ export function TableFlatHeader<Row extends TableRow>(props: FlatHeaderProps<Row
               padding: '8px',
               background: 'var(--iris-surface)',
               'border-bottom': '1px solid var(--iris-border)',
+              ...props.leadingTrackStyle('detail', 'var(--iris-surface)'),
             }}
           />
         </Show>
@@ -329,6 +371,7 @@ export function TableFlatHeader<Row extends TableRow>(props: FlatHeaderProps<Row
               padding: '8px',
               background: 'var(--iris-surface)',
               'border-bottom': '1px solid var(--iris-border)',
+              ...props.leadingTrackStyle('selection', 'var(--iris-surface)'),
             }}
           >
             <Show when={props.selectable === 'multi'}>

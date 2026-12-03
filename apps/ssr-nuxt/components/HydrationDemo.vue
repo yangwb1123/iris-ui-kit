@@ -46,8 +46,8 @@ import {
   IrisDialogTitle,
   IrisDialogDescription,
   IrisDialogClose,
-  IrisTable,
 } from '@iris-ui-kit/vue'
+import { IrisTable } from '@iris-ui-kit/vue/table'
 
 const name = ref('')
 const dialogOpen = ref(false)

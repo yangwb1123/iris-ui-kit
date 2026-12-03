@@ -9,15 +9,13 @@ import {
   watchEffect,
   type PropType,
 } from 'vue'
+import { createVirtualizer, type Virtualizer, type VirtualizerState } from '@iris-ui-kit/core/grid'
 import {
   createKeyboardNav,
-  createVirtualizer,
   type KeyboardNavAction,
   type Placement,
   type Size,
-  type Virtualizer,
-  type VirtualizerState,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/advanced'
 import { IrisPopover } from '../popover/Popover'
 import { IrisPopoverTrigger } from '../popover/PopoverTrigger'
 import { IrisPopoverContent } from '../popover/PopoverContent'

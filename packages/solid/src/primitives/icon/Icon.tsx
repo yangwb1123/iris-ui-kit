@@ -1,12 +1,8 @@
 import { For, mergeProps, Show, type JSX } from 'solid-js'
 import { Dynamic } from 'solid-js/web'
-import {
-  defaultIconRegistry,
-  normalizeIconNodes,
-  resolveThemedIcon,
-  type IrisIconNode,
-  type IrisIconRegistry,
-} from '@iris-ui-kit/icons'
+import { normalizeIconNodes, type IrisIconNode } from '@iris-ui-kit/icons'
+import { defaultIconRegistry, type IrisIconRegistry } from '@iris-ui-kit/icons/registry'
+import { resolveThemedIcon } from '@iris-ui-kit/icons/theme'
 import { useThemeOptional } from '../../theme'
 
 function renderIconNode(node: IrisIconNode): JSX.Element {

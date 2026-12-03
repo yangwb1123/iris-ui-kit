@@ -12,11 +12,11 @@ import {
 } from 'vue'
 import {
   createRemoteTableSource,
-  mergeFilterValues,
   type RemoteTableParams,
   type RemoteTableSource,
   type RemoteTableSourceState,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/data'
+import { mergeFilterValues } from '@iris-ui-kit/core/table'
 import type { IrisTableFilterValues, IrisTableProxyConfig, IrisTableSortState } from './types'
 
 export { mergeFilterValues }

@@ -9,8 +9,8 @@
     IrisDialogTitle,
     IrisDialogDescription,
     IrisDialogClose,
-    IrisTable,
   } from '@iris-ui-kit/svelte'
+  import { IrisTable } from '@iris-ui-kit/svelte/table'
 
   let name = $state('')
   let dialogOpen = $state(false)

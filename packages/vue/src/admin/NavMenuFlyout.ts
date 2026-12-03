@@ -1,5 +1,5 @@
 import { computed, onBeforeUnmount, ref, watch } from 'vue'
-import { findNavPath, isBranch, type NavNode } from '@iris-ui-kit/core'
+import { findNavPath, isBranch, type NavNode } from '@iris-ui-kit/core/admin'
 
 /**
  * Flyout interaction controller for IrisNavMenu (horizontal + collapsed

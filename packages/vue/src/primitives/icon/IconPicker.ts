@@ -1,12 +1,11 @@
 import { computed, defineComponent, h, ref, useId, watch, type PropType } from 'vue'
+import { defaultIconRegistry, type IrisIconRegistry } from '@iris-ui-kit/icons/registry'
 import {
   defaultIconPickerCategories,
-  defaultIconRegistry,
   getIconPickerCategoryId,
   matchesIconPickerQuery,
   type IrisIconPickerCategory,
-  type IrisIconRegistry,
-} from '@iris-ui-kit/icons'
+} from '@iris-ui-kit/icons/picker'
 import { useI18n } from '../../i18n'
 import { IrisIcon } from './Icon'
 

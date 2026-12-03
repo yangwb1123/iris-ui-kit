@@ -1,7 +1,7 @@
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import { cleanup, renderHook } from '@solidjs/testing-library'
 import { usePaginatedResource } from './usePaginatedResource'
-import type { PageQuery, PageResult } from '@iris-ui-kit/core'
+import type { PageQuery, PageResult } from '@iris-ui-kit/core/data'
 
 afterEach(cleanup)
 

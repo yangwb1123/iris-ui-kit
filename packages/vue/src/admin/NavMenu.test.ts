@@ -2,7 +2,7 @@
 import { describe, expect, it } from 'vitest'
 import { mount } from '@vue/test-utils'
 import { IrisNavMenu } from './NavMenu'
-import type { NavNode } from '@iris-ui-kit/core'
+import type { NavNode } from '@iris-ui-kit/core/admin'
 import { __NAV_MENU_STYLE_ID, __resetNavMenuStyles } from './styles'
 
 const items: NavNode[] = [

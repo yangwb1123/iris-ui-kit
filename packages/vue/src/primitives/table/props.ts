@@ -19,6 +19,7 @@ import type {
   IrisTableSpanMethodParams,
   IrisTableToolbarConfig,
   IrisTableVirtualOptions,
+  IrisTableViewport,
   IrisTableColumnWidths,
   IrisTableDensity,
   IrisTableTab,
@@ -125,6 +126,15 @@ export const tableProps = {
     type: Object as PropType<IrisTableVirtualOptions>,
     default: undefined,
   },
+  /** Managed scroll viewport; ignored while `virtualScroll` owns the surface. */
+  viewport: {
+    type: Object as PropType<IrisTableViewport>,
+    default: undefined,
+  },
+  /** Pin the header row to the top of the scroll surface. */
+  stickyHeader: { type: Boolean, default: false },
+  /** Pin the summary row to the bottom of the scroll surface. */
+  stickyFooter: { type: Boolean, default: false },
   loading: { type: Boolean, default: false },
   error: { type: Boolean, default: false },
   /** Print-friendly mode: marks the root so toolbar/form chrome is hidden by print CSS. */

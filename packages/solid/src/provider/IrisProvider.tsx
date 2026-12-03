@@ -1,5 +1,5 @@
 import { createEffect, createMemo, onCleanup, type JSX } from 'solid-js'
-import { runPlugins, type IrisPlugin } from '@iris-ui-kit/core'
+import { runPlugins, type IrisPlugin } from '@iris-ui-kit/core/advanced'
 import {
   applyCssVars,
   type CssVarEntries,

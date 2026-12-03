@@ -1,4 +1,5 @@
-import { downloadFile, toSpreadsheetXml, type SpreadsheetXmlOptions } from '@iris-ui-kit/core'
+import { downloadFile } from '@iris-ui-kit/core/io'
+import { toSpreadsheetXml, type SpreadsheetXmlOptions } from '@iris-ui-kit/core/table'
 import type { IrisTableColumn } from './types'
 
 /**

@@ -8,8 +8,8 @@ import {
   IrisDialogTitle,
   IrisDialogDescription,
   IrisDialogClose,
-  IrisTable,
 } from '@iris-ui-kit/solid'
+import { IrisTable } from '@iris-ui-kit/solid/table'
 import { createSignal } from 'solid-js'
 
 const rows: Record<string, unknown>[] = [

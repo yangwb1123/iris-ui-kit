@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from 'vitest'
-import { setFileSaveHandler } from '@iris-ui-kit/core'
+import { setFileSaveHandler } from '@iris-ui-kit/core/io'
 import { downloadCsv, exportCsv, parseCsv } from './exportCsv'
 import { downloadExcel, exportExcel } from './exportExcel'
 

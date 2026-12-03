@@ -1,11 +1,9 @@
 import { useCallback, useEffect, useMemo, useState, type ComponentType } from 'react'
 import { isCmsWorkspaceRoute } from '@iris-ui-kit/cms-shared'
 import {
-  IrisAdminLayout,
   IrisAvatar,
   IrisBadge,
   IrisButton,
-  IrisCommandPalette,
   IrisDropdown,
   IrisDropdownTrigger,
   IrisDropdownMenu,
@@ -13,14 +11,11 @@ import {
   IrisDropdownSeparator,
   IrisIcon,
   IrisToastViewport,
-  filterNavByAccess,
-  findNavNode,
-  firstLeaf,
   useSkin,
-  useTabsNav,
-  type IrisCommandItem,
-  type NavNode,
 } from '@iris-ui-kit/react'
+import { filterNavByAccess, findNavNode, firstLeaf, type NavNode } from '@iris-ui-kit/react/admin'
+import { IrisAdminLayout, useTabsNav } from '@iris-ui-kit/react/admin'
+import { IrisCommandPalette, type IrisCommandItem } from '@iris-ui-kit/react/command-palette'
 import { menus } from './menus'
 import { tabsNav } from './tabs'
 import { useHashRoute } from './router'

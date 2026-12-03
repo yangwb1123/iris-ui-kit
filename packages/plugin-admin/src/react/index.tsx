@@ -1,5 +1,5 @@
 import * as React from 'react'
-import { IrisAdminLayout } from '@iris-ui-kit/react'
+import { IrisAdminLayout } from '@iris-ui-kit/react/admin'
 import {
   firstNavLeafKey,
   normalizeAdminSchema,

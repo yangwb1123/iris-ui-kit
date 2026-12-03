@@ -2,7 +2,7 @@ import { describe, expect, it, vi } from 'vitest'
 import { defineComponent, h, ref } from 'vue'
 import { flushPromises, mount } from '@vue/test-utils'
 import { usePaginatedResource } from './usePaginatedResource'
-import type { PageQuery, PageResult } from '@iris-ui-kit/core'
+import type { PageQuery, PageResult } from '@iris-ui-kit/core/data'
 
 function dataset(total: number) {
   const all = Array.from({ length: total }, (_, i) => i)

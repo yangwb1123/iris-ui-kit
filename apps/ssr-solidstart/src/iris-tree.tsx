@@ -22,7 +22,6 @@ import {
   IrisButton,
   IrisInput,
   IrisBadge,
-  IrisTable,
   IrisCheckbox,
   IrisSwitch,
   IrisSlider,
@@ -31,6 +30,7 @@ import {
   IrisAccordionItem,
   IrisProgress,
 } from '@iris-ui-kit/solid'
+import { IrisTable } from '@iris-ui-kit/solid/table'
 import { createThemeStore } from '@iris-ui-kit/theme'
 import { lightTheme, darkTheme } from '@iris-ui-kit/tokens'
 import type { JSX } from 'solid-js'

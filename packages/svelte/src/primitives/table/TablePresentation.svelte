@@ -1,5 +1,6 @@
 <script lang="ts">
-  import { columnGridTrack, countLeadingGridTracks, resolveTableSortInfo } from '@iris-ui-kit/core'
+  import { columnGridTrack, countLeadingGridTracks } from '@iris-ui-kit/core/grid'
+  import { computePinnedLeadingTrackOffsets, resolveTableSortInfo } from '@iris-ui-kit/core/table'
   import IrisVirtualScroll from '../virtual-scroll/IrisVirtualScroll.svelte'
   import TableBodyRow from './TableBodyRow.svelte'
   import TableChrome from './TableChrome.svelte'
@@ -89,6 +90,9 @@
     bodyData,
     flatTree,
     virtualScroll,
+    viewport,
+    stickyHeader,
+    stickyFooter,
     rowId,
     currentRowKey,
     onCurrentRowChange,
@@ -169,6 +173,33 @@
   const tableError = $derived(hasProxy ? proxyState.error !== null : error)
   const useVirtual = $derived(virtualScroll != null && !(treeMode && hasDetail))
   const stateRowStyle = 'padding: 32px 12px; text-align: center; color: var(--iris-muted)'
+  const activeViewport = $derived(virtualScroll ? undefined : viewport)
+  const cssSize = (value: number | string): string =>
+    typeof value === 'number' ? `${value}px` : value
+  const viewportStyle = $derived(
+    activeViewport
+      ? `overflow: auto;${activeViewport.height !== undefined ? ` height: ${cssSize(activeViewport.height)};` : ''}${activeViewport.minHeight !== undefined ? ` min-height: ${cssSize(activeViewport.minHeight)};` : ''}${activeViewport.maxHeight !== undefined ? ` max-height: ${cssSize(activeViewport.maxHeight)};` : ''}`
+      : '',
+  )
+  const leadingTrackOffsets = $derived(
+    computePinnedLeadingTrackOffsets(
+      {
+        rowDrag: rowDrag !== undefined ? 40 : undefined,
+        sequence: seq ? 60 : undefined,
+        detail: hasDetail ? 40 : undefined,
+        selection: showSelection ? 40 : undefined,
+      },
+      leafColumns.some((column) => pinOf(column) === 'left'),
+    ),
+  )
+  function leadingTrackStyle(
+    track: 'rowDrag' | 'sequence' | 'detail' | 'selection',
+    background = 'var(--iris-background)',
+  ): string {
+    const offset = leadingTrackOffsets[track]
+    if (offset === undefined) return ''
+    return `position: sticky; left: ${offset}px; z-index: 2; background: ${background}`
+  }
 
   function seqValue(index: number): string | number {
     if (seqMethod) return seqMethod({ rowIndex: index, columnIndex: 0 })
@@ -268,6 +299,7 @@
   bind:this={rootEl}
   role={keyboardNavigation ? (treeMode ? 'treegrid' : 'grid') : 'table'}
   data-iris-table
+  data-iris-viewport={activeViewport ? '' : undefined}
   data-density={effectiveDensity}
   data-printable={printable ? 'true' : undefined}
   data-iris-column-fade-active={columnFade.columnFadeActive ? 'true' : undefined}
@@ -280,10 +312,13 @@
   onscroll={columnVirtualization ? handleRootScroll : undefined}
   style="background: var(--iris-background); color: var(--iris-foreground); font-size: var(--iris-font-size-md, 14px); border: {bordered
     ? '1px solid var(--iris-border)'
-    : 'none'}; border-radius: var(--iris-radius-md, 6px); overflow: {columnVirtualization ||
+    : 'none'}; border-radius: var(--iris-radius-md, 6px); overflow: {activeViewport ||
+  columnVirtualization ||
   responsiveOverflow
     ? 'auto'
-    : 'hidden'};{responsiveOverflow ? ' overflow-x: auto;' : ''}{style ? ' ' + style : ''}"
+    : 'hidden'};{responsiveOverflow ? ' overflow-x: auto;' : ''}{viewportStyle
+    ? ' ' + viewportStyle
+    : ''}{style ? ' ' + style : ''}"
 >
   {#if clipConfig && clipConfig.copy !== false && activeCellRange()}
     <button type="button" data-iris-table-range-copy onclick={copyActiveRange}>
@@ -324,6 +359,8 @@
     {pinnedBoundaryKey}
     {pinOf}
     {pinnedStyle}
+    {stickyHeader}
+    {leadingTrackStyle}
     {resolvePinnedCount}
     {commitPinnedCount}
     {filterValues}
@@ -378,7 +415,7 @@
     >
       {#snippet item({ item: row, index })}
         <!-- prettier-ignore -->
-        <TableBodyRow row={row as Record<string, unknown>} {index} treeMeta={flatTree ? flatTree[index] : null} fillHeight {rowId} {currentRowKey} {onCurrentRowChange} {liveRowFor} {isSelected} {rowMode} {rowEdit} {editConfig} {editingCellId} {editingColumnKey} {editingDraft} {editError} {pattern} {patternFill} {striped} {rowDrag} {rowDragSnapshot} {handleRowDragPointerDown} {seq} {seqValue} {hasDetail} {showSelection} {selectable} {toggleRow} {leafColumns} {visibleColSet} {spanPlan} {gridTemplate} {pinOf} {pinnedStyle} {columnFade} {keyboardNavigation} {cellRange} {cellTabIndex} {isInRange} {setFocusedCell} {expandedKeys} {expansionToggle} {isRowExpandable} {getCellValue} {beginEdit} {setCellDraft} {commitEdit} {cancelEdit} {startRange} {extendRange} {hasLazyChildren} {lazyLoad} {lazyLoading} {loadLazyChildren} {formulaTables} {editPreview} {colTrack} {onRowClick} {t} />
+        <TableBodyRow row={row as Record<string, unknown>} {index} treeMeta={flatTree ? flatTree[index] : null} fillHeight {leadingTrackStyle} {rowId} {currentRowKey} {onCurrentRowChange} {liveRowFor} {isSelected} {rowMode} {rowEdit} {editConfig} {editingCellId} {editingColumnKey} {editingDraft} {editError} {pattern} {patternFill} {striped} {rowDrag} {rowDragSnapshot} {handleRowDragPointerDown} {seq} {seqValue} {hasDetail} {showSelection} {selectable} {toggleRow} {leafColumns} {visibleColSet} {spanPlan} {gridTemplate} {pinOf} {pinnedStyle} {columnFade} {keyboardNavigation} {cellRange} {cellTabIndex} {isInRange} {setFocusedCell} {expandedKeys} {expansionToggle} {isRowExpandable} {getCellValue} {beginEdit} {setCellDraft} {commitEdit} {cancelEdit} {startRange} {extendRange} {hasLazyChildren} {lazyLoad} {lazyLoading} {loadLazyChildren} {formulaTables} {editPreview} {colTrack} {onRowClick} {t} />
       {/snippet}
     </IrisVirtualScroll>
   {:else}
@@ -386,12 +423,12 @@
       {#each bodyData as row, index}
         {@const id = rowId(row, index)}
         <!-- prettier-ignore -->
-        <TableBodyRow {row} {index} treeMeta={flatTree ? flatTree[index] : null} fillHeight={false} {rowId} {currentRowKey} {onCurrentRowChange} {liveRowFor} {isSelected} {rowMode} {rowEdit} {editConfig} {editingCellId} {editingColumnKey} {editingDraft} {editError} {pattern} {patternFill} {striped} {rowDrag} {rowDragSnapshot} {handleRowDragPointerDown} {seq} {seqValue} {hasDetail} {showSelection} {selectable} {toggleRow} {leafColumns} {visibleColSet} {spanPlan} {gridTemplate} {pinOf} {pinnedStyle} {columnFade} {keyboardNavigation} {cellRange} {cellTabIndex} {isInRange} {setFocusedCell} {expandedKeys} {expansionToggle} {isRowExpandable} {getCellValue} {beginEdit} {setCellDraft} {commitEdit} {cancelEdit} {startRange} {extendRange} {hasLazyChildren} {lazyLoad} {lazyLoading} {loadLazyChildren} {formulaTables} {editPreview} {colTrack} {onRowClick} {t} />
+        <TableBodyRow {row} {index} treeMeta={flatTree ? flatTree[index] : null} fillHeight={false} {leadingTrackStyle} {rowId} {currentRowKey} {onCurrentRowChange} {liveRowFor} {isSelected} {rowMode} {rowEdit} {editConfig} {editingCellId} {editingColumnKey} {editingDraft} {editError} {pattern} {patternFill} {striped} {rowDrag} {rowDragSnapshot} {handleRowDragPointerDown} {seq} {seqValue} {hasDetail} {showSelection} {selectable} {toggleRow} {leafColumns} {visibleColSet} {spanPlan} {gridTemplate} {pinOf} {pinnedStyle} {columnFade} {keyboardNavigation} {cellRange} {cellTabIndex} {isInRange} {setFocusedCell} {expandedKeys} {expansionToggle} {isRowExpandable} {getCellValue} {beginEdit} {setCellDraft} {commitEdit} {cancelEdit} {startRange} {extendRange} {hasLazyChildren} {lazyLoad} {lazyLoading} {loadLazyChildren} {formulaTables} {editPreview} {colTrack} {onRowClick} {t} />
         {#if hasDetail && isRowExpandable(row, index) && expandedKeys.includes(String(id))}
           <div
             role="row"
             data-iris-table-row-detail={String(id)}
-            style="display: grid; grid-template-columns: {gridTemplate()}"
+            style="display: grid; grid-template-columns: {gridTemplate()}; width: max-content; min-width: 100%"
           >
             <div
               role="cell"
@@ -416,6 +453,8 @@
       {visibleColSet}
       {pinOf}
       {pinnedStyle}
+      {stickyFooter}
+      {leadingTrackStyle}
       {gridTemplate}
       {colTrack}
       {getCellValue}

@@ -1,4 +1,5 @@
-import type { NavNode, ResourceQuery } from '@iris-ui-kit/core'
+import type { ResourceQuery } from '@iris-ui-kit/core/data'
+import type { NavNode } from '@iris-ui-kit/core/admin'
 
 export type AdminRow = Record<string, unknown>
 export type AdminFieldType = 'text' | 'email' | 'number' | 'boolean' | 'select' | 'date'

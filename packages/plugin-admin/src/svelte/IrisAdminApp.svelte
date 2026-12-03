@@ -1,6 +1,6 @@
 <script lang="ts">
   import type { Snippet } from 'svelte'
-  import { IrisAdminLayout } from '@iris-ui-kit/svelte'
+  import { IrisAdminLayout } from '@iris-ui-kit/svelte/admin'
   import {
     firstNavLeafKey,
     normalizeAdminSchema,

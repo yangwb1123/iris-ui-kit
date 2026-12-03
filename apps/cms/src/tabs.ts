@@ -1,4 +1,4 @@
-import { createTabsNav } from '@iris-ui-kit/vue'
+import { createTabsNav } from '@iris-ui-kit/vue/admin'
 
 /**
  * The shared multi-tab store. The Dashboard is seeded as a pinned (non-closable)

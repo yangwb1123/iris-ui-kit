@@ -16,7 +16,7 @@ import {
   type AdvancedPaginatedResource,
   type PaginatedState,
   type PaginationMode,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/data'
 
 export interface UsePaginatedResourceOptions {
   pageSize?: number

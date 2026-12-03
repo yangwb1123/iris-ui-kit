@@ -1,13 +1,13 @@
 import * as React from 'react'
+import { type GridEditingKey } from '@iris-ui-kit/core/grid'
 import {
   createTableRowEditModel,
   type CellEdit,
-  type GridEditingKey,
   type TableRowEditCommit,
   type TableRowEditModel,
   type TableRowEditState,
   type TableRowEditValidation,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/table'
 import { useStore } from '../../useStore'
 import type { IrisTableColumn } from './types'
 import {

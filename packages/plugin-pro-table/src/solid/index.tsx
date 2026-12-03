@@ -1,5 +1,5 @@
 import { createSignal, createEffect, createMemo, onCleanup, For, Show, type JSX } from 'solid-js'
-import { createVirtualizer } from '@iris-ui-kit/core'
+import { createVirtualizer } from '@iris-ui-kit/core/grid'
 import {
   createProTableColumnReorder,
   proTableLabel,

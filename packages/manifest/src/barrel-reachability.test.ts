@@ -59,6 +59,22 @@ describe('barrel reachability', () => {
       const entry = [join(root, src, 'index.ts'), join(root, src, 'index.tsx')].find(existsSync)
       expect(entry, `${fw} barrel entry not found`).toBeDefined()
       const exported = barrelNames(entry!)
+      // Components may also ship on a public sub-path (`./admin`, `./table`, …)
+      // instead of the convenience barrel. Those are still publicly importable.
+      const pkgJson = JSON.parse(
+        readFileSync(join(root, 'packages', fw, 'package.json'), 'utf8'),
+      ) as { exports?: Record<string, unknown> }
+      for (const key of Object.keys(pkgJson.exports ?? {})) {
+        if (!key.startsWith('./') || key === './package.json') continue
+        const sub = key.slice(2)
+        const subEntry = [
+          join(root, src, sub, 'index.ts'),
+          join(root, src, sub, 'index.tsx'),
+          join(root, src, 'primitives', sub, 'index.ts'),
+          join(root, src, 'primitives', sub, 'index.tsx'),
+        ].find(existsSync)
+        if (subEntry) for (const name of barrelNames(subEntry)) exported.add(name)
+      }
       const components = manifest.components
         .filter((c) => c.frameworks.includes(fw) && c.group !== 'plugin')
         .map((c) => c.name)

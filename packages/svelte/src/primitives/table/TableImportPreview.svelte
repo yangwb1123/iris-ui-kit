@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { previewColumnsFromRows } from '@iris-ui-kit/core'
+  import { previewColumnsFromRows } from '@iris-ui-kit/core/table'
   import type { UseI18nReturn } from '../../i18n'
 
   type Row = Record<string, unknown>

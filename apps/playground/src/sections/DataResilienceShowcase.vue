@@ -60,7 +60,11 @@
 
 <script setup lang="ts">
 import { ref, onUnmounted } from 'vue'
-import { createResilientFetcher, createOutbox, createDisposableScope } from '@iris-ui-kit/core'
+import {
+  createResilientFetcher,
+  createOutbox,
+  createDisposableScope,
+} from '@iris-ui-kit/core/advanced'
 import { IrisBadge, IrisButton } from '@iris-ui-kit/vue'
 
 const online = ref(true)

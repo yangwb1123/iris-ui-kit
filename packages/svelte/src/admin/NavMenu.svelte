@@ -1,14 +1,14 @@
 <script lang="ts">
   import {
     branchTrail,
-    createExpansion,
     findNavNode,
     findNavPath,
     firstLeaf,
     isBranch,
     visibleNav,
     type NavNode,
-  } from '@iris-ui-kit/core'
+  } from '@iris-ui-kit/core/admin'
+  import { createExpansion } from '@iris-ui-kit/core/table'
   import { toStore } from '../useStore'
   import { styleToString } from '../internal/style'
   import IrisIcon from '../primitives/icon/IrisIcon.svelte'

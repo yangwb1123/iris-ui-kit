@@ -5,12 +5,12 @@ import {
   type GridClipboardModel,
   type GridCore,
 } from '@iris-ui-kit/core/grid'
+import type { GridRowsCommitOptions } from '@iris-ui-kit/core/grid'
 import type {
-  GridRowsCommitOptions,
   TableClipboardColumn,
   TableClipboardRange,
   TableCopyFormat,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/table'
 import { useGridFeature } from './useGridFeature'
 
 export type UseGridClipboardOptions<Row extends Record<string, unknown>> =

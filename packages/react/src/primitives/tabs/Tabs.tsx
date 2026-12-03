@@ -1,5 +1,5 @@
 import * as React from 'react'
-import { nextEnabledIndex } from '@iris-ui-kit/core'
+import { nextEnabledIndex } from '@iris-ui-kit/core/grid'
 import { TabsContext, type IrisTabsOrientation } from './context'
 
 export interface IrisTabsProps {

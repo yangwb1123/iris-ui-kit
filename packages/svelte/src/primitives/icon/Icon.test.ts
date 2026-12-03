@@ -1,7 +1,8 @@
 import { afterEach, describe, expect, it } from 'vitest'
 import { render, cleanup } from '@testing-library/svelte'
 import IrisIcon from './IrisIcon.svelte'
-import { createIconRegistry, type IrisIconNode } from '@iris-ui-kit/icons'
+import { type IrisIconNode } from '@iris-ui-kit/icons'
+import { createIconRegistry } from '@iris-ui-kit/icons/registry'
 
 afterEach(cleanup)
 

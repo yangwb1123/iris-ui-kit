@@ -1,12 +1,14 @@
 import * as React from 'react'
 import {
-  createSelectionModel,
   createKeyboardNav,
-  type SelectionKey,
-  type SelectionModel,
   type KeyboardNavController,
   type KeyboardNavAction,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/advanced'
+import {
+  createSelectionModel,
+  type SelectionKey,
+  type SelectionModel,
+} from '@iris-ui-kit/core/table'
 import { useStore } from '../../useStore'
 import { useI18n } from '../../i18n'
 import { useDataState } from '../../motion'

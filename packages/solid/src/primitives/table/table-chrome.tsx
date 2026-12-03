@@ -1,5 +1,5 @@
 import { For, Show, type Accessor, type JSX } from 'solid-js'
-import type { RemoteTableSourceState, RemoteTableParams } from '@iris-ui-kit/core'
+import type { RemoteTableSourceState, RemoteTableParams } from '@iris-ui-kit/core/data'
 import { IrisButton } from '../button'
 import { IrisFormField } from '../form-field'
 import { IrisInput } from '../input'

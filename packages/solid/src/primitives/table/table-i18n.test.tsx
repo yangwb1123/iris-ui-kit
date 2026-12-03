@@ -1,7 +1,7 @@
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import { createSignal } from 'solid-js'
 import { cleanup, render, waitFor } from '@solidjs/testing-library'
-import { createPlugin } from '@iris-ui-kit/core'
+import { createPlugin } from '@iris-ui-kit/core/advanced'
 import { IrisProvider } from '../../provider'
 import { IrisTable } from './IrisTable'
 import type { IrisTableProps } from './props'

@@ -1,5 +1,5 @@
 import { computed, nextTick, onBeforeUnmount, shallowRef, type ComputedRef } from 'vue'
-import { createTableRowEditModel, type TableRowEditCommit } from '@iris-ui-kit/core'
+import { createTableRowEditModel, type TableRowEditCommit } from '@iris-ui-kit/core/table'
 import { cellId, isEditableColumn } from './table-helpers'
 import type { IrisTableColumn } from './types'
 

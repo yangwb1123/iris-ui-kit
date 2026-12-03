@@ -2,7 +2,7 @@ import { afterEach, describe, expect, it, vi } from 'vitest'
 import { nextTick } from 'vue'
 import { enableAutoUnmount, flushPromises, mount } from '@vue/test-utils'
 import { IrisTable } from './Table'
-import { TABLE_VIEWS_SAVE_ITEM } from '@iris-ui-kit/core'
+import { TABLE_VIEWS_SAVE_ITEM } from '@iris-ui-kit/core/table'
 import type { IrisTableColumn, IrisTableViewConfig } from './types'
 
 enableAutoUnmount(afterEach)

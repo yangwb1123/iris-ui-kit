@@ -1,7 +1,7 @@
 import * as React from 'react'
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import { cleanup, render, waitFor } from '@testing-library/react'
-import { createPlugin } from '@iris-ui-kit/core'
+import { createPlugin } from '@iris-ui-kit/core/advanced'
 import { IrisProvider } from '../../provider'
 import { IrisTable } from './Table'
 import type { IrisTableColumn } from './types'

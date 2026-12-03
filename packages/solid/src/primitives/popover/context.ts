@@ -1,5 +1,5 @@
 import { createContext, useContext, type Accessor } from 'solid-js'
-import type { Placement } from '@iris-ui-kit/core'
+import type { Placement } from '@iris-ui-kit/core/advanced'
 
 export interface PopoverContext {
   open: Accessor<boolean>

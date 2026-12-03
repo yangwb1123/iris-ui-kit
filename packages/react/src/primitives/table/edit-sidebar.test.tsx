@@ -2,7 +2,7 @@ import { afterEach, describe, expect, it } from 'vitest'
 import { act, cleanup, fireEvent, render } from '@testing-library/react'
 import { IrisTable } from './Table'
 import { mergeEditTimeline } from './EditHistoryPanel'
-import type { AuditLogEntry, AuditLogType } from '@iris-ui-kit/core'
+import type { AuditLogEntry, AuditLogType } from '@iris-ui-kit/core/advanced'
 import type { IrisTableColumn } from './types'
 import type { IrisTableHandle } from './types'
 

@@ -1,4 +1,4 @@
-import { createPlugin } from '@iris-ui-kit/core'
+import { createPlugin } from '@iris-ui-kit/core/advanced'
 import { sanitizedHtmlToNodes, type MarkdownNode } from './nodes'
 import { markdownToHtml } from './parser'
 import { MARKDOWN_ALLOWED_TAGS, type MarkdownTag } from './sanitizer'

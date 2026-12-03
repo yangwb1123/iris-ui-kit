@@ -4,7 +4,7 @@ import {
   resolveColumnWidth,
   resolveColumnWidths,
   resolveTableColumnValue,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/table'
 import type { IrisTableColumn, IrisTableColumnWidths, IrisTableFormulaTables } from './types'
 
 /** Helper to guess a column's current pixel width. */

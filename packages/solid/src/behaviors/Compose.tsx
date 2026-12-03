@@ -1,4 +1,8 @@
-import { composeFeatures, hasComposableFeatures, type ComposableFeature } from '@iris-ui-kit/core'
+import {
+  composeFeatures,
+  hasComposableFeatures,
+  type ComposableFeature,
+} from '@iris-ui-kit/core/advanced'
 import { IrisResizable } from './Resizable'
 import { IrisMovable } from './Movable'
 import { IrisSortable } from './IrisSortable'

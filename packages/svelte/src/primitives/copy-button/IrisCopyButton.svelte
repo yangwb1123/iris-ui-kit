@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { copyText } from '@iris-ui-kit/core'
+  import { copyText } from '@iris-ui-kit/core/io'
   import { useI18n } from '../../i18n'
 
   const { locale: i18nLocale, t: translate } = useI18n()

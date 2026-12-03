@@ -1,4 +1,4 @@
-import { readFileSync } from 'node:fs'
+import { existsSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { buildManifest } from './build'
@@ -75,6 +75,7 @@ describe('four-framework public package exports', () => {
     './resource',
     './skeletons',
     './skins',
+    './table',
     './theme',
     './undo',
   ]
@@ -115,7 +116,19 @@ describe('four-framework public package exports', () => {
         'utf8',
       )
       expect(rootBarrel).toContain("export * from './primitives/select'")
-      expect(rootBarrel).toContain("export * from './primitives/table'")
+      // Table is a first-class sub-path (`./table`), not a barrel export: the
+      // barrel contract now guarantees the entry exists without making every
+      // consumer pay for the table graph.
+      expect(rootBarrel).not.toContain("export * from './primitives/table'")
+      const tableEntry = join(
+        root,
+        'packages',
+        framework,
+        'src',
+        framework === 'svelte' ? 'table' : 'primitives/table',
+        'index.ts',
+      )
+      expect(existsSync(tableEntry), `${framework} table entry`).toBe(true)
     })
   }
 })

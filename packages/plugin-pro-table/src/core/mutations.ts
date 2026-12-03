@@ -1,4 +1,5 @@
-import type { DataSourceController, Store } from '@iris-ui-kit/core'
+import type { Store } from '@iris-ui-kit/core'
+import type { DataSourceController } from '@iris-ui-kit/core/data'
 import type { ProTableMutateOptions, ProTableMutationKind, ProTableState } from './types'
 
 interface MutationToolsOptions<Row extends Record<string, unknown>> {

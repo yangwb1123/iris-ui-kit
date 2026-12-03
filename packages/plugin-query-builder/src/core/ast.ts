@@ -1,4 +1,4 @@
-import { compareValues, type FilterOperator } from '@iris-ui-kit/core'
+import { compareValues, type FilterOperator } from '@iris-ui-kit/core/data'
 import { claimQueryId, isRecord, SAFE_QUERY_ID } from './internal'
 import {
   MAX_QUERY_DEPTH,

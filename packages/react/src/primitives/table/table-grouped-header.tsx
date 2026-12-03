@@ -1,5 +1,6 @@
 import * as React from 'react'
-import { columnLetter, resolveTableSortInfo } from '@iris-ui-kit/core'
+import { columnLetter } from '@iris-ui-kit/core/viz'
+import { resolveTableSortInfo } from '@iris-ui-kit/core/table'
 import type { IrisTableSortDirection } from './types'
 import { IrisCheckbox } from '../checkbox/Checkbox'
 import { IrisIcon } from '../icon'
@@ -34,6 +35,8 @@ export function GroupedTableHeader<Row extends Record<string, unknown>>(
     columnFadeStyle,
     pinOf,
     pinnedStyle,
+    stickyHeader,
+    leadingTrackStyle,
     showHeaderOverflow,
     columnDrag,
     handleColDragPointerDown,
@@ -71,13 +74,23 @@ export function GroupedTableHeader<Row extends Record<string, unknown>>(
         display: 'grid',
         gridTemplateColumns,
         gridTemplateRows: `repeat(${headerMatrix.length}, auto)`,
+        width: 'max-content',
+        minWidth: '100%',
+        ...(stickyHeader
+          ? { position: 'sticky', top: 0, zIndex: 4, background: 'var(--iris-surface)' }
+          : null),
       }}
     >
       {rowDragEnabled ? (
         <div
           role="columnheader"
           data-iris-table-header="__drag"
-          style={{ gridColumn: String(utilityTrack('rowDrag')), gridRow: '1 / -1' }}
+          style={{
+            gridColumn: String(utilityTrack('rowDrag')),
+            gridRow: '1 / -1',
+            background: 'var(--iris-surface)',
+            ...leadingTrackStyle('rowDrag', 'var(--iris-surface)'),
+          }}
         />
       ) : null}
       {showRowNumbers ? (
@@ -93,6 +106,7 @@ export function GroupedTableHeader<Row extends Record<string, unknown>>(
             padding: '8px',
             background: 'var(--iris-surface)',
             borderBottom: borderStyle,
+            ...leadingTrackStyle('sequence', 'var(--iris-surface)'),
           }}
         />
       ) : null}
@@ -102,6 +116,8 @@ export function GroupedTableHeader<Row extends Record<string, unknown>>(
           style={{
             gridColumn: String(utilityTrack('detail')),
             gridRow: '1 / -1',
+            background: 'var(--iris-surface)',
+            ...leadingTrackStyle('detail', 'var(--iris-surface)'),
           }}
         />
       ) : null}
@@ -116,6 +132,7 @@ export function GroupedTableHeader<Row extends Record<string, unknown>>(
             background: 'var(--iris-surface)',
             borderBottom: borderStyle,
             justifyContent: 'center',
+            ...leadingTrackStyle('selection', 'var(--iris-surface)'),
           }}
         >
           {selectable === 'multi' ? (

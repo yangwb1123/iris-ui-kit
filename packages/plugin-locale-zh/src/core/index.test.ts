@@ -1,5 +1,6 @@
 import { describe, it, expect } from 'vitest'
-import { runPlugins, defaultMessages } from '@iris-ui-kit/core'
+import { defaultMessages } from '@iris-ui-kit/core'
+import { runPlugins } from '@iris-ui-kit/core/advanced'
 import { localeZhPlugin, zhCNMessages } from './index'
 
 describe('localeZhPlugin', () => {

@@ -3,8 +3,8 @@ import {
   countLeadingGridTracks,
   leadingGridTrack,
   type GridLeadingTrack,
-  type HeaderCell,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/grid'
+import { type HeaderCell } from '@iris-ui-kit/core/table'
 import { IrisCheckbox } from '../checkbox/Checkbox'
 import type { IrisTableColumn } from './types'
 
@@ -34,6 +34,11 @@ export interface GroupedHeaderRenderContext {
   pinnedColumnsControlled: boolean
   columnPinMenu: boolean
   pinnedStyle: (key: string) => Record<string, string>
+  stickyHeader: boolean
+  leadingTrackStyle: (
+    track: 'rowDrag' | 'sequence' | 'detail' | 'selection',
+    background?: string,
+  ) => Record<string, string>
   onHeaderContextMenu?: (event: MouseEvent, column: TableColumn) => void
   columnFadeAttr: (column: TableColumn) => 'in' | 'out' | undefined
   columnFadeStyle: (column: TableColumn) => Record<string, string> | null
@@ -57,7 +62,12 @@ export function renderGroupedHeader(ctx: GroupedHeaderRenderContext, matrix: Hea
         key: '__drag__',
         role: 'columnheader',
         'data-iris-table-header': '__drag',
-        style: { gridColumn: utilityTrack('rowDrag'), gridRow: '1 / -1' },
+        style: {
+          gridColumn: utilityTrack('rowDrag'),
+          gridRow: '1 / -1',
+          background: 'var(--iris-surface)',
+          ...ctx.leadingTrackStyle('rowDrag', 'var(--iris-surface)'),
+        },
       }),
     )
   }
@@ -67,7 +77,12 @@ export function renderGroupedHeader(ctx: GroupedHeaderRenderContext, matrix: Hea
         key: '__seq__',
         role: 'columnheader',
         'data-iris-table-header': '__seq',
-        style: { gridColumn: utilityTrack('sequence'), gridRow: '1 / -1' },
+        style: {
+          gridColumn: utilityTrack('sequence'),
+          gridRow: '1 / -1',
+          background: 'var(--iris-surface)',
+          ...ctx.leadingTrackStyle('sequence', 'var(--iris-surface)'),
+        },
       }),
     )
   }
@@ -79,6 +94,8 @@ export function renderGroupedHeader(ctx: GroupedHeaderRenderContext, matrix: Hea
         style: {
           gridColumn: utilityTrack('detail'),
           gridRow: '1 / -1',
+          background: 'var(--iris-surface)',
+          ...ctx.leadingTrackStyle('detail', 'var(--iris-surface)'),
         },
       }),
     )
@@ -100,6 +117,7 @@ export function renderGroupedHeader(ctx: GroupedHeaderRenderContext, matrix: Hea
             padding: '8px 12px',
             background: 'var(--iris-surface)',
             borderBottom: '1px solid var(--iris-border)',
+            ...ctx.leadingTrackStyle('selection', 'var(--iris-surface)'),
           },
         },
         ctx.selectable === 'multi'
@@ -219,6 +237,16 @@ export function renderGroupedHeader(ctx: GroupedHeaderRenderContext, matrix: Hea
         display: 'grid',
         gridTemplateColumns: ctx.gridTemplate.value,
         gridTemplateRows: `repeat(${matrix.length}, auto)`,
+        width: 'max-content',
+        minWidth: '100%',
+        ...(ctx.stickyHeader
+          ? {
+              position: 'sticky',
+              top: '0',
+              zIndex: '4',
+              background: 'var(--iris-surface)',
+            }
+          : {}),
       },
     },
     cells,

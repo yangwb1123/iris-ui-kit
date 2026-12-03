@@ -1,5 +1,6 @@
 import type { Snippet } from 'svelte'
-import type { I18nMessages, IrisPlugin } from '@iris-ui-kit/core'
+import type { I18nMessages } from '@iris-ui-kit/core'
+import type { IrisPlugin } from '@iris-ui-kit/core/advanced'
 import type { Direction, ThemeStore } from '@iris-ui-kit/theme'
 import type { SkinEngine } from '@iris-ui-kit/skins'
 

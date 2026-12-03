@@ -5,7 +5,7 @@ import {
   type AdminShell,
   type NavNode,
   type TabsNav,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/admin'
 import { useStore } from '../useStore'
 
 export interface UseAdminShellConfig {

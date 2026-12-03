@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import { act, cleanup, fireEvent, render } from '@testing-library/react'
-import { setClipboardHandler } from '@iris-ui-kit/core'
+import { setClipboardHandler } from '@iris-ui-kit/core/io'
 import { darkTheme } from '@iris-ui-kit/tokens'
 import { applyTheme } from '@iris-ui-kit/theme'
 import { IrisCopyButton } from './CopyButton'

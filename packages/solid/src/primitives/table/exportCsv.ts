@@ -1,4 +1,5 @@
-import { downloadFile, parseCsv, toCsv } from '@iris-ui-kit/core'
+import { downloadFile } from '@iris-ui-kit/core/io'
+import { parseCsv, toCsv } from '@iris-ui-kit/core/table'
 import type { IrisTableColumn } from './types'
 
 /** Serialize rows as RFC-4180 CSV using the shared core implementation. */

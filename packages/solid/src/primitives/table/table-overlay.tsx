@@ -4,14 +4,14 @@ import { useFloating } from '../../floating/useFloating'
 import { useDismiss } from '../../floating/useDismiss'
 import { useDrag } from '../drag/useDrag'
 import { useI18n } from '../../i18n'
-import { clampColumnWidth, COLUMN_RESIZE_STEP } from '@iris-ui-kit/core'
+import { clampColumnWidth, COLUMN_RESIZE_STEP } from '@iris-ui-kit/core/table'
 import type {
   IrisTableContextMenuItem,
   IrisTableContextMenuParams,
   IrisTableFilterOption,
 } from './types'
 
-export { resolveInitialWidth } from '@iris-ui-kit/core'
+export { resolveInitialWidth } from '@iris-ui-kit/core/table'
 
 /** Floating right-click menu for the table. */
 export function TableContextMenu<Row extends Record<string, unknown>>(props: {

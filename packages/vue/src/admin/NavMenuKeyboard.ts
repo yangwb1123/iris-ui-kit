@@ -1,5 +1,5 @@
-import type { NavNode } from '@iris-ui-kit/core'
-import { findNavNode, findNavPath, isBranch } from '@iris-ui-kit/core'
+import type { NavNode } from '@iris-ui-kit/core/admin'
+import { findNavNode, findNavPath, isBranch } from '@iris-ui-kit/core/admin'
 import { nextTick, type Ref } from 'vue'
 
 /**

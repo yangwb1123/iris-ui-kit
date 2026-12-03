@@ -232,6 +232,16 @@ export interface IrisTableAdvancedProps<
    * printable tables suppress it. Additive — default off.
    */
   scrollToTop?: boolean
+  /**
+   * Managed scroll viewport (iris 独有): makes the table root one bounded
+   * vertical scroll owner (`overflow: auto`) at the given size. Ignored while
+   * `virtualScroll` owns the surface. Additive — default off.
+   */
+  viewport?: { height?: number | string; minHeight?: number | string; maxHeight?: number | string }
+  /** Pin the header row to the top of the table's scroll surface. Default off. */
+  stickyHeader?: boolean
+  /** Pin the summary row to the bottom of the table's scroll surface. Default off. */
+  stickyFooter?: boolean
   /** Batch DN (iris 独有): show count/average statistics for numeric columns
    * inside their leaf headers, separate from footer/column totals. */
   headerStats?: boolean

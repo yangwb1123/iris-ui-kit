@@ -1,5 +1,9 @@
 import * as React from 'react'
-import { createGroupedView, type GroupedViewConfig, type GroupedViewState } from '@iris-ui-kit/core'
+import {
+  createGroupedView,
+  type GroupedViewConfig,
+  type GroupedViewState,
+} from '@iris-ui-kit/core/data'
 import { useStore } from '../useStore'
 
 export interface UseGroupedView<Row, K extends string | number = string> {
@@ -10,7 +14,7 @@ export interface UseGroupedView<Row, K extends string | number = string> {
   /** Set the source rows (re-computes groups and aggregates). */
   setRows: (
     rows: readonly Row[],
-    columns?: readonly import('@iris-ui-kit/core').DataViewColumn<Row>[],
+    columns?: readonly import('@iris-ui-kit/core/data').DataViewColumn<Row>[],
   ) => void
   /** Toggle a group's expanded state. */
   toggleGroup: (key: K) => void
@@ -46,7 +50,7 @@ export function useGroupedView<Row, K extends string | number = string>(
   const setRows = React.useCallback(
     (
       rows: readonly Row[],
-      columns?: readonly import('@iris-ui-kit/core').DataViewColumn<Row>[],
+      columns?: readonly import('@iris-ui-kit/core/data').DataViewColumn<Row>[],
     ) => {
       controller.setRows(rows, columns)
     },

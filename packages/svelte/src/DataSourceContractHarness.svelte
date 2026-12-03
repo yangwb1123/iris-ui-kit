@@ -20,7 +20,7 @@
   // (read off the returned controller). We deliberately do NOT introduce a local
   // `$state`-backed variable named `state` here — that name clashes with Svelte's
   // reserved rune-adjacent identifier; the bridge already owns the rune internally.
-  import { createSyncClientDataSource, type DataViewColumn } from '@iris-ui-kit/core'
+  import { createSyncClientDataSource, type DataViewColumn } from '@iris-ui-kit/core/data'
   import { useDataSource } from './data/useDataSource.svelte'
 
   interface DsRow extends Record<string, unknown> {

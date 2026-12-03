@@ -1,5 +1,5 @@
 import { onCleanup } from 'solid-js'
-import { createDisposableScope, type DisposableScope } from '@iris-ui-kit/core'
+import { createDisposableScope, type DisposableScope } from '@iris-ui-kit/core/advanced'
 
 /**
  * Solid primitive for `createDisposableScope` — creates a disposable scope

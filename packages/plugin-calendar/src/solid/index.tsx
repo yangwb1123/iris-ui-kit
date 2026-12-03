@@ -1,5 +1,9 @@
 import { createSignal, onCleanup, onMount, type JSX } from 'solid-js'
-import { createCalendar, formatMonthYear, type CalendarConfig } from '../core'
+import {
+  createCalendar,
+  formatMonthYear,
+  type CalendarConfig,
+} from '@iris-ui-kit/plugin-calendar/core'
 import { CalendarGrid } from './calendar-grid'
 import { CalendarHeader } from './calendar-header'
 
@@ -9,7 +13,7 @@ export type {
   CalendarState,
   CalendarStore,
   CalendarNow,
-} from '../core'
+} from '@iris-ui-kit/plugin-calendar/core'
 
 export interface IrisEventCalendarProps {
   config: CalendarConfig

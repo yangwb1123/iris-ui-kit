@@ -1,6 +1,8 @@
 <script lang="ts">
   import { get } from 'svelte/store'
-  import { defaultIconRegistry, normalizeIconNodes, resolveThemedIcon } from '@iris-ui-kit/icons'
+  import { normalizeIconNodes } from '@iris-ui-kit/icons'
+  import { defaultIconRegistry } from '@iris-ui-kit/icons/registry'
+  import { resolveThemedIcon } from '@iris-ui-kit/icons/theme'
   import type { IrisTheme } from '@iris-ui-kit/tokens'
   import { useThemeOptional } from '../../theme/useTheme'
   import { mergeStyle } from '../../internal/style'

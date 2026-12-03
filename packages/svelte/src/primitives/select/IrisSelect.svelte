@@ -1,16 +1,15 @@
 <script lang="ts">
   import {
-    createKeyboardNav,
     createVirtualizer,
-    type KeyboardNavAction,
     type Virtualizer,
     type VirtualizerState,
-  } from '@iris-ui-kit/core'
+  } from '@iris-ui-kit/core/grid'
+  import { createKeyboardNav, type KeyboardNavAction } from '@iris-ui-kit/core/advanced'
   import { useFloating } from '../../floating/useFloating.svelte'
   import { useDismiss } from '../../floating/useDismiss.svelte'
   import { portal } from '../../internal/portal'
   import { useI18n } from '../../i18n'
-  import type { Placement } from '@iris-ui-kit/core'
+  import type { Placement } from '@iris-ui-kit/core/advanced'
   import { SELECT_LISTBOX_MAX_HEIGHT, SELECT_ROW_HEIGHT, SELECT_SIZE_MAP } from './select-constants'
   import { createSelectElementAction } from './select-actions'
   import SelectOptions from './SelectOptions.svelte'

@@ -1,4 +1,4 @@
-import { splitSearchHits } from '@iris-ui-kit/core'
+import { splitSearchHits } from '@iris-ui-kit/core/viz'
 import { h } from 'vue'
 
 const SEARCH_HIT_STYLE = {

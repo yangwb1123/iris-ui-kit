@@ -1,10 +1,7 @@
 import { createEffect, For, mergeProps, splitProps, type JSX } from 'solid-js'
-import {
-  createKeyboardNav,
-  createSelectionModel,
-  nextEnabledIndex,
-  type KeyboardNavAction,
-} from '@iris-ui-kit/core'
+import { nextEnabledIndex } from '@iris-ui-kit/core/grid'
+import { createKeyboardNav, type KeyboardNavAction } from '@iris-ui-kit/core/advanced'
+import { createSelectionModel } from '@iris-ui-kit/core/table'
 import { useStore } from '../../useStore'
 
 export type IrisSegmentedSize = 'sm' | 'md' | 'lg'

@@ -1,6 +1,5 @@
 <script lang="ts">
   import {
-    IrisAdminLayout,
     IrisAvatar,
     IrisButton,
     IrisDropdown,
@@ -10,9 +9,9 @@
     IrisIcon,
     IrisToastViewport,
     useSkin,
-    useTabsNav,
   } from '@iris-ui-kit/svelte'
-  import { filterNavByAccess } from '@iris-ui-kit/core'
+  import { IrisAdminLayout, useTabsNav } from '@iris-ui-kit/svelte/admin'
+  import { filterNavByAccess } from '@iris-ui-kit/core/admin'
   import { menus } from './menus'
   import { tabsNav } from './tabs'
   import { useAuth } from './auth'

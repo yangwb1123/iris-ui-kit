@@ -1,4 +1,4 @@
-import { createPlugin } from '@iris-ui-kit/core'
+import { createPlugin } from '@iris-ui-kit/core/advanced'
 
 /**
  * Simplified-Chinese (`zh-CN`) translations for every built-in component

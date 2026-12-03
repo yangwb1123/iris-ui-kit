@@ -3,7 +3,7 @@ import {
   createKeyboardNav,
   type KeyboardNavAction,
   type KeyboardNavController,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/advanced'
 
 export type IrisToolbarOrientation = 'horizontal' | 'vertical'
 

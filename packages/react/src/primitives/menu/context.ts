@@ -1,5 +1,5 @@
 import * as React from 'react'
-import type { Placement } from '@iris-ui-kit/core'
+import type { Placement } from '@iris-ui-kit/core/advanced'
 
 export interface MenuContextValue {
   open: boolean

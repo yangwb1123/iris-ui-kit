@@ -1,7 +1,7 @@
 import { describe, expect, expectTypeOf, it, vi } from 'vitest'
 import { defineComponent, h, nextTick, type ComputedRef, type Ref } from 'vue'
 import { flushPromises, mount } from '@vue/test-utils'
-import type { FormState } from '@iris-ui-kit/core'
+import type { FormState } from '@iris-ui-kit/core/form'
 import { IrisForm } from './Form'
 import { useForm } from './useForm'
 import { useField } from './useField'

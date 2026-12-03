@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { IrisTransfer, type IrisTransferItem } from '@iris-ui-kit/react'
+import { IrisTransfer, type IrisTransferItem } from '@iris-ui-kit/react/transfer'
 
 const PERMISSION_OPTIONS: IrisTransferItem[] = [
   { label: 'Read users', value: 'users.read' },

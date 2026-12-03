@@ -1,7 +1,7 @@
 import { cleanup, renderHook } from '@solidjs/testing-library'
 import { afterEach, describe, expect, it } from 'vitest'
 import type { GridClipboardModel, GridCore } from '@iris-ui-kit/core/grid'
-import type { TableClipboardColumn } from '@iris-ui-kit/core'
+import type { TableClipboardColumn } from '@iris-ui-kit/core/table'
 import { useGridClipboard } from './useGridClipboard'
 import { useGridCore, useGridRange, useGridRows } from './index'
 

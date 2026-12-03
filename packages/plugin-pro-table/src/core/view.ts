@@ -1,11 +1,10 @@
 import {
   buildOffsets,
   computeVirtualRange,
-  createSortable,
-  type SortableRect,
   type SortState,
   type VirtualWindow,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/grid'
+import { createSortable, type SortableRect } from '@iris-ui-kit/core/advanced'
 import type { ProTableLabels, ProTableState } from './types'
 
 export const defaultProTableLabels: Required<ProTableLabels> = {

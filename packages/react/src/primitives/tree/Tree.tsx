@@ -4,7 +4,7 @@ import {
   flattenTreeSelectionNodes,
   type TreeSelectionNode,
   type TreeSelectionModel,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/table'
 import { useI18n } from '../../i18n'
 import { useDataState } from '../../motion'
 import { IrisVirtualScroll, type IrisVirtualScrollHandle } from '../virtual-scroll/VirtualScroll'

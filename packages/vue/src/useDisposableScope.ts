@@ -1,5 +1,5 @@
 import { onUnmounted, ref } from 'vue'
-import { createDisposableScope, type DisposableScope } from '@iris-ui-kit/core'
+import { createDisposableScope, type DisposableScope } from '@iris-ui-kit/core/advanced'
 
 /**
  * Vue composable for `createDisposableScope` — creates a disposable scope

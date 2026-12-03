@@ -1,5 +1,5 @@
 import { For, Show, type Accessor, type JSX } from 'solid-js'
-import type { VirtualizerState } from '@iris-ui-kit/core'
+import type { VirtualizerState } from '@iris-ui-kit/core/grid'
 import { SelectOption } from './SelectOption'
 import type { IrisSelectItem } from './IrisSelect'
 

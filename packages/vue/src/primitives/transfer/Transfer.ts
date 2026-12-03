@@ -8,7 +8,7 @@ import {
   type PropType,
   type VNode,
 } from 'vue'
-import { createSelectionModel } from '@iris-ui-kit/core'
+import { createSelectionModel } from '@iris-ui-kit/core/table'
 import { useI18n } from '../../i18n'
 import { IrisVirtualScroll } from '../virtual-scroll/VirtualScroll'
 

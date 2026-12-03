@@ -23,8 +23,8 @@ core（`matchConditionalStyles`），四框架共享，适配器只做薄桥。
 
 ```tsx
 import { useMemo } from 'react'
-import { IrisTable } from '@iris-ui-kit/react'
-import type { IrisTableColumn } from '@iris-ui-kit/react'
+import { IrisTable } from '@iris-ui-kit/react/table'
+import type { IrisTableColumn } from '@iris-ui-kit/react/table'
 
 interface Row {
   id: number

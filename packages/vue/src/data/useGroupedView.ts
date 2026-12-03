@@ -4,8 +4,8 @@ import {
   type GroupedViewConfig,
   type GroupedViewState,
   type GroupedViewStore,
-} from '@iris-ui-kit/core'
-import type { DataViewColumn } from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/data'
+import type { DataViewColumn } from '@iris-ui-kit/core/data'
 import { useStore } from '../useStore'
 
 export interface UseGroupedView<Row, K extends string | number = string> {

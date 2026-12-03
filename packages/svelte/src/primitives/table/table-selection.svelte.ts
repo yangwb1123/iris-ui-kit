@@ -1,4 +1,4 @@
-import { computeSelectionFlags } from '@iris-ui-kit/core'
+import { computeSelectionFlags } from '@iris-ui-kit/core/table'
 
 type TableRow = Record<string, unknown>
 type TableRowKey = string | number

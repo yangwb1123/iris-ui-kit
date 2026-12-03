@@ -1,5 +1,5 @@
 import { createEffect, createSignal, onCleanup, type Accessor } from 'solid-js'
-import { rowsFromCsv } from '@iris-ui-kit/core'
+import { rowsFromCsv } from '@iris-ui-kit/core/table'
 import type { IrisTableToolbarConfig } from './types'
 
 type Row = Record<string, unknown>

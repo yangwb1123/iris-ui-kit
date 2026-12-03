@@ -42,4 +42,4 @@ export {
   type TabsNavConfig,
   type AdminPreferences,
   type AdminPreferencesState,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/admin'

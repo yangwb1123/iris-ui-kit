@@ -33,7 +33,7 @@ import {
   type SelectionKey,
   type SelectionMode,
 } from '@iris-ui-kit/core/grid'
-import type { ExpansionModel } from '@iris-ui-kit/core'
+import type { ExpansionModel } from '@iris-ui-kit/core/table'
 import { useStore, useStoreSelector } from '../useStore'
 import { useGridFeature } from './useGridFeature'
 

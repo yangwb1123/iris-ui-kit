@@ -1,4 +1,4 @@
-import { resolveColumnWidth } from '@iris-ui-kit/core'
+import { resolveColumnWidth } from '@iris-ui-kit/core/table'
 import { clampWidth, TABLE_CONST } from './tableUtils'
 import type { IrisTableColumn, IrisTableColumnWidths } from './types'
 

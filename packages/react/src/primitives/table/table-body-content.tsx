@@ -1,5 +1,6 @@
 import * as React from 'react'
-import type { Virtualizer, TreeRow } from '@iris-ui-kit/core'
+import type { Virtualizer } from '@iris-ui-kit/core/grid'
+import type { TreeRow } from '@iris-ui-kit/core/data'
 import { IrisVirtualScroll, type IrisVirtualScrollHandle } from '../virtual-scroll/VirtualScroll'
 import type { TableGroupHeaderEntry } from './group-header'
 import type { IrisTableProps } from './props'

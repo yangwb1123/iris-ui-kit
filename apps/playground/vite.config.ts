@@ -34,6 +34,21 @@ function subpathAliases(pkg: string, bare: string): Record<string, string> {
       )
     }
   }
+  // Primitive surfaces promoted to their own sub-path (`/cascader`, `/table`, …)
+  // live under src/primitives/<name>/index.ts, not src/<name>/index.ts.
+  const primitivesDir = join(srcDir, 'primitives')
+  if (existsSync(primitivesDir)) {
+    for (const dir of readdirSync(primitivesDir, { withFileTypes: true })) {
+      const entry = ['index.ts', 'index.tsx'].find((file) =>
+        existsSync(join(primitivesDir, dir.name, file)),
+      )
+      if (dir.isDirectory() && entry) {
+        aliases[`${bare}/${dir.name}`] = fileURLToPath(
+          new URL(`../../packages/${pkg}/src/primitives/${dir.name}/${entry}`, import.meta.url),
+        )
+      }
+    }
+  }
   return aliases
 }
 

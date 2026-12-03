@@ -1,4 +1,5 @@
-import { createStore, generateId } from '@iris-ui-kit/core'
+import { createStore } from '@iris-ui-kit/core'
+import { generateId } from '@iris-ui-kit/core/advanced'
 
 export type IrisToastVariant = 'default' | 'success' | 'danger' | 'warning' | 'info'
 

@@ -1,10 +1,7 @@
-import {
-  applyTableMask,
-  resolveGridSpan,
-  tableDisplayText,
-  type SortableState,
-  type TreeRow,
-} from '@iris-ui-kit/core'
+import { resolveGridSpan } from '@iris-ui-kit/core/grid'
+import { type TreeRow } from '@iris-ui-kit/core/data'
+import { type SortableState } from '@iris-ui-kit/core/advanced'
+import { applyTableMask, tableDisplayText } from '@iris-ui-kit/core/table'
 import { h, type ExtractPropTypes, type Slots, type VNode } from 'vue'
 import type { UseI18nReturn } from '../../i18n'
 import { IrisCheckbox } from '../checkbox/Checkbox'
@@ -50,6 +47,10 @@ export interface TableBodyRowContext {
   getCellValue: (row: TableRow, column: TableColumn) => unknown
   pinOf: (column: TableColumn) => 'left' | 'right' | null
   pinnedStyle: (key: string) => Record<string, string>
+  leadingTrackStyle: (
+    track: 'rowDrag' | 'sequence' | 'detail' | 'selection',
+    background?: string,
+  ) => Record<string, string>
   columnFadeStyle: (column: TableColumn) => Record<string, string> | null
   columnFadeAttrs: (column: TableColumn) => ColumnFadeAttrs
   columnFadeActive: boolean
@@ -142,6 +143,7 @@ export function renderTableBodyRow(
               : rowDragOver
                 ? 'var(--iris-surface-selected, rgba(99,102,241,0.12))'
                 : 'transparent',
+            ...ctx.leadingTrackStyle('rowDrag'),
           },
         },
         [
@@ -173,6 +175,7 @@ export function renderTableBodyRow(
             borderBottom: '1px solid var(--iris-border)',
             color: 'var(--iris-muted)',
             userSelect: 'none',
+            ...ctx.leadingTrackStyle('sequence'),
           },
         },
         String(index + ctx.props.seqStartIndex),
@@ -195,6 +198,7 @@ export function renderTableBodyRow(
             justifyContent: 'center',
             padding: '8px 12px',
             borderBottom: '1px solid var(--iris-border)',
+            ...ctx.leadingTrackStyle('detail'),
           },
         },
         rowExpandable
@@ -240,6 +244,7 @@ export function renderTableBodyRow(
             justifyContent: 'center',
             padding: '8px 12px',
             borderBottom: '1px solid var(--iris-border)',
+            ...ctx.leadingTrackStyle('selection'),
           },
         },
         [
@@ -425,6 +430,8 @@ export function renderTableBodyRow(
       style: {
         display: 'grid',
         gridTemplateColumns: ctx.gridTemplate,
+        width: 'max-content',
+        minWidth: '100%',
         background: selected ? 'var(--iris-surface-hover)' : 'transparent',
         transition: ctx.columnFadeActive
           ? 'background-color 120ms ease, grid-template-columns var(--iris-duration-md, 200ms) ease'

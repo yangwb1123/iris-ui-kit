@@ -1,11 +1,10 @@
 import * as React from 'react'
+import { IrisButton, IrisCard } from '@iris-ui-kit/react'
 import {
-  IrisButton,
-  IrisCard,
   useAdminPreferences,
   type AdminPreferences,
   type AdminPreferencesState,
-} from '@iris-ui-kit/react'
+} from '@iris-ui-kit/react/admin'
 
 export interface AdminLayoutSettingsProps {
   preferences: AdminPreferences

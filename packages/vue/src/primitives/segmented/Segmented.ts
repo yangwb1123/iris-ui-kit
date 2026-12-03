@@ -1,5 +1,6 @@
 import { defineComponent, h, type PropType } from 'vue'
-import { createKeyboardNav, firstEnabledIndex } from '@iris-ui-kit/core'
+import { firstEnabledIndex } from '@iris-ui-kit/core/grid'
+import { createKeyboardNav } from '@iris-ui-kit/core/advanced'
 
 export type IrisSegmentedSize = 'sm' | 'md' | 'lg'
 

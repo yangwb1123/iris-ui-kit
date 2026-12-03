@@ -12,6 +12,23 @@ import {
   type JSX,
 } from 'solid-js'
 import {
+  columnGridTrack,
+  computeResponsiveColumnLayout,
+  computeVisibleColumnIndices,
+  countLeadingGridTracks,
+  resolveGridSpan,
+  reorderTreeRows,
+  nextGridCell,
+  type GridNavKey,
+} from '@iris-ui-kit/core/grid'
+import {
+  compareStates,
+  projectTableBodyRows,
+  withSortedChildren,
+  type RemoteTableSource,
+  type TreeRow,
+} from '@iris-ui-kit/core/data'
+import {
   applyColumnOrder,
   applyDetectedColumnDefaults,
   computeSelectionFlags,
@@ -20,38 +37,26 @@ import {
   resolveTableSortInfo,
   sortTableRows,
   DEFAULT_COLUMN_MIN_WIDTH,
-  columnGridTrack,
   buildFormValues,
   buildHeaderMatrix,
   applyTableMask,
-  compareStates,
   computePinnedColumnOffsets,
-  computeResponsiveColumnLayout,
-  computeVisibleColumnIndices,
-  countLeadingGridTracks,
+  computePinnedLeadingTrackOffsets,
   resolveColumnWidth,
-  resolveGridSpan,
   detectColumnType,
   flattenLeafColumns,
-  projectTableBodyRows,
   filterTableRows,
   mergeFormFilters,
   reconcileProjectedRows,
   reorderRowsInList,
   resolveRowDragProjection,
   resolveTableRowKey,
-  reorderTreeRows,
-  withSortedChildren,
-  nextGridCell,
   seedFormValues,
   toCsvRows,
-  type GridNavKey,
   type DetectedColumnType,
   type HeaderCell,
-  type RemoteTableSource,
-  type TreeRow,
   writeClipboardText,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/table'
 import {
   useGridCore,
   useGridClipboard,
@@ -338,6 +343,25 @@ export function IrisTable<Row extends Record<string, unknown> = Record<string, u
           'z-index': 1,
           background: 'var(--iris-background)',
         }
+  }
+  const leadingTrackOffsets = createMemo(() =>
+    computePinnedLeadingTrackOffsets(
+      {
+        rowDrag: merged.rowDrag ? 40 : undefined,
+        sequence: merged.seq ? 60 : undefined,
+        detail: merged.renderDetail !== undefined ? 40 : undefined,
+        selection: merged.selectable !== 'none' ? 40 : undefined,
+      },
+      leafColumns().some((column) => pinOf(column) === 'left'),
+    ),
+  )
+  const leadingTrackStyle = (
+    track: 'rowDrag' | 'sequence' | 'detail' | 'selection',
+    background = 'var(--iris-background)',
+  ): JSX.CSSProperties | null => {
+    const offset = leadingTrackOffsets()[track]
+    if (offset === undefined) return null
+    return { position: 'sticky', 'inset-inline-start': `${offset}px`, 'z-index': 2, background }
   }
   const setColumnPinned = (key: string, side: 'left' | 'right' | null): void => {
     const column = leafColumns().find((candidate) => candidate.key === key)
@@ -1799,6 +1823,7 @@ export function IrisTable<Row extends Record<string, unknown> = Record<string, u
       colTrack,
       pinOf,
       pinnedStyle,
+      leadingTrackStyle,
       columnFade,
     },
     tree: {
@@ -1881,6 +1906,7 @@ export function IrisTable<Row extends Record<string, unknown> = Record<string, u
         // grid/table role as before (treegrid implies managed cell focus).
         role={merged.keyboardNavigation ? (treeMode() ? 'treegrid' : 'grid') : 'table'}
         data-iris-table=""
+        data-iris-viewport={merged.viewport && !merged.virtualScroll ? '' : undefined}
         data-iris-column-fade-active={columnFade.columnFadeActive() ? 'true' : undefined}
         data-density={effectiveDensity()}
         data-printable={merged.printable ? 'true' : undefined}
@@ -1927,8 +1953,41 @@ export function IrisTable<Row extends Record<string, unknown> = Record<string, u
           'border-radius': 'var(--iris-radius-md)',
           // Column virtualization and responsive overflow turn the table into
           // a horizontal scroll container.
-          overflow: merged.columnVirtualization || responsiveOverflow() ? 'auto' : 'hidden',
+          overflow:
+            merged.viewport && !merged.virtualScroll
+              ? 'auto'
+              : merged.columnVirtualization || responsiveOverflow()
+                ? 'auto'
+                : 'hidden',
           ...(responsiveOverflow() ? { 'overflow-x': 'auto' } : {}),
+          ...(merged.viewport && !merged.virtualScroll
+            ? {
+                ...(merged.viewport.height !== undefined
+                  ? {
+                      height:
+                        typeof merged.viewport.height === 'number'
+                          ? `${merged.viewport.height}px`
+                          : merged.viewport.height,
+                    }
+                  : {}),
+                ...(merged.viewport.minHeight !== undefined
+                  ? {
+                      'min-height':
+                        typeof merged.viewport.minHeight === 'number'
+                          ? `${merged.viewport.minHeight}px`
+                          : merged.viewport.minHeight,
+                    }
+                  : {}),
+                ...(merged.viewport.maxHeight !== undefined
+                  ? {
+                      'max-height':
+                        typeof merged.viewport.maxHeight === 'number'
+                          ? `${merged.viewport.maxHeight}px`
+                          : merged.viewport.maxHeight,
+                    }
+                  : {}),
+              }
+            : {}),
           ...(merged.style ?? {}),
         }}
       >
@@ -1963,6 +2022,8 @@ export function IrisTable<Row extends Record<string, unknown> = Record<string, u
           columnFade={columnFade}
           pinOf={pinOf}
           pinnedStyle={pinnedStyle}
+          stickyHeader={merged.stickyHeader === true}
+          leadingTrackStyle={leadingTrackStyle}
           pinnedDrag={merged.pinnedDrag}
           pinnedBoundaryKey={pinnedBoundaryKey}
           resolvePinnedCount={resolvePinnedCount}
@@ -1997,6 +2058,8 @@ export function IrisTable<Row extends Record<string, unknown> = Record<string, u
           columnFade={columnFade}
           pinOf={pinOf}
           pinnedStyle={pinnedStyle}
+          stickyHeader={merged.stickyHeader === true}
+          leadingTrackStyle={leadingTrackStyle}
           pinnedDrag={merged.pinnedDrag}
           pinnedBoundaryKey={pinnedBoundaryKey}
           resolvePinnedCount={resolvePinnedCount}
@@ -2092,6 +2155,8 @@ export function IrisTable<Row extends Record<string, unknown> = Record<string, u
                               style={{
                                 display: 'grid',
                                 'grid-template-columns': gridTemplate(),
+                                width: 'max-content',
+                                'min-width': '100%',
                               }}
                             >
                               <div
@@ -2144,6 +2209,8 @@ export function IrisTable<Row extends Record<string, unknown> = Record<string, u
             getCellValue={resolveTableCellValue}
             pinOf={pinOf}
             pinnedStyle={pinnedStyle}
+            stickyFooter={merged.stickyFooter === true}
+            leadingTrackStyle={leadingTrackStyle}
             rowDrag={merged.rowDrag}
             seq={merged.seq}
             hasDetail={hasDetail}

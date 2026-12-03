@@ -2,7 +2,7 @@ import * as React from 'react'
 import { createPortal } from 'react-dom'
 import { useFloating } from '../../floating/useFloating'
 import { useDismiss } from '../../floating/useDismiss'
-import { summarizeColumn } from '@iris-ui-kit/core'
+import { summarizeColumn } from '@iris-ui-kit/core/viz'
 
 interface TableSummaryPanelProps<Row extends Record<string, unknown>> {
   open: boolean

@@ -11,7 +11,7 @@ import {
   untrack,
   type JSX,
 } from 'solid-js'
-import { createVirtualizer, type Virtualizer, type VirtualizerState } from '@iris-ui-kit/core'
+import { createVirtualizer, type Virtualizer, type VirtualizerState } from '@iris-ui-kit/core/grid'
 
 export interface IrisMentionOption {
   label: string

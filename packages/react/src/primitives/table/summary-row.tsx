@@ -1,5 +1,5 @@
 import * as React from 'react'
-import { projectTableSummary } from '@iris-ui-kit/core'
+import { projectTableSummary } from '@iris-ui-kit/core/table'
 import { justifyFor } from './cell-helpers'
 import { summaryStickyAttr } from './interaction-helpers'
 import type { IrisTableAlign, IrisTableColumn } from './types'
@@ -31,6 +31,11 @@ export interface TableSummaryRowProps<Row extends Record<string, unknown>> {
   aggregateAccuracy?: number
   colTrack: (index: number) => number
   pinnedStyle: (key: string) => React.CSSProperties | null
+  stickyFooter: boolean
+  leadingTrackStyle: (
+    track: 'rowDrag' | 'sequence' | 'detail' | 'selection',
+    background?: string,
+  ) => React.CSSProperties | null
   footerTooltip: (column: IrisTableColumn<Row>) => string | undefined
   footerCellSpan: (rowIndex: number, columnIndex: number) => FooterCellSpanState
   /** Batch DY column fade: `'in' | 'out'` while the column is mid-fade (undefined otherwise). */
@@ -62,6 +67,8 @@ export function TableSummaryRow<Row extends Record<string, unknown>>({
   aggregateAccuracy,
   colTrack,
   pinnedStyle,
+  stickyFooter,
+  leadingTrackStyle,
   footerTooltip,
   footerCellSpan,
   columnFadeAttr,
@@ -82,20 +89,41 @@ export function TableSummaryRow<Row extends Record<string, unknown>>({
         fontWeight: 600,
         borderTop: '2px solid var(--iris-border)',
         background: 'var(--iris-surface)',
+        width: 'max-content',
+        minWidth: '100%',
+        ...(stickyFooter
+          ? { position: 'sticky', bottom: 0, zIndex: 3, background: 'var(--iris-surface)' }
+          : null),
         ...extraStyle,
       }}
     >
-      {rowDrag ? <div role="cell" data-iris-summary-track="__drag" style={baseCellStyle} /> : null}
+      {rowDrag ? (
+        <div
+          role="cell"
+          data-iris-summary-track="__drag"
+          style={{ ...baseCellStyle, ...leadingTrackStyle('rowDrag', 'var(--iris-surface)') }}
+        />
+      ) : null}
       {showRowNumbers ? (
         <div
           role="cell"
           data-iris-summary-track={seq ? '__seq' : '__row-ref'}
-          style={baseCellStyle}
+          style={{ ...baseCellStyle, ...leadingTrackStyle('sequence', 'var(--iris-surface)') }}
         />
       ) : null}
-      {hasDetail ? <div role="cell" data-iris-table-cell="__expand" style={baseCellStyle} /> : null}
+      {hasDetail ? (
+        <div
+          role="cell"
+          data-iris-table-cell="__expand"
+          style={{ ...baseCellStyle, ...leadingTrackStyle('detail', 'var(--iris-surface)') }}
+        />
+      ) : null}
       {selectable !== 'none' ? (
-        <div role="cell" data-iris-table-cell="__selection" style={baseCellStyle} />
+        <div
+          role="cell"
+          data-iris-table-cell="__selection"
+          style={{ ...baseCellStyle, ...leadingTrackStyle('selection', 'var(--iris-surface)') }}
+        />
       ) : null}
       {leafColumns.map((column, columnIndex) => {
         if (visibleColSet && !visibleColSet.has(columnIndex)) return null

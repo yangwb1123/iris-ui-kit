@@ -1008,10 +1008,10 @@
         "vue"
       ],
       "importFrom": {
-        "react": "@iris-ui-kit/react",
-        "solid": "@iris-ui-kit/solid",
-        "svelte": "@iris-ui-kit/svelte",
-        "vue": "@iris-ui-kit/vue"
+        "react": "@iris-ui-kit/react/admin",
+        "solid": "@iris-ui-kit/solid/admin",
+        "svelte": "@iris-ui-kit/svelte/admin",
+        "vue": "@iris-ui-kit/vue/admin"
       },
       "description": "Breadcrumb trail for the admin header, driven by a `NavNode[]` ancestor chain. The last crumb is the current page (auto-marked `aria-current` by IrisBreadcrumb); earlier crumbs are clickable and call `onSelect(key, node)`. React port of the Vue `IrisAdminBreadcrumb`.",
       "props": [
@@ -1259,10 +1259,10 @@
         "vue"
       ],
       "importFrom": {
-        "react": "@iris-ui-kit/react",
-        "solid": "@iris-ui-kit/solid",
-        "svelte": "@iris-ui-kit/svelte",
-        "vue": "@iris-ui-kit/vue"
+        "react": "@iris-ui-kit/react/admin",
+        "solid": "@iris-ui-kit/solid/admin",
+        "svelte": "@iris-ui-kit/svelte/admin",
+        "vue": "@iris-ui-kit/vue/admin"
       },
       "description": "The CMS / admin shell — a Vben-style, router-agnostic, data-driven layout that composes IrisSidebarLayout + IrisHeaderLayout with the admin nav pieces. One `menus` tree drives the collapsible sidebar nav, the header breadcrumb, and (when a `tabs` store is passed) the multi-tab bar; `activeKey` is the current page. The host owns routing: react to `onSelect` / `onActiveKeyChange` and render the page via the children render-prop (wrap it in keep-alive keyed by `tabs.cacheKey` for Vben-style tab caching).",
       "props": [
@@ -2165,10 +2165,10 @@
         "vue"
       ],
       "importFrom": {
-        "react": "@iris-ui-kit/react",
-        "solid": "@iris-ui-kit/solid",
-        "svelte": "@iris-ui-kit/svelte",
-        "vue": "@iris-ui-kit/vue"
+        "react": "@iris-ui-kit/react/admin",
+        "solid": "@iris-ui-kit/solid/admin",
+        "svelte": "@iris-ui-kit/svelte/admin",
+        "vue": "@iris-ui-kit/vue/admin"
       },
       "description": "Vben-style multi-tab bar over a shared {@link TabsNav} store. Each open page is a closable chip; clicking activates (`onChange`), the × closes, and a trailing actions dropdown runs Refresh / Close / Close-others / Close-all on the active tab. The store owns the tab list + active key; the host watches it to sync routing + keep-alive.",
       "props": [
@@ -6827,10 +6827,10 @@
         "vue"
       ],
       "importFrom": {
-        "react": "@iris-ui-kit/react",
-        "solid": "@iris-ui-kit/solid",
-        "svelte": "@iris-ui-kit/svelte",
-        "vue": "@iris-ui-kit/vue"
+        "react": "@iris-ui-kit/react/carousel",
+        "solid": "@iris-ui-kit/solid/carousel",
+        "svelte": "@iris-ui-kit/svelte/carousel",
+        "vue": "@iris-ui-kit/vue/carousel"
       },
       "description": "Slide carousel: shows one child slide at a time with prev/next controls, indicator dots, and keyboard (←/→) navigation. Controlled or uncontrolled. a11y: region and slides use localized role descriptions, per-slide labelling, and a polite live region announcing the active slide.",
       "props": [
@@ -7319,10 +7319,10 @@
         "vue"
       ],
       "importFrom": {
-        "react": "@iris-ui-kit/react",
-        "solid": "@iris-ui-kit/solid",
-        "svelte": "@iris-ui-kit/svelte",
-        "vue": "@iris-ui-kit/vue"
+        "react": "@iris-ui-kit/react/cascader",
+        "solid": "@iris-ui-kit/solid/cascader",
+        "svelte": "@iris-ui-kit/svelte/cascader",
+        "vue": "@iris-ui-kit/vue/cascader"
       },
       "description": "Cascader: a hierarchical select that drills down through columns — choosing a branch reveals its children in the next column; choosing a leaf commits the full path. Controlled or uncontrolled; closes on leaf-select, Escape, or outside click.",
       "props": [
@@ -9326,10 +9326,10 @@
         "vue"
       ],
       "importFrom": {
-        "react": "@iris-ui-kit/react",
-        "solid": "@iris-ui-kit/solid",
-        "svelte": "@iris-ui-kit/svelte",
-        "vue": "@iris-ui-kit/vue"
+        "react": "@iris-ui-kit/react/color-picker",
+        "solid": "@iris-ui-kit/solid/color-picker",
+        "svelte": "@iris-ui-kit/svelte/color-picker",
+        "vue": "@iris-ui-kit/vue/color-picker"
       },
       "description": "Color picker: SV pad + hue strip (+ optional alpha) with HEX + R/G/B(/A) inputs. Binds a HEX string (`#rgb` / `#rrggbb` / `#rrggbbaa`) via `value` / `onChange`.",
       "props": [
@@ -10089,10 +10089,10 @@
         "vue"
       ],
       "importFrom": {
-        "react": "@iris-ui-kit/react",
-        "solid": "@iris-ui-kit/solid",
-        "svelte": "@iris-ui-kit/svelte",
-        "vue": "@iris-ui-kit/vue"
+        "react": "@iris-ui-kit/react/command-palette",
+        "solid": "@iris-ui-kit/solid/command-palette",
+        "svelte": "@iris-ui-kit/svelte/command-palette",
+        "vue": "@iris-ui-kit/vue/command-palette"
       },
       "description": "Command palette: searchable, keyboard-driven action launcher. Built on the modal-utils suite (scroll lock + focus trap). Pattern: open via shortcut (consumer wires the listener), type to filter, ↑/↓ to navigate, Enter to execute the focused item, Escape to dismiss.",
       "props": [
@@ -25818,10 +25818,10 @@
         "vue"
       ],
       "importFrom": {
-        "react": "@iris-ui-kit/react",
-        "solid": "@iris-ui-kit/solid",
-        "svelte": "@iris-ui-kit/svelte",
-        "vue": "@iris-ui-kit/vue"
+        "react": "@iris-ui-kit/react/masonry",
+        "solid": "@iris-ui-kit/solid/masonry",
+        "svelte": "@iris-ui-kit/svelte/masonry",
+        "vue": "@iris-ui-kit/vue/masonry"
       },
       "description": "Masonry layout: flows children into balanced columns via CSS multi-column, with each item kept from breaking across columns — for card grids and galleries of varying heights.",
       "props": [
@@ -26041,10 +26041,10 @@
         "vue"
       ],
       "importFrom": {
-        "react": "@iris-ui-kit/react",
-        "solid": "@iris-ui-kit/solid",
-        "svelte": "@iris-ui-kit/svelte",
-        "vue": "@iris-ui-kit/vue"
+        "react": "@iris-ui-kit/react/mentions",
+        "solid": "@iris-ui-kit/solid/mentions",
+        "svelte": "@iris-ui-kit/svelte/mentions",
+        "vue": "@iris-ui-kit/vue/mentions"
       },
       "description": "Mentions: a textarea that opens an autocomplete listbox when the user types the trigger character (default `@`). Selecting a suggestion replaces the `@query` token with the chosen label. Keyboard: ↑/↓ to move, Enter to pick, Esc to dismiss.",
       "props": [
@@ -27651,10 +27651,10 @@
         "vue"
       ],
       "importFrom": {
-        "react": "@iris-ui-kit/react",
-        "solid": "@iris-ui-kit/solid",
-        "svelte": "@iris-ui-kit/svelte",
-        "vue": "@iris-ui-kit/vue"
+        "react": "@iris-ui-kit/react/month-picker",
+        "solid": "@iris-ui-kit/solid/month-picker",
+        "svelte": "@iris-ui-kit/svelte/month-picker",
+        "vue": "@iris-ui-kit/vue/month-picker"
       },
       "props": [
         {
@@ -43227,10 +43227,10 @@
         "vue"
       ],
       "importFrom": {
-        "react": "@iris-ui-kit/react",
-        "solid": "@iris-ui-kit/solid",
-        "svelte": "@iris-ui-kit/svelte",
-        "vue": "@iris-ui-kit/vue"
+        "react": "@iris-ui-kit/react/table",
+        "solid": "@iris-ui-kit/solid/table",
+        "svelte": "@iris-ui-kit/svelte/table",
+        "vue": "@iris-ui-kit/vue/table"
       },
       "description": "Data-driven table. Renders as a CSS-grid layout (no native `<table>`) so it can support future virtual scroll / column resize uniformly. Wires ARIA roles (`table` / `row` / `columnheader` / `cell`) for screen readers.",
       "props": [
@@ -43970,7 +43970,7 @@
         },
         {
           "name": "keymap",
-          "type": "Partial<Record<Core.IrisTableKeyAction, string>>",
+          "type": "Partial<Record<IrisTableKeyAction, string>>",
           "optional": true,
           "description": "built-in shortcut keys. ONE key spec string per action (`Modifier+Key`, case-insensitive; `Ctrl`/`Cmd`/`Meta` share one ctrl-or-meta flag — `Ctrl+C` matches Ctrl OR Cmd). Actions: `edit` (default F2) / `clear` (Delete, Backspace) need `tableShortcuts`; `undo` (Ctrl+Z) / `redo` (Ctrl+Y, Ctrl+Shift+Z) need `undo`; `copy` (Ctrl+C) / `paste` (Ctrl+V) need `clipConfig`; `fill` (Ctrl+D — one-step drag-down) needs `rangeFill` + a live range; `query` (Ctrl+K — focuses the query input) needs the controlled `query`. An override REPLACES that action's bindings wholesale (aliases included); invalid specs (`''` / `'Meta'` / `'Ctrl+'` …) are dropped fail-closed — the action keeps its default. Modifiers match exactly: `Ctrl+Shift+Z`"
         },
@@ -44399,6 +44399,24 @@
           "type": "boolean",
           "optional": true,
           "description": "Back-to-top (batch EA, iris 独有 — vxe has no floating back-to-top): when true, a 40×40 round ↑ button floats at the scroll viewport's bottom-right once the table's effective scroller scrolls past 200px (the fixed-height root, vxe-grid `height` parity, or the virtual-scroll viewport — the viewport wins when both exist, the same resolution the paging keys use). Clicking it scrolls back to the top (`scrollTo({ top: 0, behavior })` with a `scrollTop = 0` fallback; reduced-motion users get `'auto'`). The anchor is a sticky zero-height endcap (absolute-in-anchor corner button, z 3 above the sticky header / pinned columns) — zero layout footprint, no dead scroll tail — and the button disappears once the scroller returns above the threshold. Non-scrollable tables never show it (fail-closed); printable tables suppress it. Additive — default off."
+        },
+        {
+          "name": "viewport",
+          "type": "{ height?: number | string; minHeight?: number | string; maxHeight?: number | string }",
+          "optional": true,
+          "description": "Managed scroll viewport (iris 独有): makes the table root one bounded vertical scroll owner (`overflow: auto`) at the given size. Ignored while `virtualScroll` owns the surface. Additive — default off."
+        },
+        {
+          "name": "stickyHeader",
+          "type": "boolean",
+          "optional": true,
+          "description": "Pin the header row to the top of the table's scroll surface. Default off."
+        },
+        {
+          "name": "stickyFooter",
+          "type": "boolean",
+          "optional": true,
+          "description": "Pin the summary row to the bottom of the table's scroll surface. Default off."
         },
         {
           "name": "headerStats",
@@ -45216,7 +45234,7 @@
             },
             {
               "name": "keymap",
-              "type": "Partial<Record<Core.IrisTableKeyAction, string>>",
+              "type": "Partial<Record<IrisTableKeyAction, string>>",
               "optional": true,
               "description": "built-in shortcut keys. ONE key spec string per action (`Modifier+Key`, case-insensitive; `Ctrl`/`Cmd`/`Meta` share one ctrl-or-meta flag — `Ctrl+C` matches Ctrl OR Cmd). Actions: `edit` (default F2) / `clear` (Delete, Backspace) need `tableShortcuts`; `undo` (Ctrl+Z) / `redo` (Ctrl+Y, Ctrl+Shift+Z) need `undo`; `copy` (Ctrl+C) / `paste` (Ctrl+V) need `clipConfig`; `fill` (Ctrl+D — one-step drag-down) needs `rangeFill` + a live range; `query` (Ctrl+K — focuses the query input) needs the controlled `query`. An override REPLACES that action's bindings wholesale (aliases included); invalid specs (`''` / `'Meta'` / `'Ctrl+'` …) are dropped fail-closed — the action keeps its default. Modifiers match exactly: `Ctrl+Shift+Z`"
             },
@@ -45647,6 +45665,24 @@
               "description": "Back-to-top (batch EA, iris 独有 — vxe has no floating back-to-top): when true, a 40×40 round ↑ button floats at the scroll viewport's bottom-right once the table's effective scroller scrolls past 200px (the fixed-height root, vxe-grid `height` parity, or the virtual-scroll viewport — the viewport wins when both exist, the same resolution the paging keys use). Clicking it scrolls back to the top (`scrollTo({ top: 0, behavior })` with a `scrollTop = 0` fallback; reduced-motion users get `'auto'`). The anchor is a sticky zero-height endcap (absolute-in-anchor corner button, z 3 above the sticky header / pinned columns) — zero layout footprint, no dead scroll tail — and the button disappears once the scroller returns above the threshold. Non-scrollable tables never show it (fail-closed); printable tables suppress it. Additive — default off."
             },
             {
+              "name": "viewport",
+              "type": "{ height?: number | string; minHeight?: number | string; maxHeight?: number | string }",
+              "optional": true,
+              "description": "Managed scroll viewport (iris 独有): makes the table root one bounded vertical scroll owner (`overflow: auto`) at the given size. Ignored while `virtualScroll` owns the surface. Additive — default off."
+            },
+            {
+              "name": "stickyHeader",
+              "type": "boolean",
+              "optional": true,
+              "description": "Pin the header row to the top of the table's scroll surface. Default off."
+            },
+            {
+              "name": "stickyFooter",
+              "type": "boolean",
+              "optional": true,
+              "description": "Pin the summary row to the bottom of the table's scroll surface. Default off."
+            },
+            {
               "name": "headerStats",
               "type": "boolean",
               "optional": true
@@ -45813,6 +45849,7 @@
             "IrisTableUrlState",
             "IrisTableValidConfig",
             "IrisTableViewConfig",
+            "IrisTableViewport",
             "IrisTableVirtualOptions"
           ]
         },
@@ -45982,6 +46019,23 @@
               "name": "virtualScroll",
               "type": "IrisTableVirtualOptions",
               "optional": true
+            },
+            {
+              "name": "viewport",
+              "type": "IrisTableViewport",
+              "optional": true
+            },
+            {
+              "name": "stickyHeader",
+              "type": "boolean",
+              "optional": true,
+              "default": "false"
+            },
+            {
+              "name": "stickyFooter",
+              "type": "boolean",
+              "optional": true,
+              "default": "false"
             },
             {
               "name": "loading",
@@ -46752,6 +46806,23 @@
               "optional": true
             },
             {
+              "name": "viewport",
+              "type": "IrisTableViewport",
+              "optional": true
+            },
+            {
+              "name": "stickyHeader",
+              "type": "boolean",
+              "optional": true,
+              "description": "Pin the header row to the top of the scroll surface. Default off."
+            },
+            {
+              "name": "stickyFooter",
+              "type": "boolean",
+              "optional": true,
+              "description": "Pin the summary row to the bottom of the scroll surface. Default off."
+            },
+            {
               "name": "columnVirtualization",
               "type": "boolean",
               "optional": true
@@ -47233,6 +47304,25 @@
               "optional": true
             },
             {
+              "name": "viewport",
+              "type": "IrisTableViewport",
+              "optional": true
+            },
+            {
+              "name": "stickyHeader",
+              "type": "boolean",
+              "optional": true,
+              "description": "Pin the header row to the top of the scroll surface. Default off.",
+              "default": "false"
+            },
+            {
+              "name": "stickyFooter",
+              "type": "boolean",
+              "optional": true,
+              "description": "Pin the summary row to the bottom of the scroll surface. Default off.",
+              "default": "false"
+            },
+            {
               "name": "columnVirtualization",
               "type": "boolean",
               "optional": true,
@@ -47453,7 +47543,7 @@
         "errorState"
       ],
       "quality": {
-        "propCount": 208,
+        "propCount": 211,
         "eventCount": 33
       },
       "parity": {
@@ -47516,10 +47606,13 @@
           "seq",
           "seqStartIndex",
           "spanMethod",
+          "stickyFooter",
+          "stickyHeader",
           "striped",
           "tableTabs",
           "toolbar",
           "undo",
+          "viewport",
           "views",
           "virtualScroll"
         ],
@@ -47714,6 +47807,8 @@
           "size",
           "sort",
           "spanMethod",
+          "stickyFooter",
+          "stickyHeader",
           "striped",
           "style",
           "summaryRowStyle",
@@ -47730,6 +47825,7 @@
           "validationSummary",
           "valueDistribution",
           "versionHistory",
+          "viewport",
           "views",
           "virtualScroll",
           "watermark",
@@ -47737,12 +47833,12 @@
           "zIndex",
           "zoomConfig"
         ],
-        "ratio": 0.3,
+        "ratio": 0.31,
         "byFramework": {
-          "react": 208,
-          "vue": 68,
-          "solid": 88,
-          "svelte": 86
+          "react": 211,
+          "vue": 71,
+          "solid": 91,
+          "svelte": 89
         },
         "uniqueTo": {
           "react": [
@@ -47905,7 +48001,7 @@
           "tableRef"
         ],
         "intrinsic": [],
-        "asymmetry": 3.06
+        "asymmetry": 2.97
       }
     },
     {
@@ -51873,10 +51969,10 @@
         "vue"
       ],
       "importFrom": {
-        "react": "@iris-ui-kit/react",
-        "solid": "@iris-ui-kit/solid",
-        "svelte": "@iris-ui-kit/svelte",
-        "vue": "@iris-ui-kit/vue"
+        "react": "@iris-ui-kit/react/tour",
+        "solid": "@iris-ui-kit/solid/tour",
+        "svelte": "@iris-ui-kit/svelte/tour",
+        "vue": "@iris-ui-kit/vue/tour"
       },
       "description": "Guided tour: an overlay that walks the user through `steps`, spotlighting an optional target per step and showing a dialog card with prev/next/skip controls. Controlled (`open`) or uncontrolled (`defaultOpen`); the step index is managed internally and resets each time the tour opens.",
       "props": [
@@ -52172,10 +52268,10 @@
         "vue"
       ],
       "importFrom": {
-        "react": "@iris-ui-kit/react",
-        "solid": "@iris-ui-kit/solid",
-        "svelte": "@iris-ui-kit/svelte",
-        "vue": "@iris-ui-kit/vue"
+        "react": "@iris-ui-kit/react/transfer",
+        "solid": "@iris-ui-kit/solid/transfer",
+        "svelte": "@iris-ui-kit/svelte/transfer",
+        "vue": "@iris-ui-kit/vue/transfer"
       },
       "description": "Dual-list transfer: move items between an \"available\" and a \"selected\" pane via per-item checkboxes and the ›/‹ buttons. Controlled or uncontrolled (`value` = the selected values), with optional per-pane search and a select-all header. Built on native checkboxes for accessibility.",
       "props": [
@@ -53264,10 +53360,10 @@
         "vue"
       ],
       "importFrom": {
-        "react": "@iris-ui-kit/react",
-        "solid": "@iris-ui-kit/solid",
-        "svelte": "@iris-ui-kit/svelte",
-        "vue": "@iris-ui-kit/vue"
+        "react": "@iris-ui-kit/react/tree-select",
+        "solid": "@iris-ui-kit/solid/tree-select",
+        "svelte": "@iris-ui-kit/svelte/tree-select",
+        "vue": "@iris-ui-kit/vue/tree-select"
       },
       "description": "Hierarchical single-select: a trigger that opens a `role=\"tree\"` dropdown with expand/collapse toggles. Selecting a node sets the value and closes. Controlled or uncontrolled; closes on select, Escape, or outside click.",
       "props": [
@@ -54320,10 +54416,10 @@
         "vue"
       ],
       "importFrom": {
-        "react": "@iris-ui-kit/react",
-        "solid": "@iris-ui-kit/solid",
-        "svelte": "@iris-ui-kit/svelte",
-        "vue": "@iris-ui-kit/vue"
+        "react": "@iris-ui-kit/react/watermark",
+        "solid": "@iris-ui-kit/solid/watermark",
+        "svelte": "@iris-ui-kit/svelte/watermark",
+        "vue": "@iris-ui-kit/vue/watermark"
       },
       "description": "Watermark: overlays tiled, rotated text over its content — for confidential or branded surfaces. The overlay is `aria-hidden`, non-selectable, and `pointer-events: none`, so it never interferes with the underlying UI. Built from structured `<span>` nodes (no raw HTML / canvas / SVG-string injection).",
       "props": [
@@ -54861,10 +54957,10 @@
       "incomparable": 0,
       "intrinsicSpread": 5,
       "propTotals": {
-        "react": 1269,
-        "vue": 853,
-        "solid": 1181,
-        "svelte": 1212
+        "react": 1272,
+        "vue": 856,
+        "solid": 1184,
+        "svelte": 1215
       },
       "exclusivePropNames": {
         "react": 216,

@@ -5,7 +5,7 @@ import {
   createReconnectingSource,
   createDisposableScope,
   type RealtimeStatus,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/advanced'
 import { IrisBadge, IrisButton } from '@iris-ui-kit/react'
 
 /* ── 1. Resilient Fetcher demo ─────────────────────────────────────────── */

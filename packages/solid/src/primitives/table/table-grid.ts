@@ -1,5 +1,5 @@
 import { createMemo, type Accessor } from 'solid-js'
-import { resolveGridTemplateColumns } from '@iris-ui-kit/core'
+import { resolveGridTemplateColumns } from '@iris-ui-kit/core/grid'
 import type { IrisTableColumn } from './types'
 
 const SELECTION_COL_WIDTH = 40

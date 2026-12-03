@@ -5,7 +5,7 @@ import {
   normalizeKeymap,
   type AuditLogType,
   type UndoStack,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/advanced'
 import { isInsideTableRoot, isTextControl, registerScopedKeydownListener } from './table-shortcut'
 
 type TableRow = Record<string, unknown>

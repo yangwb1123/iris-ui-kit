@@ -1,6 +1,6 @@
 <script lang="ts">
   import type { Snippet } from 'svelte'
-  import { createSortable, type SortableRect } from '@iris-ui-kit/core'
+  import { createSortable, type SortableRect } from '@iris-ui-kit/core/advanced'
   import {
     createDashboard,
     dashboardContentKey,

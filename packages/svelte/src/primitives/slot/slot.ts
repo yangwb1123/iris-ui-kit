@@ -5,7 +5,7 @@ import {
   mergeSlotProps,
   mergeStyleIntoElement,
   type SlotProps,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/advanced'
 
 export type IrisSlotRef =
   | ((element: HTMLElement) =>

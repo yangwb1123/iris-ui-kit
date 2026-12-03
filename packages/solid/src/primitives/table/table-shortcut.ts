@@ -1,5 +1,5 @@
 import { createEffect, onCleanup } from 'solid-js'
-import { matchTableKey, normalizeKeymap } from '@iris-ui-kit/core'
+import { matchTableKey, normalizeKeymap } from '@iris-ui-kit/core/advanced'
 
 /** True when a keyboard target is contained by the table root. */
 export function isInsideTableRoot(

@@ -4,7 +4,7 @@ import {
   normalizeKeymap,
   type AuditLogType,
   type UndoStack,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/advanced'
 
 type Row = Record<string, unknown>
 type RowKey = string | number

@@ -1,13 +1,12 @@
 import * as React from 'react'
+import { createVirtualizer, type Virtualizer } from '@iris-ui-kit/core/grid'
 import {
   createKeyboardNav,
-  createVirtualizer,
   type KeyboardNavController,
   type KeyboardNavAction,
   type Placement,
   type Size,
-  type Virtualizer,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/advanced'
 import { useI18n } from '../../i18n'
 import { useStore } from '../../useStore'
 import { IrisPopover } from '../popover/Popover'

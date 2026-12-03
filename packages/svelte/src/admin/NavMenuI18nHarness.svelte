@@ -1,5 +1,6 @@
 <script lang="ts">
-  import type { I18nMessages, NavNode } from '@iris-ui-kit/core'
+  import type { I18nMessages } from '@iris-ui-kit/core'
+  import type { NavNode } from '@iris-ui-kit/core/admin'
   import { IrisI18nProvider } from '../i18n'
   import IrisNavMenu from './NavMenu.svelte'
 

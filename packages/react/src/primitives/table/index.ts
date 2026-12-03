@@ -24,6 +24,7 @@ export {
   type IrisTableEditClosedParams,
   type IrisTableEvent,
   type IrisTableScrollParams,
+  type IrisTableViewport,
   type IrisTableVirtualOptions,
   type IrisTableRenderDetail,
   type IrisTableRowExpandable,

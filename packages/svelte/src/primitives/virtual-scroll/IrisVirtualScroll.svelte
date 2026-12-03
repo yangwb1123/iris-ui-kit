@@ -14,7 +14,11 @@
 
 <script lang="ts">
   import { untrack } from 'svelte'
-  import { createVirtualizer, type Virtualizer, type VirtualizerState } from '@iris-ui-kit/core'
+  import {
+    createVirtualizer,
+    type Virtualizer,
+    type VirtualizerState,
+  } from '@iris-ui-kit/core/grid'
 
   interface Props {
     items: readonly unknown[]

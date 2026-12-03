@@ -9,7 +9,7 @@ import {
   mergeProps,
   type JSX,
 } from 'solid-js'
-import { createSortable, closestCenter } from '@iris-ui-kit/core'
+import { createSortable, closestCenter } from '@iris-ui-kit/core/advanced'
 
 export const SORTABLE_ITEM_ATTR = 'data-iris-sortable-item'
 

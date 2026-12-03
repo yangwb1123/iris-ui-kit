@@ -6,7 +6,7 @@ import {
   type AdvancedPaginatedResource,
   type PaginatedState,
   type PaginationMode,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/data'
 import { useStore } from '../useStore'
 
 export interface UsePaginatedResourceOptions {

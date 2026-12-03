@@ -1,13 +1,14 @@
-import * as core from '@iris-ui-kit/core'
-import type { Virtualizer } from '@iris-ui-kit/core'
+import * as core from '@iris-ui-kit/core/grid'
+import type { Virtualizer } from '@iris-ui-kit/core/grid'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 
 const virtualizerMock = vi.hoisted(() => ({
-  original: undefined as typeof import('@iris-ui-kit/core').createVirtualizer | undefined,
+  original: undefined as typeof import('@iris-ui-kit/core/grid').createVirtualizer | undefined,
 }))
 
-vi.mock('@iris-ui-kit/core', async () => {
-  const actual = await vi.importActual<typeof import('@iris-ui-kit/core')>('@iris-ui-kit/core')
+vi.mock('@iris-ui-kit/core/grid', async () => {
+  const actual =
+    await vi.importActual<typeof import('@iris-ui-kit/core/grid')>('@iris-ui-kit/core/grid')
   virtualizerMock.original = actual.createVirtualizer
   return { ...actual, createVirtualizer: vi.fn(actual.createVirtualizer) }
 })

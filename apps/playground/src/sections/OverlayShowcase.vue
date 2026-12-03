@@ -17,11 +17,10 @@ import {
   IrisMenuContent,
   IrisMenuItem,
   IrisMenuSub,
-  IrisCommandPalette,
   useToast,
   IrisKbd,
-  type IrisCommandItem,
 } from '@iris-ui-kit/vue'
+import { IrisCommandPalette, type IrisCommandItem } from '@iris-ui-kit/vue/command-palette'
 
 const dialogOpen = ref(false)
 const drawerOpen = ref(false)

@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { mount } from '@vue/test-utils'
 import { nextTick } from 'vue'
-import { createIconRegistry } from '@iris-ui-kit/icons'
+import { createIconRegistry } from '@iris-ui-kit/icons/registry'
 import { IrisIconPicker } from './IconPicker'
 
 const categories = [{ id: 'common', label: 'Common', iconNames: ['check', 'folder'] }] as const

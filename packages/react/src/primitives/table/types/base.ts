@@ -36,6 +36,14 @@ export type IrisTableAggregateOp = 'sum' | 'avg' | 'min' | 'max' | 'count'
 /** Horizontal cell alignment (vxe align / header-align / footer-align parity). */
 export type IrisTableAlign = 'left' | 'center' | 'right'
 
+/** Managed scroll viewport (iris 独有): one bounded scroll owner for the body.
+ * Ignored while `virtualScroll` owns the height/scroll surface. */
+export interface IrisTableViewport {
+  height?: number | string
+  minHeight?: number | string
+  maxHeight?: number | string
+}
+
 export interface IrisTableVirtualOptions {
   /** Per-row height in px (uniform), or a `(index) => px` function for known
    * variable heights (batch AG — the iris take on vxe `virtualYConfig` 增强

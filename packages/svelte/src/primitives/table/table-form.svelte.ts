@@ -1,6 +1,6 @@
-import { buildFormValues, mergeFormFilters, seedFormValues } from '@iris-ui-kit/core'
+import { buildFormValues, mergeFormFilters, seedFormValues } from '@iris-ui-kit/core/table'
 import { untrack } from 'svelte'
-import type { RemoteTableSource } from '@iris-ui-kit/core'
+import type { RemoteTableSource } from '@iris-ui-kit/core/data'
 import type { IrisTableFilterValues } from './types'
 import type { IrisTableProps } from './props'
 import { mergeFilterValues } from './tableUtils'

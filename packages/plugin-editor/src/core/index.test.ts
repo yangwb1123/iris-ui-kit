@@ -1,5 +1,5 @@
 import { describe, it, expect, afterEach } from 'vitest'
-import { runPlugins } from '@iris-ui-kit/core'
+import { runPlugins } from '@iris-ui-kit/core/advanced'
 import {
   createEditor,
   createEditorPlugin,

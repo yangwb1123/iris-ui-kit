@@ -8,7 +8,7 @@ import {
   onCleanup,
   type JSX,
 } from 'solid-js'
-import { createKeyboardNav, type KeyboardNavController } from '@iris-ui-kit/core'
+import { createKeyboardNav, type KeyboardNavController } from '@iris-ui-kit/core/advanced'
 import { useI18n } from '../../i18n'
 import { IrisVirtualScroll } from '../virtual-scroll/IrisVirtualScroll'
 

@@ -1,5 +1,5 @@
 import { createSignal, type Accessor } from 'solid-js'
-import { createSortable, type SortableRect, type SortableState } from '@iris-ui-kit/core'
+import { createSortable, type SortableRect, type SortableState } from '@iris-ui-kit/core/advanced'
 import type { KanbanStore } from '../core'
 
 function collectRects(root: HTMLElement | null, attr: string): SortableRect[] {

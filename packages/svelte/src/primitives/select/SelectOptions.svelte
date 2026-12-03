@@ -1,5 +1,5 @@
 <script lang="ts">
-  import type { VirtualizerState } from '@iris-ui-kit/core'
+  import type { VirtualizerState } from '@iris-ui-kit/core/grid'
 
   export interface IrisSelectItem {
     label?: string

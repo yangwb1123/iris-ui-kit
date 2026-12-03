@@ -3,6 +3,7 @@ import {
   applyColumnOrder,
   applyColumnVisibility,
   computePinnedColumnOffsets,
+  computePinnedLeadingTrackOffsets,
   reorderColumnsInList,
   reorderColumnsInListAt,
   flattenLeafColumns,
@@ -182,6 +183,32 @@ describe('computePinnedColumnOffsets', () => {
       () => 'left',
     )
     expect(Object.values(overflow).every(({ offset }) => Number.isFinite(offset))).toBe(true)
+  })
+})
+
+describe('computePinnedLeadingTrackOffsets', () => {
+  it('accumulates utility tracks in render order only when a leaf is pinned left', () => {
+    expect(
+      computePinnedLeadingTrackOffsets(
+        { rowDrag: 40, sequence: 40, detail: 40, selection: 40 },
+        true,
+      ),
+    ).toEqual({ rowDrag: 0, sequence: 40, detail: 80, selection: 120 })
+    expect(
+      computePinnedLeadingTrackOffsets(
+        { rowDrag: 40, sequence: 40, detail: 40, selection: 40 },
+        false,
+      ),
+    ).toEqual({})
+  })
+
+  it('ignores absent, invalid and non-positive track widths', () => {
+    expect(
+      computePinnedLeadingTrackOffsets(
+        { rowDrag: 40, sequence: Number.NaN, detail: -1, selection: Infinity },
+        true,
+      ),
+    ).toEqual({ rowDrag: 0 })
   })
 })
 

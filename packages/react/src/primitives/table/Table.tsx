@@ -1,22 +1,59 @@
 import * as React from 'react'
 import {
+  createRecentFilters,
+  formatClock,
+  type RecentFilterEntry,
+  type RecentFilters,
+} from '@iris-ui-kit/core'
+import {
+  columnGridTrack,
+  computeVisibleColumnIndices,
+  leadingGridTrack,
+  resolveGridSpan,
+  resolveGridTemplateColumns,
+  countLeadingGridTracks,
+  reorderTreeRows,
+  nextGridCell,
+  type GridCell,
+  type GridNavKey,
+  type GridLeadingTrack,
+} from '@iris-ui-kit/core/grid'
+import { projectTableBodyRows, withSortedChildren, type TreeRow } from '@iris-ui-kit/core/data'
+import {
+  parseTableQuery,
+  rangeStats,
+  type ParsedTableQuery,
+  diffRows,
+  type RowDiff,
+  type RowDiffCellChange,
+} from '@iris-ui-kit/core/viz'
+import {
+  createUndoStack,
+  createAuditLog,
+  createPerfStats,
+  createVersionHistory,
+  nowMs,
+  type CellRange,
+  type PerfStats,
+  type UndoStack,
+  type AuditLog,
+  type AuditLogType,
+  type VersionHistory,
+} from '@iris-ui-kit/core/advanced'
+import {
   projectTableSummaryCell,
   buildTableGroupPlan,
   buildFormValues,
   computeSelectionFlags,
   clampColumnWidth,
-  columnGridTrack,
-  computeVisibleColumnIndices,
   computePinnedColumnOffsets,
+  computePinnedLeadingTrackOffsets,
   computePinnedCountPlan,
   firstRightPinnedIndex as getFirstRightPinnedIndex,
-  leadingGridTrack,
   pinnedBoundaryIndex,
   pinnedCountFromDelta,
   resolveColumnWidth,
   resolveColumnWidths,
-  resolveGridSpan,
-  resolveGridTemplateColumns,
   resolveTableColumnValue,
   sortTableRows,
   advanceColumnFade,
@@ -25,45 +62,15 @@ import {
   isColumnFadeCollapsed,
   mergeColumnFadeVisibility,
   startColumnFade,
-  countLeadingGridTracks,
   DEFAULT_COLUMN_MIN_WIDTH,
-  createUndoStack,
-  createAuditLog,
-  createPerfStats,
-  createVersionHistory,
-  createRecentFilters,
   flattenLeafColumns,
-  projectTableBodyRows,
-  formatClock,
   mergeFormFilters,
-  parseTableQuery,
   reorderColumnsInListAt,
   reorderRowsInListAt,
-  reorderTreeRows,
   resolveRowDragProjection,
   reconcileProjectedRows,
   seedFormValues,
-  withSortedChildren,
-  nextGridCell,
-  nowMs,
-  rangeStats,
-  type CellRange,
-  type GridCell,
-  type GridNavKey,
-  type ParsedTableQuery,
-  type PerfStats,
-  type TreeRow,
-  type UndoStack,
-  type AuditLog,
-  type AuditLogType,
-  type VersionHistory,
-  type RecentFilterEntry,
-  type RecentFilters,
-  diffRows,
-  type RowDiff,
-  type RowDiffCellChange,
-  type GridLeadingTrack,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/table'
 import { IrisCheckbox } from '../checkbox/Checkbox'
 import { IrisButton } from '../button/Button'
 import { useStore } from '../../useStore'
@@ -87,21 +94,23 @@ import { useGridEditing } from '../../grid/useGridEditing'
 import { useGridFiltering } from '../../grid/useGridFiltering'
 import { useGridSorting } from '../../grid/useGridSorting'
 import { useTablePagination } from './useTablePagination'
+import { type GridEditingKey } from '@iris-ui-kit/core/grid'
+import { type FormulaTables } from '@iris-ui-kit/core/viz'
 import {
-  cloneRowInList,
   createSortable,
-  detectColumnType,
   matchTableKey,
   normalizeKeymap,
   type IrisTableKeymap,
+  type SortableRect,
+} from '@iris-ui-kit/core/advanced'
+import {
+  cloneRowInList,
+  detectColumnType,
   parseCsv,
   toCsv,
   type CellEdit,
-  type GridEditingKey,
   type DetectedColumnType,
-  type FormulaTables,
-  type SortableRect,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/table'
 import { useI18n } from '../../i18n'
 import { usePrefersReducedMotion } from '../../motion'
 import { TableForm, TablePager } from './table-chrome'
@@ -109,7 +118,7 @@ import type { IrisVirtualScrollHandle } from '../virtual-scroll/VirtualScroll'
 import type { IrisTableDensity, IrisTableProps } from './props'
 import type { IrisTableHandle } from './types'
 import { downloadCsv, exportCsv, applyCellMask } from './exportCsv'
-import { compareStates as compareStatesDiff } from '@iris-ui-kit/core'
+import { compareStates as compareStatesDiff } from '@iris-ui-kit/core/data'
 import { TableChartPanel } from './ChartPanel'
 import { TableAuditPanel } from './AuditPanel'
 import { TableEditHistoryPanel } from './EditHistoryPanel'
@@ -501,6 +510,9 @@ export function IrisTable<Row extends Record<string, unknown>>({
   checkboxRange = false,
   selectionDrag = false,
   virtualScroll,
+  viewport,
+  stickyHeader = false,
+  stickyFooter = false,
   rowHeight,
   adaptiveRowHeight = false,
   persistState,
@@ -4783,6 +4795,31 @@ export function IrisTable<Row extends Record<string, unknown>>({
     }
   }
 
+  const leadingTrackOffsets = React.useMemo(
+    () =>
+      computePinnedLeadingTrackOffsets(
+        {
+          rowDrag: rowDragEnabled ? DRAG_COL_WIDTH : undefined,
+          sequence: showRowNumbers ? SEQ_COL_WIDTH : undefined,
+          detail: hasDetail ? EXPAND_COL_WIDTH : undefined,
+          selection: selectable !== 'none' ? SELECTION_COL_WIDTH : undefined,
+        },
+        leafColumns.some((column) => pinOf(column) === 'left'),
+      ),
+    [leafColumns, rowDragEnabled, showRowNumbers, hasDetail, selectable, pinOf],
+  )
+  const leadingTrackStyle = React.useCallback(
+    (
+      track: 'rowDrag' | 'sequence' | 'detail' | 'selection',
+      background = 'var(--iris-background)',
+    ): React.CSSProperties | null => {
+      const offset = leadingTrackOffsets[track]
+      if (offset === undefined) return null
+      return { position: 'sticky', left: offset, zIndex: 2, background }
+    },
+    [leadingTrackOffsets],
+  )
+
   const pinnedBodyStyle = (key: string): React.CSSProperties | null => {
     const p = pinnedOffsets[key]
     if (!p) return null
@@ -6377,6 +6414,8 @@ export function IrisTable<Row extends Record<string, unknown>>({
         style={{
           display: 'grid',
           gridTemplateColumns,
+          width: 'max-content',
+          minWidth: '100%',
           ...extraStyle,
           ...(rowStyle?.(row, idx) ?? null),
         }}
@@ -6401,6 +6440,7 @@ export function IrisTable<Row extends Record<string, unknown>>({
                   : rowDragOverId === String(k ?? idx)
                     ? 'var(--iris-surface-selected, rgba(99, 102, 241, 0.12))'
                     : 'transparent',
+              ...leadingTrackStyle('rowDrag'),
             }}
           >
             <span aria-hidden="true" style={{ fontSize: 'var(--iris-font-size-sm, 13px)' }}>
@@ -6419,6 +6459,7 @@ export function IrisTable<Row extends Record<string, unknown>>({
               color: 'var(--iris-muted)',
               borderBottom: borderStyle,
               userSelect: 'none',
+              ...leadingTrackStyle('sequence'),
             }}
           >
             {seqMethod
@@ -6437,6 +6478,7 @@ export function IrisTable<Row extends Record<string, unknown>>({
               justifyContent: 'center',
               background: 'var(--iris-cell-bg, transparent)',
               borderBottom: borderStyle,
+              ...leadingTrackStyle('detail'),
             }}
           >
             {isRowExpandable(row, idx) ? (
@@ -6515,6 +6557,7 @@ export function IrisTable<Row extends Record<string, unknown>>({
               justifyContent: 'center',
               background: 'var(--iris-cell-bg, transparent)',
               borderBottom: borderStyle,
+              ...leadingTrackStyle('selection'),
             }}
           >
             {selectable === 'multi' ? (
@@ -7090,7 +7133,7 @@ export function IrisTable<Row extends Record<string, unknown>>({
           role="row"
           data-iris-table-row-detail={String(rowKeyOf(row, idx))}
           data-iris-expand-anim={expandAnimAttr(expandAnimOn)}
-          style={{ display: 'grid', gridTemplateColumns }}
+          style={{ display: 'grid', gridTemplateColumns, width: 'max-content', minWidth: '100%' }}
         >
           <div
             role="cell"
@@ -7113,7 +7156,13 @@ export function IrisTable<Row extends Record<string, unknown>>({
     <div
       role="row"
       data-iris-table-row-detail={String(rowKeyOf(row, idx))}
-      style={{ display: 'grid', gridTemplateColumns, height: '100%' }}
+      style={{
+        display: 'grid',
+        gridTemplateColumns,
+        height: '100%',
+        width: 'max-content',
+        minWidth: '100%',
+      }}
     >
       <div
         role="cell"
@@ -7169,6 +7218,8 @@ export function IrisTable<Row extends Record<string, unknown>>({
       aggregateAccuracy,
       colTrack,
       pinnedStyle,
+      stickyFooter,
+      leadingTrackStyle,
       footerTooltip,
       footerCellSpan,
       columnFadeAttr,
@@ -7494,6 +7545,8 @@ export function IrisTable<Row extends Record<string, unknown>>({
     columnFadeStyle,
     pinOf,
     pinnedStyle,
+    stickyHeader,
+    leadingTrackStyle,
     showHeaderOverflow,
     columnDrag,
     handleColDragPointerDown,
@@ -8601,6 +8654,7 @@ export function IrisTable<Row extends Record<string, unknown>>({
             : undefined
         }
         {...rest}
+        data-iris-viewport={viewport && !virtualScroll ? '' : undefined}
         style={{
           background: 'var(--iris-background)',
           color: 'var(--iris-foreground)',
@@ -8612,14 +8666,24 @@ export function IrisTable<Row extends Record<string, unknown>>({
           // the --iris-cell-pad var (BASE_CELL_STYLE fallback chain).
           ...(padding ? ({ '--iris-cell-pad': padding } as React.CSSProperties) : null),
           // Column virtualization turns the table into a horizontal scroll container.
-          overflow: responsiveOverflow
-            ? 'auto'
-            : fixedHeight
+          overflow:
+            viewport && !virtualScroll
               ? 'auto'
-              : columnVirtualization
+              : responsiveOverflow
                 ? 'auto'
-                : 'hidden',
+                : fixedHeight
+                  ? 'auto'
+                  : columnVirtualization
+                    ? 'auto'
+                    : 'hidden',
           ...(fixedHeight ? { height, maxHeight, minHeight } : null),
+          ...(viewport && !virtualScroll
+            ? {
+                ...(viewport.height !== undefined ? { height: viewport.height } : null),
+                ...(viewport.minHeight !== undefined ? { minHeight: viewport.minHeight } : null),
+                ...(viewport.maxHeight !== undefined ? { maxHeight: viewport.maxHeight } : null),
+              }
+            : null),
           // Batch Q (vxe auto-resize parity): with no explicit `height` the
           // root uses `height: 100%` so it fills AND tracks its parent (a
           // measured-px pin would freeze the root, and the RO observes the

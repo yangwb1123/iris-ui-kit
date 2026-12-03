@@ -1,4 +1,6 @@
-import { downloadFile, maskValue, parseCsv, toCsv } from '@iris-ui-kit/core'
+import { maskValue } from '@iris-ui-kit/core'
+import { downloadFile } from '@iris-ui-kit/core/io'
+import { parseCsv, toCsv } from '@iris-ui-kit/core/table'
 import type { IrisTableColumn } from './types'
 
 /**

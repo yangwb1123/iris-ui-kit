@@ -1,9 +1,6 @@
 <script lang="ts">
-  import {
-    createSelectionModel,
-    createKeyboardNav,
-    type KeyboardNavAction,
-  } from '@iris-ui-kit/core'
+  import { createKeyboardNav, type KeyboardNavAction } from '@iris-ui-kit/core/advanced'
+  import { createSelectionModel } from '@iris-ui-kit/core/table'
   import { toStore } from '../../useStore'
   import type { IrisSegmentedOption } from './types'
 

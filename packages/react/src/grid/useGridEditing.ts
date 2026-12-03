@@ -8,7 +8,7 @@ import {
   type GridEditingModel,
   type GridEditingValidation,
 } from '@iris-ui-kit/core/grid'
-import type { CellEditState } from '@iris-ui-kit/core'
+import type { CellEditState } from '@iris-ui-kit/core/table'
 import { useStoreSelector } from '../useStore'
 import { useGridFeature } from './useGridFeature'
 

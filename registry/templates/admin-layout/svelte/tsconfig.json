@@ -9,7 +9,8 @@
       "svelte/*": ["packages/svelte/node_modules/svelte/*"],
       "@iris-ui-kit/core": ["packages/core/src/index.ts"],
       "@iris-ui-kit/svelte": ["packages/svelte/src/index.ts"],
-      "@iris-ui-kit/svelte/admin": ["packages/svelte/src/admin/index.ts"]
+      "@iris-ui-kit/svelte/admin": ["packages/svelte/src/admin/index.ts"],
+      "@iris-ui-kit/core/admin": ["packages/core/src/admin-surface.ts"]
     }
   },
   "include": ["*.svelte"]

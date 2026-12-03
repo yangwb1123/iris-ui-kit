@@ -112,7 +112,8 @@ Build a fully functional data list with sorting, filtering, pagination, and
 optimistic mutations — in ~30 lines:
 
 ```tsx
-import { IrisTable, useResourceController, type IrisTableColumn } from '@iris-ui-kit/react'
+import { useResourceController } from '@iris-ui-kit/react'
+import { IrisTable, type IrisTableColumn } from '@iris-ui-kit/react/table'
 import { createClientFetcher, type DataViewColumn } from '@iris-ui-kit/core'
 
 interface User {

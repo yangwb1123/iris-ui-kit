@@ -1,5 +1,5 @@
 import { h, type VNode } from 'vue'
-import { resolveTableSortInfo } from '@iris-ui-kit/core'
+import { resolveTableSortInfo } from '@iris-ui-kit/core/table'
 import { IrisIcon } from '../icon'
 import type { IrisTableColumn, IrisTableSortState } from './types'
 

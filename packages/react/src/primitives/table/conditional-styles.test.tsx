@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it } from 'vitest'
 import { act, cleanup, fireEvent, render } from '@testing-library/react'
-import { matchConditionalStyles } from '@iris-ui-kit/core'
+import { matchConditionalStyles } from '@iris-ui-kit/core/viz'
 import { IrisTable } from './Table'
 import type { IrisTableColumn } from './types'
 

@@ -1,5 +1,6 @@
 <script lang="ts">
-  import type { I18n, RemoteTableSourceState, RemoteTableParams } from '@iris-ui-kit/core'
+  import type { I18n } from '@iris-ui-kit/core'
+  import type { RemoteTableSourceState, RemoteTableParams } from '@iris-ui-kit/core/data'
   import IrisButton from '../button/IrisButton.svelte'
   import IrisFormField from '../form-field/FormField.svelte'
   import IrisInput from '../input/Input.svelte'

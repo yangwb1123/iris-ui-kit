@@ -5,7 +5,7 @@ import {
   getWeekdayNames,
   type CalendarEvent,
   type CalendarState,
-} from '../core'
+} from '@iris-ui-kit/plugin-calendar/core'
 
 export interface CalendarGridProps {
   state: Accessor<CalendarState>

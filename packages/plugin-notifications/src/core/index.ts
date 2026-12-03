@@ -1,4 +1,5 @@
-import { createStore, createPlugin, generateId, type Store } from '@iris-ui-kit/core'
+import { createStore, type Store } from '@iris-ui-kit/core'
+import { createPlugin, generateId } from '@iris-ui-kit/core/advanced'
 
 /**
  * `@iris-ui-kit/plugin-notifications` — a persistent, inbox-style notification

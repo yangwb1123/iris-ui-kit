@@ -12,9 +12,9 @@ import {
 import {
   createTreeSelection,
   flattenTreeSelectionNodes,
-  nextEnabledIndex,
   type TreeSelectionNode,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/table'
+import { nextEnabledIndex } from '@iris-ui-kit/core/grid'
 import { useI18n } from '../../i18n'
 import { useDataState } from '../../motion'
 import type { IrisTreeNode, IrisTreeSelectionMode } from './types'

@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import { render, fireEvent, cleanup } from '@solidjs/testing-library'
-import { createTabsNav } from '@iris-ui-kit/core'
+import { createTabsNav } from '@iris-ui-kit/core/admin'
 import { IrisAdminTabs } from './AdminTabs'
 
 afterEach(cleanup)

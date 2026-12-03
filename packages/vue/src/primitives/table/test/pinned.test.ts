@@ -51,6 +51,65 @@ describe('IrisTable pinned columns', () => {
     expect((nameHeader.element as HTMLElement).style.left).toBe('40px')
   })
 
+  it('expands grid rows to the full track width so sticky cells are not clamped by the viewport', () => {
+    const wrapper = mount(IrisTable, {
+      props: { columns: pinnedCols, data: rows, rowKey: 'id' },
+    })
+    for (const selector of ['[data-iris-table-header-row]', '[data-iris-table-row-key="1"]']) {
+      const row = wrapper.get(selector).element as HTMLElement
+      expect(row.style.width).toBe('max-content')
+      expect(row.style.minWidth).toBe('100%')
+    }
+  })
+
+  it('pins leading utility tracks in render order when a leaf column is pinned left', () => {
+    const wrapper = mount(IrisTable, {
+      props: {
+        columns: pinnedCols,
+        data: rows,
+        rowKey: 'id',
+        seq: true,
+        rowDrag: { onReorder: () => {} },
+        selectable: 'multi',
+      },
+    })
+    const header = wrapper.get('[data-iris-table-header-row]')
+    expect(
+      (header.get('[data-iris-table-header="__drag"]').element as HTMLElement).style.left,
+    ).toBe('0px')
+    expect((header.get('[data-iris-table-header="__seq"]').element as HTMLElement).style.left).toBe(
+      '40px',
+    )
+    expect((header.get('[data-iris-table-header="name"]').element as HTMLElement).style.left).toBe(
+      '120px',
+    )
+    const row = wrapper.get('[data-iris-table-row-key="1"]')
+    expect((row.get('[data-iris-table-cell="__drag"]').element as HTMLElement).style.position).toBe(
+      'sticky',
+    )
+    expect((row.get('[data-iris-table-cell="__seq"]').element as HTMLElement).style.left).toBe(
+      '40px',
+    )
+  })
+
+  it('does not make utility tracks sticky when no leaf column is pinned left', () => {
+    const wrapper = mount(IrisTable, {
+      props: {
+        columns: [{ key: 'name', title: 'Name', width: 100 }],
+        data: rows,
+        rowKey: 'id',
+        seq: true,
+        rowDrag: { onReorder: () => {} },
+      },
+    })
+    expect(
+      (wrapper.get('[data-iris-table-cell="__drag"]').element as HTMLElement).style.position,
+    ).toBe('')
+    expect(
+      (wrapper.get('[data-iris-table-cell="__seq"]').element as HTMLElement).style.position,
+    ).toBe('')
+  })
+
   it('keeps the virtualized header in the body horizontal scroll viewport', async () => {
     const wrapper = mount(IrisTable, {
       props: {

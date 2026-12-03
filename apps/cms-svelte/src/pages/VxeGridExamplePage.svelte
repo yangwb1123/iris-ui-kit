@@ -7,7 +7,7 @@
     type IrisTableProxyQueryParams,
     type IrisTableContextMenuConfig,
     type IrisTableContextMenuParams,
-  } from '@iris-ui-kit/svelte'
+  } from '@iris-ui-kit/svelte/table'
 
   /**
    * vxe-grid 官方示例的 IrisTable 实现（与 apps/cms-react 同款对照页）。

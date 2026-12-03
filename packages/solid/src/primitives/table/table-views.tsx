@@ -7,7 +7,7 @@ import {
   type TableNamedView,
   type TableTab,
   type TableViewConfig,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/table'
 import type { IrisTableSortState, IrisTableViewSnapshot } from './types'
 
 type NamedView = TableNamedView<IrisTableViewSnapshot>

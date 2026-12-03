@@ -1,5 +1,6 @@
 import type { ComputedRef, InjectionKey, Ref } from 'vue'
-import type { FloatingMachine, Placement } from '@iris-ui-kit/core'
+import type { FloatingMachine } from '@iris-ui-kit/core'
+import type { Placement } from '@iris-ui-kit/core/advanced'
 
 export interface PopoverContext {
   machine: FloatingMachine

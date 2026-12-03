@@ -7,7 +7,7 @@ import {
   type IrisTableProxyConfig,
   type IrisTableProxyQueryParams,
   type IrisTableSortState,
-} from '@iris-ui-kit/solid'
+} from '@iris-ui-kit/solid/table'
 
 /**
  * vxe-grid 官方示例的 IrisTable 实现（与 apps/cms-react 同款对照页）。

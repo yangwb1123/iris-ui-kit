@@ -4,7 +4,7 @@ import {
   firstRightPinnedIndex as getFirstRightPinnedIndex,
   pinnedBoundaryIndex,
   pinnedCountFromDelta,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/table'
 import { useDrag } from '../drag/useDrag'
 import type { UseI18nReturn } from '../../i18n'
 import type { IrisTableColumn } from './types'

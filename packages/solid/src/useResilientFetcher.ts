@@ -3,7 +3,7 @@ import {
   createResilientFetcher,
   type ResilientFetcher,
   type ResilientFetcherOptions,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/advanced'
 
 /**
  * Solid primitive for `createResilientFetcher` — a hardened async fetcher with

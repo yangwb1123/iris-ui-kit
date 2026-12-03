@@ -1,5 +1,5 @@
 import type { IrisTableProxyQueryParams } from './base'
-import type { AuditLogType } from '@iris-ui-kit/core'
+import type { AuditLogType } from '@iris-ui-kit/core/advanced'
 
 export interface IrisTableHandle<Row extends Record<string, unknown> = Record<string, unknown>> {
   /** Insert a row at `index` (default: end). A missing `rowKeyField` value gets an auto id. */

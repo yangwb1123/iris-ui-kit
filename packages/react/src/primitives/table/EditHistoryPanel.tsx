@@ -1,13 +1,13 @@
 import * as React from 'react'
 import { createPortal } from 'react-dom'
+import { formatClock } from '@iris-ui-kit/core'
 import {
-  formatClock,
   type AuditLog,
   type AuditLogEntry,
   type AuditLogType,
   type VersionHistory,
   type VersionHistoryEntry,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/advanced'
 
 interface TableEditHistoryPanelProps<Row extends Record<string, unknown>> {
   open: boolean

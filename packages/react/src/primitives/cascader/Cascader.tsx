@@ -1,5 +1,5 @@
 import * as React from 'react'
-import { createKeyboardNav, type KeyboardNavController } from '@iris-ui-kit/core'
+import { createKeyboardNav, type KeyboardNavController } from '@iris-ui-kit/core/advanced'
 import { useI18n } from '../../i18n'
 import { IrisVirtualScroll } from '../virtual-scroll/VirtualScroll'
 

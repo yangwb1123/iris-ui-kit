@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { ref } from 'vue'
-import { IrisSelect, IrisTable, type IrisListItem, type IrisTableColumn } from '@iris-ui-kit/vue'
+import { IrisSelect, type IrisListItem } from '@iris-ui-kit/vue'
+import { IrisTable, type IrisTableColumn } from '@iris-ui-kit/vue/table'
 
 const fruitOptions: IrisListItem<string>[] = [
   { value: 'apple', label: 'Apple' },

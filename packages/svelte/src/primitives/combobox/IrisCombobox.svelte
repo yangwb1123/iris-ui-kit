@@ -1,5 +1,9 @@
 <script lang="ts">
-  import { createVirtualizer, type Virtualizer, type VirtualizerState } from '@iris-ui-kit/core'
+  import {
+    createVirtualizer,
+    type Virtualizer,
+    type VirtualizerState,
+  } from '@iris-ui-kit/core/grid'
   import { useI18n } from '../../i18n'
 
   export type IrisComboboxSize = 'sm' | 'md' | 'lg'

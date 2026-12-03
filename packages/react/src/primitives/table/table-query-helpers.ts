@@ -1,5 +1,6 @@
-import { mergeFilterValues } from '@iris-ui-kit/core'
-import type { GridCell, ParsedTableQuery } from '@iris-ui-kit/core'
+import { mergeFilterValues } from '@iris-ui-kit/core/table'
+import type { GridCell } from '@iris-ui-kit/core/grid'
+import type { ParsedTableQuery } from '@iris-ui-kit/core/viz'
 
 /**
  * Batch I: fold the checked filter sets into the query filter map as

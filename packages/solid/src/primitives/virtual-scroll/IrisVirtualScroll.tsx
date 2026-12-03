@@ -10,7 +10,7 @@ import {
   untrack,
   type JSX,
 } from 'solid-js'
-import { createVirtualizer, type Virtualizer } from '@iris-ui-kit/core'
+import { createVirtualizer, type Virtualizer } from '@iris-ui-kit/core/grid'
 
 export type IrisVirtualScrollAlign = 'start' | 'center' | 'end'
 

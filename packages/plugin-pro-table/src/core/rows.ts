@@ -1,4 +1,5 @@
-import { readCell, type DataViewColumn } from '@iris-ui-kit/core'
+import { type DataViewColumn } from '@iris-ui-kit/core/data'
+import { readCell } from '@iris-ui-kit/core/table'
 import { collectTreeRows } from '@iris-ui-kit/core/grid'
 import type { ProTableColumn, ProTableTreeConfig } from './types'
 

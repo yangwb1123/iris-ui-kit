@@ -1,6 +1,6 @@
 import { onMount } from 'svelte'
 import type { Readable } from 'svelte/store'
-import type { AdminPreferences, AdminPreferencesState } from '@iris-ui-kit/core'
+import type { AdminPreferences, AdminPreferencesState } from '@iris-ui-kit/core/admin'
 import { toStore } from '../useStore'
 
 export interface UseAdminPreferencesReturn {

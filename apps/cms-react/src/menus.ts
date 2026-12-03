@@ -1,5 +1,5 @@
 import { createCmsNavigation } from '@iris-ui-kit/cms-shared'
-import type { NavNode } from '@iris-ui-kit/react'
+import { type NavNode } from '@iris-ui-kit/react/admin'
 
 /**
  * Shared workspace navigation plus React's dedicated plugin and realtime

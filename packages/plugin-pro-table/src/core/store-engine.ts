@@ -1,19 +1,21 @@
+import { createStore } from '@iris-ui-kit/core'
 import {
-  createStore,
+  createDataSource,
+  cycleSort,
+  flattenTree,
+  summarize,
+  type TreeRow,
+} from '@iris-ui-kit/core/data'
+import {
   createCellEdit,
   createColumnState,
-  createDataSource,
   createExpansion,
-  cycleSort,
   dataIndexOf,
   readCell,
   buildHeaderMatrix,
-  flattenTree,
-  summarize,
   type HeaderCell,
   type ExpansionModel,
-  type TreeRow,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/table'
 import { collectTreeRows, createGridCore } from '@iris-ui-kit/core/grid'
 import { createProTableMutationTools } from './mutations'
 import { collectProTableRows, toDataViewColumns } from './rows'
@@ -25,7 +27,6 @@ import {
 import { computeProTableColumnWindow } from './view'
 import { createGridExportFeature } from './grid'
 import { createProTableClientRowsBridge } from './rows-model'
-
 import type {
   ProTableColumn,
   ProTableConfig,
@@ -33,7 +34,6 @@ import type {
   ProTableState,
   ProTableStore,
 } from './types'
-
 class ProTableStoreEngine<Row extends Record<string, unknown>> {
   readonly store: ProTableStore<Row>
 

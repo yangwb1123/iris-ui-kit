@@ -1,12 +1,12 @@
 import {
   createStore,
-  createPlugin,
   buildMonthMatrix,
   formatMonthYear,
   getWeekdayNames,
   formatLocalISO,
   type Store,
 } from '@iris-ui-kit/core'
+import { createPlugin } from '@iris-ui-kit/core/advanced'
 
 /**
  * `@iris-ui-kit/plugin-calendar` — render an events calendar (Google Calendar

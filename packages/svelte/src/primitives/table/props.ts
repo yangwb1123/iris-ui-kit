@@ -20,6 +20,7 @@ import type {
   IrisTableSpan,
   IrisTableSpanMethodParams,
   IrisTableToolbarConfig,
+  IrisTableViewport,
   IrisTableVirtualOptions,
   IrisTableTab,
   IrisTableViewConfig,
@@ -159,6 +160,13 @@ export interface IrisTableProps {
   /** Imperative proxy/view handle (vxe loadData/reloadData/commitProxy parity). */
   tableRef?: { current: IrisTableHandle | null }
   virtualScroll?: IrisTableVirtualOptions
+  /** Managed scroll viewport (iris 独有): bounded single scroll owner;
+   * ignored while `virtualScroll` owns the surface. Additive — default off. */
+  viewport?: IrisTableViewport
+  /** Pin the header row to the top of the scroll surface. Default off. */
+  stickyHeader?: boolean
+  /** Pin the summary row to the bottom of the scroll surface. Default off. */
+  stickyFooter?: boolean
   /** Render only horizontally-visible columns plus pinned columns and overscan. */
   columnVirtualization?: boolean
   /** Enable per-column resize handles. */

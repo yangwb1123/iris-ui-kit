@@ -1,5 +1,5 @@
 import * as React from 'react'
-import { createVirtualizer, type Virtualizer } from '@iris-ui-kit/core'
+import { createVirtualizer, type Virtualizer } from '@iris-ui-kit/core/grid'
 
 const useIsomorphicLayoutEffect =
   typeof window === 'undefined' || typeof document === 'undefined'

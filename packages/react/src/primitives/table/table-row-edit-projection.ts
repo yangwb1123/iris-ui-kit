@@ -1,10 +1,6 @@
-import type {
-  CellEdit,
-  CellEditState,
-  GridEditingKey,
-  Store,
-  TableRowEditModel,
-} from '@iris-ui-kit/core'
+import type { Store } from '@iris-ui-kit/core'
+import type { GridEditingKey } from '@iris-ui-kit/core/grid'
+import type { CellEdit, CellEditState, TableRowEditModel } from '@iris-ui-kit/core/table'
 import type { IrisTableColumn } from './types'
 
 type TableRowKey = GridEditingKey

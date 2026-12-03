@@ -1,10 +1,6 @@
 import * as React from 'react'
-import {
-  copyText,
-  detectAutoLink,
-  matchConditionalStyles,
-  splitSearchHits,
-} from '@iris-ui-kit/core'
+import { detectAutoLink, matchConditionalStyles, splitSearchHits } from '@iris-ui-kit/core/viz'
+import { copyText } from '@iris-ui-kit/core/io'
 import { applyCellMask } from './exportCsv'
 import type { IrisTableColumn, IrisTableConditionalStyle } from './types'
 import { SEARCH_HIT_STYLE } from './styles'

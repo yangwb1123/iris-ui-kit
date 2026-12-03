@@ -1,11 +1,10 @@
 import { For, type JSX } from 'solid-js'
+import { IrisButton, IrisCard } from '@iris-ui-kit/solid'
 import {
-  IrisButton,
-  IrisCard,
   useAdminPreferences,
   type AdminPreferences,
   type AdminPreferencesState,
-} from '@iris-ui-kit/solid'
+} from '@iris-ui-kit/solid/admin'
 
 export interface AdminLayoutSettingsProps {
   preferences: AdminPreferences

@@ -1,5 +1,6 @@
 import { computed, defineComponent, provide, ref, useId, watch, type PropType } from 'vue'
-import { createFloatingMachine, type Placement } from '@iris-ui-kit/core'
+import { createFloatingMachine } from '@iris-ui-kit/core'
+import { type Placement } from '@iris-ui-kit/core/advanced'
 import { useMachine } from '../../machine/useMachine'
 import { DropdownContextKey } from './context'
 

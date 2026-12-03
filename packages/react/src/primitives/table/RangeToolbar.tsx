@@ -2,7 +2,7 @@ import * as React from 'react'
 import { createPortal } from 'react-dom'
 import { useFloating } from '../../floating/useFloating'
 import { useDismiss } from '../../floating/useDismiss'
-import type { RangeColumnStats } from '@iris-ui-kit/core'
+import type { RangeColumnStats } from '@iris-ui-kit/core/viz'
 import {
   RANGE_STATS_HEADER_STYLE,
   RANGE_STATS_LABEL_STYLE,

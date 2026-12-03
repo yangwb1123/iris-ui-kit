@@ -1,4 +1,6 @@
-import { applyTableMask, tableDisplayText, type I18n, type TreeRow } from '@iris-ui-kit/core'
+import { type I18n } from '@iris-ui-kit/core'
+import { type TreeRow } from '@iris-ui-kit/core/data'
+import { applyTableMask, tableDisplayText } from '@iris-ui-kit/core/table'
 import { For, Show, type Accessor, type JSX } from 'solid-js'
 import type { IrisTableProps } from './props'
 import { applySearchHighlight } from './search-highlight'
@@ -104,6 +106,10 @@ export interface TableBodyRowRendererOptions<Row extends TableRow> {
     colTrack: (index: number) => number
     pinOf: (column: IrisTableColumn<Row>) => 'left' | 'right' | null
     pinnedStyle: (key: string) => JSX.CSSProperties | null
+    leadingTrackStyle: (
+      track: 'rowDrag' | 'sequence' | 'detail' | 'selection',
+      background?: string,
+    ) => JSX.CSSProperties | null
     columnFade: TableColumnFadeController<Row>
   }
   tree: {
@@ -158,6 +164,8 @@ export function createTableBodyRowRenderer<Row extends TableRow>(
         style={{
           display: 'grid',
           'grid-template-columns': options.gridTemplate(),
+          width: 'max-content',
+          'min-width': '100%',
           background: current()
             ? 'var(--iris-surface-selected)'
             : selected()
@@ -194,6 +202,7 @@ export function createTableBodyRowRenderer<Row extends TableRow>(
                   : options.drag.over() === String(id)
                     ? 'var(--iris-surface-selected)'
                     : 'transparent',
+              ...options.cells.leadingTrackStyle('rowDrag'),
             }}
           >
             <span aria-hidden="true" style={{ 'font-size': 'var(--iris-font-size-sm, 13px)' }}>
@@ -213,6 +222,7 @@ export function createTableBodyRowRenderer<Row extends TableRow>(
               'border-bottom': '1px solid var(--iris-border)',
               color: 'var(--iris-muted)',
               'user-select': 'none',
+              ...options.cells.leadingTrackStyle('sequence'),
             }}
           >
             {options.seqValue(index)}
@@ -228,6 +238,7 @@ export function createTableBodyRowRenderer<Row extends TableRow>(
               'justify-content': 'center',
               padding: '8px',
               'border-bottom': '1px solid var(--iris-border)',
+              ...options.cells.leadingTrackStyle('detail'),
             }}
           >
             <Show when={expandable()}>
@@ -265,6 +276,7 @@ export function createTableBodyRowRenderer<Row extends TableRow>(
               'justify-content': 'center',
               padding: '8px',
               'border-bottom': '1px solid var(--iris-border)',
+              ...options.cells.leadingTrackStyle('selection'),
             }}
           >
             <input

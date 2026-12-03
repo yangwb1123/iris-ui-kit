@@ -22,8 +22,8 @@ import {
   IrisTooltip,
   useToast,
   IrisKbd,
-  IrisCommandPalette,
 } from '@iris-ui-kit/react'
+import { IrisCommandPalette } from '@iris-ui-kit/react/command-palette'
 
 const SIDES = ['left', 'right', 'top', 'bottom'] as const
 type Side = (typeof SIDES)[number]

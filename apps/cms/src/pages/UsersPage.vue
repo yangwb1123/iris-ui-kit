@@ -17,13 +17,11 @@ import {
   IrisPagination,
   IrisSelect,
   IrisStack,
-  IrisTable,
   useResourceController,
-  type IrisTableColumn,
-  type IrisTableSortState,
   useToast,
   type IrisListItem,
 } from '@iris-ui-kit/vue'
+import { IrisTable, type IrisTableColumn, type IrisTableSortState } from '@iris-ui-kit/vue/table'
 import {
   createUser,
   fetchUsers,

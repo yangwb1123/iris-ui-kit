@@ -37,7 +37,6 @@ export * from './async'
 export * from './resource'
 export * from './data'
 export * from './motion'
-export * from './admin'
 export * from './undo'
 export * from './provider'
 export * from './error-boundary'
@@ -90,30 +89,22 @@ export * from './primitives/splitter'
 export * from './primitives/resizer'
 export * from './primitives/dragger'
 export * from './primitives/virtual-scroll'
-export * from './primitives/table'
 export * from './primitives/tabs'
 export * from './primitives/dropdown'
 export * from './primitives/menu'
 export * from './primitives/toast'
 export * from './primitives/tree'
 export * from './primitives/timeline'
-export * from './primitives/carousel'
 export * from './primitives/statistic'
 export * from './primitives/descriptions'
-export * from './primitives/transfer'
-export * from './primitives/watermark'
 export * from './primitives/back-top'
 export * from './primitives/affix'
 export * from './primitives/result'
-export * from './primitives/tree-select'
-export * from './primitives/mentions'
-export * from './primitives/cascader'
 export * from './primitives/segmented'
 export * from './primitives/image'
 export * from './primitives/float-button'
 export * from './primitives/anchor'
 export * from './primitives/countdown'
-export * from './primitives/tour'
 export * from './primitives/tag-input'
 export * from './primitives/copy-button'
 export * from './primitives/progress-circle'
@@ -124,16 +115,12 @@ export * from './primitives/scroll-area'
 export * from './primitives/ribbon'
 export * from './primitives/gauge'
 export * from './primitives/marquee'
-export * from './primitives/masonry'
 export * from './primitives/fieldset'
 export * from './primitives/toolbar'
 export * from './primitives/calendar'
 export * from './primitives/date-picker'
-export * from './primitives/month-picker'
 export * from './primitives/file-upload'
 export * from './primitives/range-slider'
-export * from './primitives/color-picker'
-export * from './primitives/command-palette'
 export * from './primitives/time-picker'
 export * from './primitives/date-range-picker'
 
@@ -151,9 +138,6 @@ export {
   createStore,
   createMachine,
   createFloatingMachine,
-  composeEventHandlers,
-  mergeProps,
-  generateId,
   type Store,
   type Machine,
   type MachineEvent,
@@ -164,12 +148,17 @@ export {
   type FloatingMachine,
   type FloatingState,
   type FloatingEvent,
+} from '@iris-ui-kit/core'
+export {
+  composeEventHandlers,
+  mergeProps,
+  generateId,
   type Side,
   type Align,
   type Placement,
   type Size,
   type Variant,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/advanced'
 
 export {
   applyTheme,
@@ -201,18 +190,14 @@ export {
 
 // Icon system runtime + types. The `IrisIcon` *component* (Layer 1) owns that
 // name; the data interface is available from '@iris-ui-kit/icons' directly.
+export { type IrisIconNode, type IrisIconSet, type IrisIconResolver } from '@iris-ui-kit/icons'
 export {
-  defaultIcons,
   defaultIconRegistry,
   resolveIcon,
   createIconRegistry,
-  renderIconSvg,
-  resolveThemedIcon,
-  type IrisIconNode,
-  type IrisIconSet,
-  type IrisIconResolver,
   type IrisIconRegistry,
   type CreateIconRegistryOptions,
-  type RenderIconOptions,
-  type ThemeIconConfig,
-} from '@iris-ui-kit/icons'
+} from '@iris-ui-kit/icons/registry'
+export { renderIconSvg, type RenderIconOptions } from '@iris-ui-kit/icons/render'
+export { resolveThemedIcon, type ThemeIconConfig } from '@iris-ui-kit/icons/theme'
+export { defaultIcons } from '@iris-ui-kit/icons/default-set'

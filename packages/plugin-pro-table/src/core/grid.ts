@@ -1,15 +1,17 @@
 import {
-  createUndoStack,
   diffRows,
   memoizedFormulaValue,
+  type FormulaTables,
+  type RowDiff,
+} from '@iris-ui-kit/core/viz'
+import { createUndoStack } from '@iris-ui-kit/core/advanced'
+import {
   toCsv,
   toHtml,
   toJson,
   toSpreadsheetXml,
-  type FormulaTables,
-  type RowDiff,
   type TableExportColumn,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/table'
 import type { GridFeature, GridMethod, GridRowsTransaction } from '@iris-ui-kit/core/grid'
 
 export interface GridExportData<Row extends Record<string, unknown>> {

@@ -1,11 +1,6 @@
 import { onMounted, onUnmounted, ref, shallowRef, watch, type Ref } from 'vue'
-import {
-  createVirtualizer,
-  type SortableController,
-  type SortableState,
-  type Virtualizer,
-  type VirtualizerState,
-} from '@iris-ui-kit/core'
+import { createVirtualizer, type Virtualizer, type VirtualizerState } from '@iris-ui-kit/core/grid'
+import { type SortableController, type SortableState } from '@iris-ui-kit/core/advanced'
 import { createProTableColumnReorder, type ProTableStore } from '../core'
 import type { ProTableState } from '../core/types'
 

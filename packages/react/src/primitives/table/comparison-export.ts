@@ -1,4 +1,5 @@
-import { toCsv, type FormulaTables, type RowDiff } from '@iris-ui-kit/core'
+import { type FormulaTables, type RowDiff } from '@iris-ui-kit/core/viz'
+import { toCsv } from '@iris-ui-kit/core/table'
 import type { IrisTableColumn } from './types'
 import { applyCellMask } from './exportCsv'
 import { withComputedFormulaCells } from './table-value-helpers'

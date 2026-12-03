@@ -1,12 +1,12 @@
 <script lang="ts">
   import { untrack } from 'svelte'
+  import { defaultIconRegistry } from '@iris-ui-kit/icons/registry'
   import {
     defaultIconPickerCategories,
-    defaultIconRegistry,
     getIconPickerCategoryId,
     matchesIconPickerQuery,
-  } from '@iris-ui-kit/icons'
-  import type { IrisIconPickerCategory } from '@iris-ui-kit/icons'
+  } from '@iris-ui-kit/icons/picker'
+  import type { IrisIconPickerCategory } from '@iris-ui-kit/icons/picker'
   import { useI18n } from '../../i18n'
   import { mergeStyle } from '../../internal/style'
   import IrisIcon from './IrisIcon.svelte'

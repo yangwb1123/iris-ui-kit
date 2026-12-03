@@ -1,16 +1,16 @@
 import * as React from 'react'
+import { computeResponsiveColumnLayout } from '@iris-ui-kit/core/grid'
 import {
   applyColumnOrder,
   applyColumnPreset,
   applyDetectedColumnDefaults,
   applyColumnVisibility,
   buildHeaderMatrix,
-  computeResponsiveColumnLayout,
   flattenLeafColumns,
   resolveColumnWidth,
   type DetectedColumnType,
   type HeaderCell,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/table'
 import type { IrisTableColumn, IrisTableColumnWidths } from './types'
 import { EXPAND_COL_WIDTH, SELECTION_COL_WIDTH } from './styles'
 

@@ -4,7 +4,7 @@ import {
   type AdminShell,
   type NavNode,
   type TabsNav,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/admin'
 
 export interface UseAdminShellConfig {
   /** Normalized nav tree driving menu + breadcrumb. */

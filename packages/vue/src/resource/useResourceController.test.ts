@@ -1,7 +1,7 @@
 import { describe, expect, it, vi } from 'vitest'
 import { defineComponent, effectScope, h, nextTick } from 'vue'
 import { flushPromises, mount } from '@vue/test-utils'
-import type { ResourceQuery } from '@iris-ui-kit/core'
+import type { ResourceQuery } from '@iris-ui-kit/core/data'
 import { useResourceController, type UseResourceController } from './useResourceController'
 
 interface Row {

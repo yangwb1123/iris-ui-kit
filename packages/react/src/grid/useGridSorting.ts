@@ -4,7 +4,7 @@ import {
   createTableSortComparator,
   resolveTableColumnValue,
   sortTableRows,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/table'
 import {
   createGridSortingFeature,
   type GridCore,

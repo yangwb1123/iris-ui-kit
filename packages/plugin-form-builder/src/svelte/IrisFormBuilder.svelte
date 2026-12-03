@@ -1,6 +1,6 @@
 <script lang="ts">
   import { setFormContext } from '@iris-ui-kit/svelte/form'
-  import type { FormState, FormStore, FormValues } from '@iris-ui-kit/core'
+  import type { FormState, FormStore, FormValues } from '@iris-ui-kit/core/form'
   import { createFormBuilder, type FormSchema, type FormBuilderConfig } from '../core'
   import FieldControl from './FieldControl.svelte'
 

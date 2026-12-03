@@ -64,9 +64,44 @@
       "require": "./dist/perf-stats.cjs"
     },
     "./grid": {
-      "types": "./dist/grid.d.ts",
-      "import": "./dist/grid.js",
-      "require": "./dist/grid.cjs"
+      "types": "./dist/grid-surface.d.ts",
+      "import": "./dist/grid-surface.js",
+      "require": "./dist/grid-surface.cjs"
+    },
+    "./table": {
+      "types": "./dist/table.d.ts",
+      "import": "./dist/table.js",
+      "require": "./dist/table.cjs"
+    },
+    "./form": {
+      "types": "./dist/form-surface.d.ts",
+      "import": "./dist/form-surface.js",
+      "require": "./dist/form-surface.cjs"
+    },
+    "./data": {
+      "types": "./dist/data-surface.d.ts",
+      "import": "./dist/data-surface.js",
+      "require": "./dist/data-surface.cjs"
+    },
+    "./admin": {
+      "types": "./dist/admin-surface.d.ts",
+      "import": "./dist/admin-surface.js",
+      "require": "./dist/admin-surface.cjs"
+    },
+    "./viz": {
+      "types": "./dist/viz-surface.d.ts",
+      "import": "./dist/viz-surface.js",
+      "require": "./dist/viz-surface.cjs"
+    },
+    "./io": {
+      "types": "./dist/io-surface.d.ts",
+      "import": "./dist/io-surface.js",
+      "require": "./dist/io-surface.cjs"
+    },
+    "./advanced": {
+      "types": "./dist/advanced-surface.d.ts",
+      "import": "./dist/advanced-surface.js",
+      "require": "./dist/advanced-surface.cjs"
     }
   },
   "files": [

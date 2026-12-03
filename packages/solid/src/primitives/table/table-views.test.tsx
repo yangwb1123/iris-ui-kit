@@ -1,7 +1,7 @@
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import { cleanup, fireEvent, render, waitFor } from '@solidjs/testing-library'
 import { IrisTable } from './IrisTable'
-import { TABLE_VIEWS_SAVE_ITEM, type TableViewStorage } from '@iris-ui-kit/core'
+import { TABLE_VIEWS_SAVE_ITEM, type TableViewStorage } from '@iris-ui-kit/core/table'
 import type { IrisTableColumn, IrisTableViewConfig } from './types'
 
 afterEach(cleanup)

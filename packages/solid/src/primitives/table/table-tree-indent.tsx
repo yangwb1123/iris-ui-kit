@@ -1,5 +1,6 @@
 import { Show, type Accessor, type JSX } from 'solid-js'
-import type { I18n, TreeRow } from '@iris-ui-kit/core'
+import type { I18n } from '@iris-ui-kit/core'
+import type { TreeRow } from '@iris-ui-kit/core/data'
 
 type Translate = I18n['t']
 

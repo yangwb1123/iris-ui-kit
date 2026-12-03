@@ -5,7 +5,7 @@ import {
   createClientDataSource,
   type DataSourceQuery,
   type DataViewColumn,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/data'
 import { useDataSource, type UseDataSource } from './useDataSource'
 
 interface Row extends Record<string, unknown> {

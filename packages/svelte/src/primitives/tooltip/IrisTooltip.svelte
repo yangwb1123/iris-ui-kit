@@ -2,7 +2,7 @@
   import { createHoverIntent } from '@iris-ui-kit/core'
   import { useFloating } from '../../floating/useFloating.svelte'
   import { portal } from '../../internal/portal'
-  import type { Placement } from '@iris-ui-kit/core'
+  import type { Placement } from '@iris-ui-kit/core/advanced'
 
   interface Props {
     content?: string

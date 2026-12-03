@@ -12,6 +12,36 @@
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js",
       "require": "./dist/index.cjs"
+    },
+    "./registry": {
+      "types": "./dist/registry.d.ts",
+      "import": "./dist/registry.js",
+      "require": "./dist/registry.cjs"
+    },
+    "./provider": {
+      "types": "./dist/iconify-provider.d.ts",
+      "import": "./dist/iconify-provider.js",
+      "require": "./dist/iconify-provider.cjs"
+    },
+    "./picker": {
+      "types": "./dist/icon-picker.d.ts",
+      "import": "./dist/icon-picker.js",
+      "require": "./dist/icon-picker.cjs"
+    },
+    "./render": {
+      "types": "./dist/render.d.ts",
+      "import": "./dist/render.js",
+      "require": "./dist/render.cjs"
+    },
+    "./theme": {
+      "types": "./dist/theme.d.ts",
+      "import": "./dist/theme.js",
+      "require": "./dist/theme.cjs"
+    },
+    "./default-set": {
+      "types": "./dist/default-icons.d.ts",
+      "import": "./dist/default-icons.js",
+      "require": "./dist/default-icons.cjs"
     }
   },
   "files": [

@@ -1,5 +1,5 @@
 import { createMemo, Show, type JSX } from 'solid-js'
-import { IrisAdminLayout } from '@iris-ui-kit/solid'
+import { IrisAdminLayout } from '@iris-ui-kit/solid/admin'
 import {
   firstNavLeafKey,
   normalizeAdminSchema,

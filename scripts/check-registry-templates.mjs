@@ -53,6 +53,44 @@ function refreshIntegrity(catalogPath, listKey) {
   return changed
 }
 
+/**
+ * Refresh the per-file `integrity` fields embedded in `registry/items/*.json`.
+ *
+ * The catalog digest (`registry.json`) covers the item file's bytes, but each
+ * item separately embeds a digest of every template it ships. `--update` used
+ * to refresh only the outer catalog, so editing a template made the item's
+ * inline digest stale while `check:registry:fix` still reported "up to date".
+ * Refresh inline first; the outer pass then re-digests the rewritten item.
+ */
+function refreshItemFileIntegrity(catalogPath, listKey) {
+  const catalog = readJson(catalogPath)
+  const changed = []
+  for (const entry of catalog[listKey] ?? []) {
+    const itemPath = resolveRegistryReference(catalogPath, entry.url)
+    if (!existsSync(itemPath)) continue
+    const item = readJson(itemPath)
+    const files = item.files ?? []
+    let text = readText(itemPath)
+    let dirty = false
+    for (const [index, file] of files.entries()) {
+      if (!file.source || !file.integrity) continue
+      const sourcePath = resolveRegistryReference(itemPath, file.source)
+      if (!existsSync(sourcePath)) continue
+      const next = digest(readText(sourcePath))
+      if (file.integrity === next) continue
+      let seen = -1
+      text = text.replace(/"integrity": "sha256-[a-f0-9]{64}"/g, (match) => {
+        seen += 1
+        return seen === index ? `"integrity": "${next}"` : match
+      })
+      dirty = true
+      changed.push(`${listKey}/${entry.name}:${file.target ?? file.source} -> ${next.slice(0, 20)}…`)
+    }
+    if (dirty) writeFileSync(itemPath, text)
+  }
+  return changed
+}
+
 function assert(condition, message) {
   if (!condition) throw new Error(message)
 }
@@ -140,6 +178,7 @@ let marketplaceCount
 try {
   if (UPDATE) {
     const refreshed = [
+      ...refreshItemFileIntegrity(resolve(registryRoot, 'registry.json'), 'items'),
       ...refreshIntegrity(resolve(registryRoot, 'registry.json'), 'items'),
       ...refreshIntegrity(resolve(registryRoot, 'marketplace/manifest.json'), 'resources'),
     ]

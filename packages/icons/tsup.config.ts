@@ -1,7 +1,15 @@
 import { defineConfig } from 'tsup'
 
 export default defineConfig({
-  entry: ['src/index.ts'],
+  entry: [
+    'src/index.ts',
+    'src/registry.ts',
+    'src/iconify-provider.ts',
+    'src/icon-picker.ts',
+    'src/render.ts',
+    'src/theme.ts',
+    'src/default-icons.ts',
+  ],
   format: ['esm', 'cjs'],
   dts: true,
   sourcemap: true,

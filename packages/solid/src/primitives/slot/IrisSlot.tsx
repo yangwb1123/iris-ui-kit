@@ -6,7 +6,7 @@ import {
   mergeStyleValues,
   patchOpeningTag,
   type SlotProps,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/advanced'
 import { splitProps, type JSX } from 'solid-js'
 import { spread } from 'solid-js/web'
 

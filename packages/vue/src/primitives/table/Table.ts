@@ -13,54 +13,62 @@ import {
   watch,
   type VNode,
 } from 'vue'
+import { createRecentFilters, type RecentFilterEntry } from '@iris-ui-kit/core'
+import {
+  createTreeSelection,
+  flattenTreeSelectionNodes,
+  type TreeSelectionNode,
+} from '@iris-ui-kit/core/table'
+import {
+  columnGridTrack,
+  computeResponsiveColumnLayout,
+  countLeadingGridTracks,
+  resolveGridTemplateColumns,
+  reorderTreeRows,
+} from '@iris-ui-kit/core/grid'
+import {
+  compareStates,
+  projectTableBodyRows,
+  withSortedChildren,
+  type TreeRow,
+} from '@iris-ui-kit/core/data'
+import {
+  createAuditLog,
+  createSortable,
+  type AuditLogType,
+  type SortableRect,
+  type SortableState,
+} from '@iris-ui-kit/core/advanced'
 import {
   applyColumnOrder,
   applyDetectedColumnDefaults,
   clampColumnWidth,
-  columnGridTrack,
   buildFormValues,
   buildHeaderMatrix,
-  compareStates,
-  computeResponsiveColumnLayout,
   computePinnedColumnOffsets,
-  countLeadingGridTracks,
+  computePinnedLeadingTrackOffsets,
   isValidColumnWidth,
   resolveColumnWidth,
-  resolveGridTemplateColumns,
   applyTableMask,
   computeSelectionFlags,
-  createAuditLog,
   createTableMultiSortComparator,
   createTableSortComparator,
   resolveTableSortInfo,
   resolveTableRowKey,
   sortTableRows,
-  createRecentFilters,
-  createSortable,
   detectColumnType,
-  createTreeSelection,
-  flattenTreeSelectionNodes,
   flattenLeafColumns,
-  projectTableBodyRows,
   filterTableRows,
   mergeFormFilters,
   reconcileProjectedRows,
   reorderColumnsInList,
   reorderRowsInList,
-  reorderTreeRows,
   resolveRowDragProjection,
   seedFormValues,
   toCsvRows,
-  withSortedChildren,
-  type AuditLogType,
-  type RecentFilterEntry,
   type DetectedColumnType,
-  type SortableRect,
-  type SortableState,
-  type TreeSelectionNode,
-  type TreeRow,
   type TableRowEditCommit,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/table'
 import { useI18n } from '../../i18n'
 import { usePrefersReducedMotion } from '../../motion'
 import {
@@ -1666,6 +1674,30 @@ export const IrisTable = defineComponent({
           (props.selectable !== 'none' ? SELECTION_COL_WIDTH : 0),
       )
     })
+    const leadingTrackOffsets = computed(() =>
+      computePinnedLeadingTrackOffsets(
+        {
+          rowDrag: props.rowDrag ? DRAG_COL_WIDTH : undefined,
+          sequence: props.seq ? SEQ_COL_WIDTH : undefined,
+          detail: hasDetail.value ? EXPAND_COL_WIDTH : undefined,
+          selection: props.selectable !== 'none' ? SELECTION_COL_WIDTH : undefined,
+        },
+        leafColumns.value.some((column) => pinOf(column) === 'left'),
+      ),
+    )
+    const leadingTrackStyle = (
+      track: 'rowDrag' | 'sequence' | 'detail' | 'selection',
+      background = 'var(--iris-background)',
+    ): Record<string, string> => {
+      const offset = leadingTrackOffsets.value[track]
+      if (offset === undefined) return {}
+      return {
+        position: 'sticky',
+        left: `${offset}px`,
+        zIndex: '2',
+        background,
+      }
+    }
     const pinnedStyle = (key: string): Record<string, string> => {
       const p = pinnedOffsets.value[key]
       if (!p) return {}
@@ -2369,6 +2401,8 @@ export const IrisTable = defineComponent({
         pinnedDragHandle,
         pinOf,
         pinnedStyle,
+        stickyHeader: props.stickyHeader,
+        leadingTrackStyle,
         columnFadeAttr,
         columnFadeStyle,
         columnFadeAttrs,
@@ -2412,6 +2446,7 @@ export const IrisTable = defineComponent({
         getCellValue,
         pinOf,
         pinnedStyle,
+        leadingTrackStyle,
         columnFadeAttr,
         columnFadeStyle,
         columnFadeAttrs,

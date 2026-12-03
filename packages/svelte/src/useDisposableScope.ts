@@ -1,5 +1,5 @@
 import { onMount, onDestroy } from 'svelte'
-import { createDisposableScope, type DisposableScope } from '@iris-ui-kit/core'
+import { createDisposableScope, type DisposableScope } from '@iris-ui-kit/core/advanced'
 
 /**
  * Svelte helper for `createDisposableScope` — creates a disposable scope

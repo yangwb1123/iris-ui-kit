@@ -1,5 +1,5 @@
 import type { MutableRefObject } from 'react'
-import type { RemoteTableSource, RemoteTableSourceState } from '@iris-ui-kit/core'
+import type { RemoteTableSource, RemoteTableSourceState } from '@iris-ui-kit/core/data'
 import type { GridCore } from '@iris-ui-kit/core/grid'
 import {
   toGridPaginationOptions,

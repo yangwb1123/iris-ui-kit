@@ -4,7 +4,7 @@ import {
   TABLE_VIEWS_DEFAULT_KEY,
   TABLE_VIEWS_SAVE_ITEM,
   writeTableViews,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/table'
 import type { IrisTablePersistedState } from './types'
 
 /**

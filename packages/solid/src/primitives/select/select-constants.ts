@@ -1,4 +1,4 @@
-import type { Size } from '@iris-ui-kit/core'
+import type { Size } from '@iris-ui-kit/core/advanced'
 
 export const SELECT_LISTBOX_MAX_HEIGHT = 240
 export const SELECT_ROW_HEIGHT = 36

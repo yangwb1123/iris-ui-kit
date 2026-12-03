@@ -25,8 +25,8 @@ tooltip 看到的都是掩码后的值（`formatter` 收到的是掩码后的**�
 ## 示例
 
 ```tsx
-import { IrisTable } from '@iris-ui-kit/react'
-import type { IrisTableColumn } from '@iris-ui-kit/react'
+import { IrisTable } from '@iris-ui-kit/react/table'
+import type { IrisTableColumn } from '@iris-ui-kit/react/table'
 
 interface Row {
   id: number

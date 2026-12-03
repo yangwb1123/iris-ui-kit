@@ -1,5 +1,5 @@
 import { useContext, useEffect, useMemo, useRef, type ReactNode } from 'react'
-import { runPlugins, type IrisPlugin } from '@iris-ui-kit/core'
+import { runPlugins, type IrisPlugin } from '@iris-ui-kit/core/advanced'
 import {
   applyCssVars,
   type ApplyCssVarsResult,

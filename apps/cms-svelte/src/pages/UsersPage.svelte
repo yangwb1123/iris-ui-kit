@@ -16,12 +16,11 @@
     IrisPagination,
     IrisSelect,
     IrisStack,
-    IrisTable,
     useResourceController,
-    type IrisTableSortState,
     useToast,
     type IrisSelectItem,
   } from '@iris-ui-kit/svelte'
+  import { IrisTable, type IrisTableSortState } from '@iris-ui-kit/svelte/table'
   import {
     createUser,
     fetchUsers,

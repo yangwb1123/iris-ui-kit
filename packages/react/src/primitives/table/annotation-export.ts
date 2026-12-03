@@ -1,4 +1,4 @@
-import { toCsv } from '@iris-ui-kit/core'
+import { toCsv } from '@iris-ui-kit/core/table'
 import { cellNoteState } from './cell-helpers'
 import type { IrisTableColumn } from './types'
 

@@ -1,5 +1,5 @@
 import { getContext, setContext } from 'svelte'
-import type { FormStore, FormValues } from '@iris-ui-kit/core'
+import type { FormStore, FormValues } from '@iris-ui-kit/core/form'
 
 const FORM_KEY = Symbol('IrisForm')
 

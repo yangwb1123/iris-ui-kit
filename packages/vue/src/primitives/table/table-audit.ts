@@ -9,7 +9,8 @@ import {
   type Ref,
   type VNode,
 } from 'vue'
-import { formatClock, type AuditLog, type AuditLogEntry } from '@iris-ui-kit/core'
+import { formatClock } from '@iris-ui-kit/core'
+import { type AuditLog, type AuditLogEntry } from '@iris-ui-kit/core/advanced'
 import type { UseI18nReturn } from '../../i18n'
 
 type Translate = UseI18nReturn['t']

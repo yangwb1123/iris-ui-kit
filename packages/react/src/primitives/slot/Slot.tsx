@@ -1,5 +1,5 @@
 import * as React from 'react'
-import { mergeSlotProps, type SlotProps } from '@iris-ui-kit/core'
+import { mergeSlotProps, type SlotProps } from '@iris-ui-kit/core/advanced'
 
 export interface IrisSlotProps {
   children?: React.ReactNode

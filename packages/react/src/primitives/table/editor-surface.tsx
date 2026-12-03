@@ -1,5 +1,5 @@
 import * as React from 'react'
-import type { CellEdit } from '@iris-ui-kit/core'
+import type { CellEdit } from '@iris-ui-kit/core/table'
 import type { GridEditingKey } from '@iris-ui-kit/core/grid'
 import { useStore } from '../../useStore'
 import { applyCellMask } from './exportCsv'

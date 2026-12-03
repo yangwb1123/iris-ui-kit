@@ -1,5 +1,6 @@
 <script lang="ts">
-  import { IrisBadge, IrisTable } from '@iris-ui-kit/svelte'
+  import { IrisBadge } from '@iris-ui-kit/svelte'
+  import { IrisTable } from '@iris-ui-kit/svelte/table'
   import type { PageData } from './$types'
 
   let { data }: { data: PageData } = $props()

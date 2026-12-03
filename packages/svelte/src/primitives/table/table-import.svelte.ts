@@ -1,4 +1,4 @@
-import { rowsFromCsv } from '@iris-ui-kit/core'
+import { rowsFromCsv } from '@iris-ui-kit/core/table'
 import type { IrisTableToolbarConfig } from './types'
 
 type Row = Record<string, unknown>

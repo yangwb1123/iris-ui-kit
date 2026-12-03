@@ -1,5 +1,5 @@
 import { computed, defineComponent, h, ref, watch, type PropType } from 'vue'
-import type { Size } from '@iris-ui-kit/core'
+import type { Size } from '@iris-ui-kit/core/advanced'
 import { useI18n } from '../../i18n'
 
 export type IrisNumberInputSize = Size

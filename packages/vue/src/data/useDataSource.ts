@@ -4,7 +4,7 @@ import {
   type AdvancedDataSourceController,
   type DataSourceConfig,
   type DataSourceState,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/data'
 import { useStore } from '../useStore'
 
 export interface UseDataSource<T> extends AdvancedDataSourceController<T> {

@@ -3,7 +3,7 @@ import {
   withSortedChildren,
   type TableBodyRowView,
   type TreeRow,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/data'
 import type { IrisTableProps } from './props'
 
 type TableRow = Record<string, unknown>

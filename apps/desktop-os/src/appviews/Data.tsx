@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
-import { createReconnectingSource, createDisposableScope } from '@iris-ui-kit/core'
-import { IrisTable, IrisBadge, type IrisTableColumn } from '@iris-ui-kit/react'
+import { createReconnectingSource, createDisposableScope } from '@iris-ui-kit/core/advanced'
+import { IrisBadge } from '@iris-ui-kit/react'
+import { IrisTable, type IrisTableColumn } from '@iris-ui-kit/react/table'
 
 interface Process extends Record<string, unknown> {
   id: number

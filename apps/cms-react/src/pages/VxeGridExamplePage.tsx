@@ -1,13 +1,13 @@
 import { useRef, useState, type MutableRefObject } from 'react'
+import { downloadCsv } from '@iris-ui-kit/react/table'
 import {
-  downloadCsv,
   IrisTable,
   type IrisTableColumn,
   type IrisTableColumnWidths,
   type IrisTableHandle,
   type IrisTableProps,
   type IrisTableProxyQueryParams,
-} from '@iris-ui-kit/react'
+} from '@iris-ui-kit/react/table'
 
 /**
  * The official vxe-grid "basic usage" example, implemented with IrisTable.

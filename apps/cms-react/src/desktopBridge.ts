@@ -2,7 +2,7 @@
 // app is running inside it (window.irisNative is injected by the shell's
 // preload — see apps/desktop). In a plain browser `irisNative` is undefined and
 // this is a no-op, so the web demo behaves exactly as before.
-import { setFileSaveHandler, setClipboardHandler } from '@iris-ui-kit/core'
+import { setFileSaveHandler, setClipboardHandler } from '@iris-ui-kit/core/io'
 
 interface IrisNative {
   platform: string

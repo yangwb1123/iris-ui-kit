@@ -4,7 +4,7 @@ import {
   type TableRowEditCommit,
   type TableRowEditSession as CoreTableRowEditSession,
   type TableRowEditState,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/table'
 import { isEditableColumn } from './utils'
 import type { IrisTableColumn } from './types'
 

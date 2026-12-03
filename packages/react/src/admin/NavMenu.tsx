@@ -1,15 +1,14 @@
 import * as React from 'react'
 import {
   branchTrail,
-  createExpansion,
   findNavNode,
   findNavPath,
   firstLeaf,
   isBranch,
   visibleNav,
-  type ExpansionModel,
   type NavNode,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/admin'
+import { createExpansion, type ExpansionModel } from '@iris-ui-kit/core/table'
 import { useStore } from '../useStore'
 import { IrisIcon } from '../primitives/icon/Icon'
 import { useI18n } from '../i18n'

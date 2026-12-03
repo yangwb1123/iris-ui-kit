@@ -48,7 +48,8 @@ export function App() {
 约 30 行代码构建功能完整的数据列表——含排序、筛选、分页和乐观更新：
 
 ```tsx
-import { useResourceController, createClientFetcher, IrisTable } from '@iris-ui-kit/react'
+import { useResourceController, createClientFetcher } from '@iris-ui-kit/react'
+import { IrisTable } from '@iris-ui-kit/react/table'
 
 const DATA = [
   { id: 1, name: 'Ada Lovelace', role: '工程师', status: 'active' },

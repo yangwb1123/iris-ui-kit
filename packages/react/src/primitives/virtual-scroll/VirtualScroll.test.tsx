@@ -1,6 +1,6 @@
 import * as React from 'react'
-import * as core from '@iris-ui-kit/core'
-import type { Virtualizer } from '@iris-ui-kit/core'
+import * as core from '@iris-ui-kit/core/grid'
+import type { Virtualizer } from '@iris-ui-kit/core/grid'
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import { act, cleanup, fireEvent, render } from '@testing-library/react'
 import { IrisVirtualScroll, type IrisVirtualScrollHandle } from './VirtualScroll'

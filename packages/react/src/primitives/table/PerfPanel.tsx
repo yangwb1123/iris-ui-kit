@@ -1,7 +1,7 @@
 import * as React from 'react'
 import { createPortal } from 'react-dom'
 import { useFloating } from '../../floating/useFloating'
-import { type AuditLog, type PerfSample, type PerfStats } from '@iris-ui-kit/core'
+import { type AuditLog, type PerfSample, type PerfStats } from '@iris-ui-kit/core/advanced'
 
 interface TablePerfPanelProps {
   open: boolean

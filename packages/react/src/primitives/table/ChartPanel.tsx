@@ -1,7 +1,7 @@
 import * as React from 'react'
 import { createPortal } from 'react-dom'
 import { useFloating } from '../../floating/useFloating'
-import { buildChartData } from '@iris-ui-kit/core'
+import { buildChartData } from '@iris-ui-kit/core/viz'
 import { IrisSelect } from '../select/Select'
 import type { IrisTableColumn } from './types'
 

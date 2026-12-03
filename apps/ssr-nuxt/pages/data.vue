@@ -28,7 +28,8 @@
 
 <script setup lang="ts">
 import { useFetch } from '#app'
-import { IrisBadge, IrisTable } from '@iris-ui-kit/vue'
+import { IrisBadge } from '@iris-ui-kit/vue'
+import { IrisTable } from '@iris-ui-kit/vue/table'
 
 interface TeamPayload {
   source: string

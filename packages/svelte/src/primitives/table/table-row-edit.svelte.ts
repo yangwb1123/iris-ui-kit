@@ -2,7 +2,7 @@ import {
   createTableRowEditModel,
   type TableRowEditSession as CoreTableRowEditSession,
   type TableRowEditState,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/table'
 import { isEditableColumn } from './tableUtils'
 import type { IrisTableCellEditEvent, IrisTableColumn } from './types'
 

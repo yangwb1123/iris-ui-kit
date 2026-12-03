@@ -1,5 +1,6 @@
 import { createEffect, createSignal, createUniqueId, mergeProps, type JSX } from 'solid-js'
-import { createFloatingMachine, type Placement } from '@iris-ui-kit/core'
+import { createFloatingMachine } from '@iris-ui-kit/core'
+import { type Placement } from '@iris-ui-kit/core/advanced'
 import { useMachine } from '../../useMachine'
 import { PopoverContext } from './context'
 

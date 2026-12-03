@@ -3,7 +3,7 @@ import {
   firstRightPinnedIndex as getFirstRightPinnedIndex,
   pinnedBoundaryIndex,
   pinnedCountFromDelta,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/table'
 import type { IrisTableColumn } from './types'
 
 export function createPinnedDragMath(options: {

@@ -1,4 +1,4 @@
-import { generateId } from '@iris-ui-kit/core'
+import { generateId } from '@iris-ui-kit/core/advanced'
 import { operatorsByType, type QueryColumn, type QueryNode, type QueryRuleNode } from './model'
 
 export const SAFE_QUERY_ID = /^[A-Za-z][A-Za-z0-9_-]*$/

@@ -1,5 +1,5 @@
 import { For, Show, type Accessor, type JSX } from 'solid-js'
-import { previewColumnsFromRows } from '@iris-ui-kit/core'
+import { previewColumnsFromRows } from '@iris-ui-kit/core/table'
 import type { UseI18nReturn } from '../../i18n'
 
 type Translate = UseI18nReturn['t']

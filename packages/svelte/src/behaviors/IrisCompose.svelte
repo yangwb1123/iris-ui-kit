@@ -1,5 +1,9 @@
 <script lang="ts">
-  import { composeFeatures, hasComposableFeatures, type ComposableFeature } from '@iris-ui-kit/core'
+  import {
+    composeFeatures,
+    hasComposableFeatures,
+    type ComposableFeature,
+  } from '@iris-ui-kit/core/advanced'
   import IrisResizable from './IrisResizable.svelte'
   import IrisMovable from './IrisMovable.svelte'
   import IrisSortable from './IrisSortable.svelte'

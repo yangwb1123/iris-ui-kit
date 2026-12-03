@@ -1,5 +1,5 @@
 import { createCmsNavigation } from '@iris-ui-kit/cms-shared'
-import type { NavNode } from '@iris-ui-kit/svelte'
+import { type NavNode } from '@iris-ui-kit/svelte/admin'
 
 /**
  * Shared workspace navigation plus the schema-driven form-builder showcase.

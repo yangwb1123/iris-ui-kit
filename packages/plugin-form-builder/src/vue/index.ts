@@ -9,7 +9,7 @@ import {
   type VNode,
 } from 'vue'
 import { FormInjectionKey, useField, useFieldArray } from '@iris-ui-kit/vue/form'
-import type { FormStore, FormValues } from '@iris-ui-kit/core'
+import type { FormStore, FormValues } from '@iris-ui-kit/core/form'
 import {
   arrayRowDefaults,
   createFormBuilder,

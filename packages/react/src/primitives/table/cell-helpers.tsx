@@ -1,5 +1,5 @@
 import * as React from 'react'
-import { chartDomain } from '@iris-ui-kit/core'
+import { chartDomain } from '@iris-ui-kit/core/viz'
 import type { IrisTableColumn, IrisTableEditDirtyConfig, IrisTablePresenceEntry } from './types'
 import {
   CELL_NOTE_STYLE,

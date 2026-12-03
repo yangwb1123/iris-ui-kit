@@ -1,5 +1,5 @@
 import * as React from 'react'
-import { createUndoStack, type UndoStack } from '@iris-ui-kit/core'
+import { createUndoStack, type UndoStack } from '@iris-ui-kit/core/advanced'
 
 /**
  * Edit-undo composition interface for tables (vxe-grid undoRedoHistory

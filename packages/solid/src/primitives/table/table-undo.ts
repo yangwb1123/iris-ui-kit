@@ -1,5 +1,5 @@
 import { createEffect, createSignal, type Accessor } from 'solid-js'
-import { createUndoStack, type AuditLogType, type UndoStack } from '@iris-ui-kit/core'
+import { createUndoStack, type AuditLogType, type UndoStack } from '@iris-ui-kit/core/advanced'
 import { createUndoKeydownHandler, registerScopedKeydownListener } from './table-shortcut'
 
 type TableRow = Record<string, unknown>

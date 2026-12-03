@@ -1,4 +1,4 @@
-import { resolveGridTemplateColumns } from '@iris-ui-kit/core'
+import { resolveGridTemplateColumns } from '@iris-ui-kit/core/grid'
 import type { IrisTableColumn, IrisTableColumnWidths } from './types'
 
 /** Build the shared table tracks while collapsing only in-flight fade leaves. */

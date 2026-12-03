@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { createSelectionModel } from '@iris-ui-kit/core'
+  import { createSelectionModel } from '@iris-ui-kit/core/table'
   import { toStore } from '../../useStore'
   import { useI18n } from '../../i18n'
   import IrisVirtualScroll from '../virtual-scroll/IrisVirtualScroll.svelte'

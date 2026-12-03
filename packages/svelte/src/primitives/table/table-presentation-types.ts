@@ -1,11 +1,7 @@
-import type {
-  GridSpanPlan,
-  HeaderCell,
-  I18n,
-  RemoteTableParams,
-  RemoteTableSourceState,
-  TreeRow,
-} from '@iris-ui-kit/core'
+import type { I18n } from '@iris-ui-kit/core'
+import type { GridSpanPlan } from '@iris-ui-kit/core/grid'
+import type { RemoteTableParams, RemoteTableSourceState, TreeRow } from '@iris-ui-kit/core/data'
+import type { HeaderCell } from '@iris-ui-kit/core/table'
 import type { IrisTableProps } from './props'
 import type { TableColumnFadeController } from './table-column-fade.svelte'
 import type { TableFilterController } from './table-filter.svelte'
@@ -120,6 +116,9 @@ export interface TablePresentationProps {
   bodyData: Record<string, unknown>[]
   flatTree: Array<TreeRow<Record<string, unknown>>> | null
   virtualScroll: IrisTableProps['virtualScroll']
+  viewport: IrisTableProps['viewport']
+  stickyHeader: boolean
+  stickyFooter: boolean
   rowId: (row: Record<string, unknown>, index: number) => string | number
   currentRowKey: IrisTableProps['currentRowKey']
   onCurrentRowChange: IrisTableProps['onCurrentRowChange']

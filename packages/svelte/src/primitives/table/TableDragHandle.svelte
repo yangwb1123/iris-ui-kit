@@ -4,11 +4,13 @@
     active = false,
     over = false,
     onPress,
+    style = '',
   }: {
     id: string
     active?: boolean
     over?: boolean
     onPress: (event: PointerEvent) => void
+    style?: string
   } = $props()
 </script>
 
@@ -26,7 +28,7 @@
     ? 'var(--iris-surface-hover)'
     : over
       ? 'var(--iris-surface-selected)'
-      : 'transparent'}"
+      : 'transparent'};{style ? ' ' + style : ''}"
 >
   <span aria-hidden="true" style="font-size: var(--iris-font-size-sm, 13px)">⠿</span>
 </div>

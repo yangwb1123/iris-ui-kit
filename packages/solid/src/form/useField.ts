@@ -1,5 +1,6 @@
 import { createSignal, onCleanup, createMemo, type Accessor } from 'solid-js'
-import { formatPath, getByPath, type FormState, type FormValues } from '@iris-ui-kit/core'
+import { formatPath, getByPath } from '@iris-ui-kit/core'
+import { type FormState, type FormValues } from '@iris-ui-kit/core/form'
 import { useFormContext } from './context'
 
 export interface FieldBindProps {

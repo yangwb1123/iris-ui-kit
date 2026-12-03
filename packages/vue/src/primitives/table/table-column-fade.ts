@@ -17,7 +17,7 @@ import {
   mergeColumnFadeVisibility,
   startColumnFade,
   type ColumnFadeOverlay,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/table'
 import type { IrisTableColumn, IrisTableColumnVisibility } from './types'
 
 type TableRow = Record<string, unknown>

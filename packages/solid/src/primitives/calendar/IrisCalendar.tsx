@@ -7,7 +7,7 @@ import {
   splitProps,
   type JSX,
 } from 'solid-js'
-import { createCalendarNav } from '@iris-ui-kit/core'
+import { createCalendarNav } from '@iris-ui-kit/core/viz'
 import {
   buildMonthMatrix,
   clampDate,

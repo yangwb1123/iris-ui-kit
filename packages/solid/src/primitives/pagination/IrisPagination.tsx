@@ -1,5 +1,5 @@
 import { createMemo, createSignal, For, mergeProps, splitProps, type JSX } from 'solid-js'
-import { getPageRange, type PageItem } from '@iris-ui-kit/core'
+import { getPageRange, type PageItem } from '@iris-ui-kit/core/data'
 import { useI18n } from '../../i18n'
 
 export type IrisPaginationSize = 'sm' | 'md'

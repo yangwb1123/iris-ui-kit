@@ -1,4 +1,5 @@
-import { IrisBadge, IrisTable } from '@iris-ui-kit/solid'
+import { IrisBadge } from '@iris-ui-kit/solid'
+import { IrisTable } from '@iris-ui-kit/solid/table'
 import { createAsync, type RouteDefinition } from '@solidjs/router'
 import { Show, Suspense } from 'solid-js'
 import { getTeam } from '../demo-server'

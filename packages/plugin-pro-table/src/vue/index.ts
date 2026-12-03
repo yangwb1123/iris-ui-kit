@@ -1,5 +1,5 @@
 import { defineComponent, h, type PropType, type VNode } from 'vue'
-import { type HeaderCell } from '@iris-ui-kit/core'
+import { type HeaderCell } from '@iris-ui-kit/core/table'
 import {
   proTableLabel,
   applyColumnWindow,

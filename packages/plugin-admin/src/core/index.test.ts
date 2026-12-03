@@ -1,5 +1,6 @@
 import { describe, it, expect } from 'vitest'
-import { runPlugins, type NavNode } from '@iris-ui-kit/core'
+import { type NavNode } from '@iris-ui-kit/core/admin'
+import { runPlugins } from '@iris-ui-kit/core/advanced'
 import {
   resolveAdminPage,
   adminDataViewColumns,

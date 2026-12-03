@@ -7,7 +7,7 @@ import {
   type IrisTableContextMenuParams,
   type IrisTableProxyConfig,
   type IrisTableProxyQueryParams,
-} from '@iris-ui-kit/vue'
+} from '@iris-ui-kit/vue/table'
 
 /**
  * vxe-grid 官方示例的 IrisTable 实现（与 apps/cms-react 同款对照页）。

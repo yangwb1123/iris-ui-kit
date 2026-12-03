@@ -4,6 +4,7 @@ export {
   reorderColumnsInList,
   reorderColumnsInListAt,
   computePinnedColumnOffsets,
+  computePinnedLeadingTrackOffsets,
   flattenLeafColumns,
   buildHeaderMatrix,
   dataIndexOf,
@@ -12,4 +13,5 @@ export {
   type HeaderCell,
   type ColumnAccessor,
   type PinnedColumnOffset,
+  type LeadingTrackWidths,
 } from './columns'

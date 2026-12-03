@@ -1,5 +1,5 @@
 import type React from 'react'
-import { DEFAULT_COLUMN_WIDTH } from '@iris-ui-kit/core'
+import { DEFAULT_COLUMN_WIDTH } from '@iris-ui-kit/core/table'
 
 export const SELECTION_COL_WIDTH = 40
 export const EXPAND_COL_WIDTH = 40

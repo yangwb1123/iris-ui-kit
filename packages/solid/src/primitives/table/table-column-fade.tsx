@@ -15,7 +15,7 @@ import {
   startColumnFade,
   type ColumnFadeEntry,
   type ColumnFadeOverlay,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/table'
 import { usePrefersReducedMotion } from '../../motion'
 import type { IrisTableColumn } from './types'
 

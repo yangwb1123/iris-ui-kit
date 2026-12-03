@@ -5,8 +5,8 @@ import {
   paginate,
   type DataSourceConfig,
   type DataViewColumn,
-  type ExpansionModel,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/data'
+import { type ExpansionModel } from '@iris-ui-kit/core/table'
 import type { ProTableColumn, ProTableConfig } from './types'
 
 interface ProTableColumnState {

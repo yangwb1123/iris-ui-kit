@@ -5,7 +5,11 @@ import {
   type GridClipboardModel,
   type GridCore,
 } from '@iris-ui-kit/core/grid'
-import type { TableClipboardColumn, TableClipboardRange, TableCopyFormat } from '@iris-ui-kit/core'
+import type {
+  TableClipboardColumn,
+  TableClipboardRange,
+  TableCopyFormat,
+} from '@iris-ui-kit/core/table'
 
 export type UseGridClipboardOptions<Row extends Record<string, unknown>> =
   GridClipboardFeatureOptions<Row>

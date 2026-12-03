@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import type { ResilientFetcherOptions } from '@iris-ui-kit/core'
+import type { ResilientFetcherOptions } from '@iris-ui-kit/core/advanced'
 import type { IrisTableFormField } from './types'
 import type { IrisTableAdvancedProps } from './props/advanced'
 import type { IrisTableEditingProps } from './props/editing'

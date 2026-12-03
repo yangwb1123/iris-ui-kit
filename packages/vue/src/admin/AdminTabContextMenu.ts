@@ -9,7 +9,8 @@ import {
   type ComputedRef,
   type VNode,
 } from 'vue'
-import { isClosable, nextEnabledIndex, type TabItem } from '@iris-ui-kit/core'
+import { nextEnabledIndex } from '@iris-ui-kit/core/grid'
+import { isClosable, type TabItem } from '@iris-ui-kit/core/admin'
 import type { UseI18nReturn } from '../i18n'
 import { useDismiss } from '../primitives/floating/useDismiss'
 import { useFloating } from '../primitives/floating/useFloating'
@@ -481,7 +482,6 @@ export function useAdminTabContextMenu(options: AdminTabContextMenuOptions): Adm
     return h(Teleport, { to: 'body' }, [node])
   }
 
-  // Focus the first enabled root item after the teleported menu is mounted.
   watch(open, async (isOpen) => {
     if (typeof document !== 'undefined') {
       if (isOpen) document.addEventListener('scroll', close, true)

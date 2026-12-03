@@ -1,10 +1,10 @@
 import * as React from 'react'
 import {
   createRemoteTableSource,
-  type ParsedTableQuery,
   type RemoteTableSource,
   type RemoteTableSourceState,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/data'
+import { type ParsedTableQuery } from '@iris-ui-kit/core/viz'
 import type { IrisTableProxyConfig } from './props'
 import type { IrisTableFilterValues, IrisTableSortState } from './types'
 import { mergeFilterValues, mergeQueryIntoFilters } from './table-query-helpers'

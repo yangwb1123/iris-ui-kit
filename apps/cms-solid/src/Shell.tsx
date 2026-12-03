@@ -2,7 +2,6 @@ import { createMemo, createSignal, For, Show, type Component, type JSX } from 's
 import { Dynamic } from 'solid-js/web'
 import { isCmsWorkspaceRoute } from '@iris-ui-kit/cms-shared'
 import {
-  IrisAdminLayout,
   IrisAvatar,
   IrisButton,
   IrisDropdown,
@@ -12,9 +11,9 @@ import {
   IrisIcon,
   IrisToastViewport,
   useSkin,
-  useTabsNav,
 } from '@iris-ui-kit/solid'
-import { filterNavByAccess } from '@iris-ui-kit/core'
+import { IrisAdminLayout, useTabsNav } from '@iris-ui-kit/solid/admin'
+import { filterNavByAccess } from '@iris-ui-kit/core/admin'
 import { menus } from './menus'
 import { tabsNav } from './tabs'
 import { useAuth, type Role } from './auth'

@@ -1,5 +1,5 @@
 import * as React from 'react'
-import { clampColumnWidth, COLUMN_RESIZE_STEP } from '@iris-ui-kit/core'
+import { clampColumnWidth, COLUMN_RESIZE_STEP } from '@iris-ui-kit/core/table'
 import { useDrag } from '../drag/useDrag'
 
 /** Auto-fit measurement (batch DG, iris 独有): the widest rendered content

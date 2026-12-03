@@ -1,5 +1,6 @@
 <script lang="ts">
-  import { createVirtualizer, type TreeRow } from '@iris-ui-kit/core'
+  import { createVirtualizer } from '@iris-ui-kit/core/grid'
+  import { type TreeRow } from '@iris-ui-kit/core/data'
   import {
     applyColumnWindow,
     createProTableColumnReorder,

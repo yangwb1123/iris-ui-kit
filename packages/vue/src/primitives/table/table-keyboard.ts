@@ -1,11 +1,7 @@
-import {
-  nextGridCell,
-  writeClipboardText,
-  type CellRangeController,
-  type CellRangeState,
-  type GridNavKey,
-} from '@iris-ui-kit/core'
-import type { TableCopyFormat } from '@iris-ui-kit/core'
+import { nextGridCell, type GridNavKey } from '@iris-ui-kit/core/grid'
+import { type CellRangeController, type CellRangeState } from '@iris-ui-kit/core/advanced'
+import { writeClipboardText } from '@iris-ui-kit/core/table'
+import type { TableCopyFormat } from '@iris-ui-kit/core/table'
 import type { IrisTableClipConfig, IrisTableColumn } from './types'
 
 type Cell = { row: number; col: number }

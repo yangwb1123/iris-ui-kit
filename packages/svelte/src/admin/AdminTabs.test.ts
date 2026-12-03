@@ -1,7 +1,7 @@
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import { render, fireEvent, cleanup } from '@testing-library/svelte'
 import { flushSync } from 'svelte'
-import { createTabsNav } from '@iris-ui-kit/core'
+import { createTabsNav } from '@iris-ui-kit/core/admin'
 import IrisAdminTabs from './AdminTabs.svelte'
 
 afterEach(cleanup)

@@ -1,5 +1,5 @@
 import { defineComponent, Fragment, h, type VNode } from 'vue'
-import { mergeSlotProps as mergeCoreSlotProps, type SlotProps } from '@iris-ui-kit/core'
+import { mergeSlotProps as mergeCoreSlotProps, type SlotProps } from '@iris-ui-kit/core/advanced'
 
 /**
  * Compose multiple Vue template refs into a single function ref. Each input

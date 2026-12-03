@@ -24,8 +24,8 @@ import {
 } from '@iris-ui-kit/core/grid'
 import { useStore, useStoreSelector } from '../useStore'
 import { useGridFeature } from './useGridFeature'
-import type { ExpansionModel } from '@iris-ui-kit/core'
-import type { CellEditState } from '@iris-ui-kit/core'
+import type { ExpansionModel } from '@iris-ui-kit/core/table'
+import type { CellEditState } from '@iris-ui-kit/core/table'
 
 export * from './useGridRange'
 

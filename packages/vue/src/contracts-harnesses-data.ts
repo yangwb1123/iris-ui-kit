@@ -6,7 +6,7 @@ import {
   paginate,
   type DataViewColumn,
   type DataSourceQuery,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/data'
 import { useDataSource } from './data/useDataSource'
 
 interface DsRow extends Record<string, unknown> {

@@ -1,5 +1,6 @@
+import { computeVisibleColumnIndices } from '@iris-ui-kit/core/grid'
+import { type FormulaTables } from '@iris-ui-kit/core/viz'
 import {
-  computeVisibleColumnIndices,
   DEFAULT_COLUMN_MIN_WIDTH,
   DEFAULT_COLUMN_WIDTH,
   COLUMN_RESIZE_STEP,
@@ -7,9 +8,8 @@ import {
   materializeTableFormulaValues,
   resolveTableColumnValue,
   resolveColumnWidth,
-  type FormulaTables,
-} from '@iris-ui-kit/core'
-export { resolveInitialWidth } from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/table'
+export { resolveInitialWidth } from '@iris-ui-kit/core/table'
 import type { IrisTableColumn, IrisTableColumnWidths } from './types'
 
 export const SELECTION_COL_WIDTH = 40

@@ -1,5 +1,5 @@
 import * as React from 'react'
-import { composeEventHandlers } from '@iris-ui-kit/core'
+import { composeEventHandlers } from '@iris-ui-kit/core/advanced'
 import { IrisSlot } from '../slot/Slot'
 import { useDialogContext } from './context'
 

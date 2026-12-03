@@ -1,5 +1,5 @@
 import * as React from 'react'
-import type { Placement } from '@iris-ui-kit/core'
+import type { Placement } from '@iris-ui-kit/core/advanced'
 import { useI18n } from '../../i18n'
 import { IrisPopover } from '../popover/Popover'
 import { IrisPopoverContent } from '../popover/PopoverContent'

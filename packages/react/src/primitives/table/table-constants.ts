@@ -1,9 +1,6 @@
 import * as React from 'react'
-import {
-  resolveTableColumnValue,
-  type FormulaTables,
-  type ParsedTableQuery,
-} from '@iris-ui-kit/core'
+import { type FormulaTables, type ParsedTableQuery } from '@iris-ui-kit/core/viz'
+import { resolveTableColumnValue } from '@iris-ui-kit/core/table'
 import type { IrisTableColumn } from './types'
 
 /** Shared table layout constants and render-time formula/value helpers. */

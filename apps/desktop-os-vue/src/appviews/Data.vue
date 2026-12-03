@@ -5,13 +5,9 @@
  * Vue twin of the React DataApp — same behavior, adapted to Vue idioms.
  */
 import { ref, onUnmounted } from 'vue'
-import { createReconnectingSource, createDisposableScope } from '@iris-ui-kit/core'
-import {
-  IrisTable,
-  IrisBadge,
-  type IrisTableColumn,
-  type IrisTableSortState,
-} from '@iris-ui-kit/vue'
+import { createReconnectingSource, createDisposableScope } from '@iris-ui-kit/core/advanced'
+import { IrisBadge } from '@iris-ui-kit/vue'
+import { IrisTable, type IrisTableColumn, type IrisTableSortState } from '@iris-ui-kit/vue/table'
 
 interface Row extends Record<string, unknown> {
   id: number

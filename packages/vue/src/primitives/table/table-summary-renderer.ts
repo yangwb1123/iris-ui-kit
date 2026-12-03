@@ -1,4 +1,4 @@
-import { projectTableSummary } from '@iris-ui-kit/core'
+import { projectTableSummary } from '@iris-ui-kit/core/table'
 import { h, type VNode } from 'vue'
 import type { IrisTableColumn } from './types'
 
@@ -16,6 +16,11 @@ export interface TableSummaryRendererContext {
   getCellValue: (row: TableRow, column: IrisTableColumn<TableRow>) => unknown
   pinOf: (column: IrisTableColumn<TableRow>) => 'left' | 'right' | null
   pinnedStyle: (key: string) => Record<string, string>
+  stickyFooter: boolean
+  leadingTrackStyle: (
+    track: 'rowDrag' | 'sequence' | 'detail' | 'selection',
+    background?: string,
+  ) => Record<string, string>
 }
 
 /** Render the global summary row after its leading placeholder cells are built. */
@@ -79,6 +84,16 @@ export function renderTableSummaryRow(ctx: TableSummaryRendererContext): VNode |
         fontWeight: '600',
         borderTop: '2px solid var(--iris-border)',
         background: 'var(--iris-surface)',
+        width: 'max-content',
+        minWidth: '100%',
+        ...(ctx.stickyFooter
+          ? {
+              position: 'sticky',
+              bottom: '0',
+              zIndex: '3',
+              background: 'var(--iris-surface)',
+            }
+          : {}),
       },
     },
     summaryCells,

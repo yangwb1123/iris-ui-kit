@@ -13,7 +13,7 @@ import {
 import { Portal } from 'solid-js/web'
 import { createHoverIntent } from '@iris-ui-kit/core'
 import { useFloating } from '../../floating/useFloating'
-import type { Placement } from '@iris-ui-kit/core'
+import type { Placement } from '@iris-ui-kit/core/advanced'
 
 export interface IrisTooltipProps {
   /** Plain-text tooltip content. */

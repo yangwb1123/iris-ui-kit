@@ -1,4 +1,4 @@
-import { createPlugin } from '@iris-ui-kit/core'
+import { createPlugin } from '@iris-ui-kit/core/advanced'
 
 /**
  * CSS custom properties the query builder reads; overridable by the host theme.

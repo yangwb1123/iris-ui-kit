@@ -6,7 +6,11 @@
     "jsx": "preserve",
     "jsxImportSource": "solid-js",
     "moduleResolution": "Bundler",
-    "types": []
+    "types": [],
+    "paths": {
+      "@iris-ui-kit/plugin-calendar/core": ["./src/core/index.ts"]
+    },
+    "baseUrl": "."
   },
   "include": ["src/solid/**/*.ts", "src/solid/**/*.tsx"],
   "exclude": ["node_modules", "dist", "**/*.test.ts", "**/*.test.tsx"]

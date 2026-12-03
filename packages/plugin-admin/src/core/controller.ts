@@ -1,13 +1,12 @@
+import { createStore, type Store } from '@iris-ui-kit/core'
 import {
   createClientFetcher,
   createResourceController,
-  createStore,
-  readCell,
   type DataViewColumn,
   type ResourceController,
   type ResourceQuery,
-  type Store,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/data'
+import { readCell } from '@iris-ui-kit/core/table'
 import { resolveAdminMessage } from './schema'
 import type {
   AdminActionHandler,

@@ -1,7 +1,6 @@
 <script setup lang="ts">
 import { computed, ref, onUnmounted } from 'vue'
 import {
-  IrisAdminLayout,
   IrisAvatar,
   IrisButton,
   IrisDropdown,
@@ -10,9 +9,10 @@ import {
   IrisDropdownItem,
   IrisIcon,
   useSkin,
-  useTabsNav,
 } from '@iris-ui-kit/vue'
-import { filterNavByAccess, type NavNode } from '@iris-ui-kit/core'
+import { IrisAdminLayout, useTabsNav } from '@iris-ui-kit/vue/admin'
+import { IrisCommandPalette } from '@iris-ui-kit/vue/command-palette'
+import { filterNavByAccess, type NavNode } from '@iris-ui-kit/core/admin'
 import { isCmsWorkspaceRoute } from '@iris-ui-kit/cms-shared'
 import { authStore, logout } from './auth'
 import { menus as flatMenus } from './menus'

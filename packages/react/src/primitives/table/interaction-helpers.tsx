@@ -1,5 +1,5 @@
 import * as React from 'react'
-import type { CellRange, SortableRect } from '@iris-ui-kit/core'
+import type { CellRange, SortableRect } from '@iris-ui-kit/core/advanced'
 import type { IrisTableDensity } from './props'
 import type { IrisTableColumn } from './types'
 import type { RangeStatsEntry } from './RangeToolbar'

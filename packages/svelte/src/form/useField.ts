@@ -1,5 +1,6 @@
 import { readable, derived, type Readable } from 'svelte/store'
-import { formatPath, getByPath, type FormState, type FormValues } from '@iris-ui-kit/core'
+import { formatPath, getByPath } from '@iris-ui-kit/core'
+import { type FormState, type FormValues } from '@iris-ui-kit/core/form'
 import { getFormContext } from './context'
 
 export interface UseFieldReturn<T> {

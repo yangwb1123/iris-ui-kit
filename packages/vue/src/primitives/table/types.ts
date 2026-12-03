@@ -1,11 +1,11 @@
+import type { ResilientFetcherOptions } from '@iris-ui-kit/core/advanced'
 import type {
-  ResilientFetcherOptions,
   TableNamedView,
   TableTab,
   TableViewConfig,
   TableViewSnapshot,
-} from '@iris-ui-kit/core'
-import type { AuditLogEntry } from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/table'
+import type { AuditLogEntry } from '@iris-ui-kit/core/advanced'
 
 export type IrisTableSortDirection = 'asc' | 'desc'
 
@@ -241,7 +241,7 @@ export interface IrisTableColumn<Row = Record<string, unknown>> {
    * Declarative edit rules (vxe-grid editRules parity) — required/min/max/
    * type/pattern/validator (sync or async). Runs before `validate`.
    */
-  editRules?: import('@iris-ui-kit/core').EditRule<Row>[]
+  editRules?: import('@iris-ui-kit/core/advanced').EditRule<Row>[]
   /**
    * Aggregate this column in the table's summary/footer row. Any column with a
    * `summary` op makes the footer row appear; columns without one render blank.
@@ -282,6 +282,17 @@ export interface IrisTableCellEditEvent<Row = Record<string, unknown>> {
   oldValue: unknown
   newValue: unknown
   rowIndex: number
+}
+
+/** Managed scroll viewport (iris 独有): a bounded, single scroll owner for the
+ * table body. Ignored when `virtualScroll` owns the height/scroll surface. */
+export interface IrisTableViewport {
+  /** Fixed viewport height (number → px). */
+  height?: number | string
+  /** Minimum viewport height; keeps loading/empty/error at a stable size. */
+  minHeight?: number | string
+  /** Maximum viewport height before the table scrolls internally. */
+  maxHeight?: number | string
 }
 
 export interface IrisTableVirtualOptions {

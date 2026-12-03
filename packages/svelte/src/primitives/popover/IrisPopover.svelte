@@ -2,7 +2,7 @@
   import { createFloatingMachine } from '@iris-ui-kit/core'
   import { toMachine } from '../../useMachine'
   import { setPopoverContext } from './context'
-  import type { Placement } from '@iris-ui-kit/core'
+  import type { Placement } from '@iris-ui-kit/core/advanced'
 
   interface Props {
     open?: boolean

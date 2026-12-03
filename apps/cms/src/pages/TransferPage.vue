@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue'
-import { IrisTransfer, type IrisTransferItem } from '@iris-ui-kit/vue'
+import { IrisTransfer, type IrisTransferItem } from '@iris-ui-kit/vue/transfer'
 
 const permissions: IrisTransferItem[] = [
   { label: 'Read articles', value: 'read-articles' },

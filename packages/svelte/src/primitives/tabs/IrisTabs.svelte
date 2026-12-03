@@ -1,6 +1,6 @@
 <script lang="ts">
   import { untrack } from 'svelte'
-  import { nextEnabledIndex } from '@iris-ui-kit/core'
+  import { nextEnabledIndex } from '@iris-ui-kit/core/grid'
   import { setTabsContext } from './context'
 
   type Orientation = 'horizontal' | 'vertical'

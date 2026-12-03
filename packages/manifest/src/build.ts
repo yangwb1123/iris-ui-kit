@@ -51,6 +51,22 @@ const LAYER_MODEL: IrisManifest['layerModel'] = [
 ]
 
 /** Composite primitive modules that belong to Layer 2 rather than Layer 1. */
+/** Primitive modules that ship on their own `/<module>` sub-path instead of the barrel. */
+const SUBPATH_MODULES = new Set([
+  'table',
+  'cascader',
+  'color-picker',
+  'month-picker',
+  'transfer',
+  'command-palette',
+  'tree-select',
+  'carousel',
+  'mentions',
+  'tour',
+  'masonry',
+  'watermark',
+])
+
 const LAYER_2_MODULES = new Set([
   'accordion',
   'calendar',
@@ -124,7 +140,11 @@ function buildManifestComponents(raw: RawDiscovery): ManifestComponent[] {
       for (const framework of frameworks) {
         importFrom[framework] = component.plugin
           ? `${component.plugin}/${framework}`
-          : IMPORT_PATH[framework]
+          : component.name.startsWith('IrisAdmin')
+            ? `${IMPORT_PATH[framework]}/admin`
+            : component.module && SUBPATH_MODULES.has(component.module)
+              ? `${IMPORT_PATH[framework]}/${component.module}`
+              : IMPORT_PATH[framework]
       }
       return {
         name: component.name,

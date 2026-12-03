@@ -4,7 +4,7 @@ import {
   createKeyboardNav,
   type KeyboardNavController,
   type KeyboardNavAction,
-} from '@iris-ui-kit/core'
+} from '@iris-ui-kit/core/advanced'
 import { useFloating } from '../../floating/useFloating'
 import { useDismiss } from '../../floating/useDismiss'
 import { useMenuContext } from './context'

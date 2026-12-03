@@ -7,7 +7,7 @@ import {
   useContext,
   type JSX,
 } from 'solid-js'
-import { createSelectionModel } from '@iris-ui-kit/core'
+import { createSelectionModel } from '@iris-ui-kit/core/table'
 import { useStore } from '../../useStore'
 import {
   ToggleGroupCtx,

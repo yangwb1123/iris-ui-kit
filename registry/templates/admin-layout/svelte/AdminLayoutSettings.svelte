@@ -1,11 +1,10 @@
 <script lang="ts">
+  import { IrisButton, IrisCard } from '@iris-ui-kit/svelte'
   import {
-    IrisButton,
-    IrisCard,
     useAdminPreferences,
     type AdminPreferences,
     type AdminPreferencesState,
-  } from '@iris-ui-kit/svelte'
+  } from '@iris-ui-kit/svelte/admin'
 
   let { preferences: controller }: { preferences: AdminPreferences } = $props()
   // svelte-ignore state_referenced_locally — controller identity is stable for the panel lifetime.

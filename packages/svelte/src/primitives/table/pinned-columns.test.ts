@@ -24,6 +24,30 @@ function cell(container: HTMLElement, key: string): HTMLElement {
 }
 
 describe('Svelte IrisTable controlled pinnedColumns projection', () => {
+  it('keeps full-width grid rows and sticky utility tracks aligned with left-pinned leaves', () => {
+    const { container } = render(IrisTable, {
+      props: {
+        columns: [
+          { key: 'a', title: 'A', width: 100, pinned: 'left' },
+          { key: 'b', title: 'B', width: 500 },
+        ],
+        data: rows,
+        seq: true,
+        rowDrag: { onReorder: () => {} },
+        selectable: 'multi',
+      },
+    })
+    const headerRow = container.querySelector('[data-iris-table-header-row]') as HTMLElement
+    const bodyRow = container.querySelector('[data-iris-table-row-key="1"]') as HTMLElement
+    expect(headerRow.style.width).toBe('max-content')
+    expect(headerRow.style.minWidth).toBe('100%')
+    expect(bodyRow.style.width).toBe('max-content')
+    expect(bodyRow.style.minWidth).toBe('100%')
+    expect(header(container, '__drag').style.left).toBe('0px')
+    expect(header(container, '__seq').style.left).toBe('40px')
+    expect(header(container, 'a').style.left).toBe('140px')
+  })
+
   it('projects explicit sides and null through header, body, summary, and sticky offsets', () => {
     const { container } = render(IrisTable, {
       props: {

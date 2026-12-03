@@ -1,5 +1,5 @@
 import { computed, defineComponent, h, watch, type PropType } from 'vue'
-import { createCalendarNav } from '@iris-ui-kit/core'
+import { createCalendarNav } from '@iris-ui-kit/core/viz'
 import {
   buildMonthMatrix,
   clampDate,

@@ -2,7 +2,7 @@ import { afterEach, describe, expect, it, vi } from 'vitest'
 import { render, fireEvent, cleanup } from '@testing-library/svelte'
 import IrisAdminBreadcrumb from './AdminBreadcrumb.svelte'
 import { __resetBreadcrumbStyles } from '../primitives/breadcrumb/styles'
-import type { NavNode } from '@iris-ui-kit/core'
+import type { NavNode } from '@iris-ui-kit/core/admin'
 
 afterEach(() => {
   cleanup()

@@ -1,6 +1,6 @@
 import * as React from 'react'
 import { FormContext } from '@iris-ui-kit/react/form'
-import type { FormStore, FormValues } from '@iris-ui-kit/core'
+import type { FormStore, FormValues } from '@iris-ui-kit/core/form'
 import { createFormBuilder, type FormSchema, type FieldSpec, type FormBuilderConfig } from '../core'
 import { FieldControl } from './fields'
 

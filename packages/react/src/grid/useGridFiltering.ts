@@ -1,5 +1,6 @@
 import * as React from 'react'
-import { filterTableRows, mergeFormFilters, type FilterRule } from '@iris-ui-kit/core'
+import { type FilterRule } from '@iris-ui-kit/core/data'
+import { filterTableRows, mergeFormFilters } from '@iris-ui-kit/core/table'
 import {
   createGridFilteringFeature,
   type GridCore,

@@ -31,7 +31,13 @@ const solid: Options = {
   target: 'es2022',
   tsconfig: 'tsconfig.solid.json',
   ...solidSsrSafeBuild(),
-  external: [...IRIS, 'solid-js', 'solid-js/web', 'solid-js/store'],
+  external: [
+    ...IRIS,
+    'solid-js',
+    'solid-js/web',
+    'solid-js/store',
+    '@iris-ui-kit/plugin-calendar/core',
+  ],
 }
 
 export default defineConfig([main, solid])

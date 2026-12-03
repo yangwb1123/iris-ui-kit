@@ -36,8 +36,8 @@ import {
   type SortState,
   type VirtualizerState,
 } from '@iris-ui-kit/core/grid'
-import type { ExpansionModel } from '@iris-ui-kit/core'
-import type { CellEditState } from '@iris-ui-kit/core'
+import type { ExpansionModel } from '@iris-ui-kit/core/table'
+import type { CellEditState } from '@iris-ui-kit/core/table'
 import { toStore, toStoreSnapshot } from '../useStore'
 import type { Readable } from 'svelte/store'
 import { syncGridColumnsVisibility } from './syncGridColumns.svelte'

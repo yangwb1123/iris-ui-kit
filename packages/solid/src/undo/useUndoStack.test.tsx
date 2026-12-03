@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it } from 'vitest'
 import { render, cleanup } from '@solidjs/testing-library'
-import type { UndoStackOptions } from '@iris-ui-kit/core/undo'
+import type { UndoStackOptions } from '@iris-ui-kit/core/advanced'
 import { useUndoStack } from './useUndoStack'
 
 afterEach(cleanup)

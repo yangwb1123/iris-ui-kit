@@ -1,9 +1,9 @@
 <script lang="ts">
+  import { type SelectionModel } from '@iris-ui-kit/core/table'
   import {
     GRID_SELECTION_CHANGE_EVENT,
     GRID_SORTING_CHANGE_EVENT,
     type GridSortingModel,
-    type SelectionModel,
     type SortState,
   } from '@iris-ui-kit/core/grid'
   import type { Store } from '@iris-ui-kit/core'

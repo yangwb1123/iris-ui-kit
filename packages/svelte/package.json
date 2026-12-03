@@ -1,6 +1,6 @@
 {
   "name": "@iris-ui-kit/svelte",
-  "version": "0.2.5",
+  "version": "0.3.0",
   "description": "Svelte 5 adapter for Iris UI \u2014 thin bridges over @iris-ui-kit/core",
   "license": "MIT",
   "type": "module",
@@ -97,6 +97,22 @@
       "svelte": "./dist/undo/index.js",
       "default": "./dist/undo/index.js"
     },
+    "./package.json": "./package.json",
+    "./cascader": {
+      "types": "./dist/primitives/cascader/index.d.ts",
+      "svelte": "./dist/primitives/cascader/index.js",
+      "default": "./dist/primitives/cascader/index.js"
+    },
+    "./color-picker": {
+      "types": "./dist/primitives/color-picker/index.d.ts",
+      "svelte": "./dist/primitives/color-picker/index.js",
+      "default": "./dist/primitives/color-picker/index.js"
+    },
+    "./month-picker": {
+      "types": "./dist/primitives/month-picker/index.d.ts",
+      "svelte": "./dist/primitives/month-picker/index.js",
+      "default": "./dist/primitives/month-picker/index.js"
+    },
     "./transfer": {
       "types": "./dist/primitives/transfer/index.d.ts",
       "svelte": "./dist/primitives/transfer/index.js",
@@ -141,23 +157,7 @@
       "types": "./dist/table/index.d.ts",
       "svelte": "./dist/table/index.js",
       "default": "./dist/table/index.js"
-    },
-    "./cascader": {
-      "types": "./dist/primitives/cascader/index.d.ts",
-      "svelte": "./dist/primitives/cascader/index.js",
-      "default": "./dist/primitives/cascader/index.js"
-    },
-    "./color-picker": {
-      "types": "./dist/primitives/color-picker/index.d.ts",
-      "svelte": "./dist/primitives/color-picker/index.js",
-      "default": "./dist/primitives/color-picker/index.js"
-    },
-    "./month-picker": {
-      "types": "./dist/primitives/month-picker/index.d.ts",
-      "svelte": "./dist/primitives/month-picker/index.js",
-      "default": "./dist/primitives/month-picker/index.js"
-    },
-    "./package.json": "./package.json"
+    }
   },
   "files": [
     "dist"
@@ -168,7 +168,8 @@
   "scripts": {
     "build": "svelte-package -i src -o dist && node ../../scripts/prune-package-dist.mjs dist && node scripts/fix-esm-extensions.mjs && node scripts/strip-published-comments.mjs",
     "dev": "svelte-package -i src -o dist --watch",
-    "test": "vitest run && vitest run --config vitest.ssr.config.ts",
+    "test": "vitest run && vitest run --config vitest.ssr.config.ts && pnpm test:hydration",
+    "test:hydration": "vitest run --config vitest.hydration.config.ts",
     "typecheck": "svelte-check --tsconfig ./tsconfig.json",
     "lint": "eslint src",
     "clean": "rm -rf dist .turbo .svelte-kit"

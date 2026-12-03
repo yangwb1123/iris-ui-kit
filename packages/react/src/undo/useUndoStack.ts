@@ -1,5 +1,5 @@
 import * as React from 'react'
-import { createUndoStack, type UndoStack, type UndoStackOptions } from '@iris-ui-kit/core/undo'
+import { createUndoStack, type UndoStack, type UndoStackOptions } from '@iris-ui-kit/core/advanced'
 
 /**
  * Module-private helper: wrap a raw UndoStack so that every mutating call

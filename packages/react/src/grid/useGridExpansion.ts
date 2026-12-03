@@ -1,8 +1,7 @@
 import * as React from 'react'
+import { type ExpansionMode, type ExpansionModel } from '@iris-ui-kit/core/table'
 import {
   createGridExpansionFeature,
-  type ExpansionMode,
-  type ExpansionModel,
   type GridCore,
   type GridExpansionKey,
 } from '@iris-ui-kit/core/grid'

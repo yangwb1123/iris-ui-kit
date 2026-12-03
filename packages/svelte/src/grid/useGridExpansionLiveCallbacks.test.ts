@@ -1,7 +1,8 @@
 import { render } from '@testing-library/svelte'
 import { tick } from 'svelte'
 import { describe, expect, it, vi } from 'vitest'
-import type { ExpansionModel, GridCore } from '@iris-ui-kit/core/grid'
+import type { ExpansionModel } from '@iris-ui-kit/core/table'
+import type { GridCore } from '@iris-ui-kit/core/grid'
 import GridExpansionLiveCallbacksHarness from './GridExpansionLiveCallbacksHarness.svelte'
 
 type Row = { id: string }

@@ -1,4 +1,5 @@
 import { createEffect, onCleanup, onMount, type Accessor } from 'solid-js'
+import { type SelectionKey, type SelectionMode, type SelectionModel } from '@iris-ui-kit/core/table'
 import {
   createGridCore,
   createGridEditingFeature,
@@ -18,9 +19,6 @@ import {
   type GridRowsCommitOptions,
   type GridRowsModel,
   type GridRowsTransaction,
-  type SelectionKey,
-  type SelectionMode,
-  type SelectionModel,
 } from '@iris-ui-kit/core/grid'
 import { useStore, useStoreSelector } from '../useStore'
 import { useGridFeature } from './useGridFeature'

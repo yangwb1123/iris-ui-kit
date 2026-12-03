@@ -2,12 +2,12 @@ import { render } from '@testing-library/svelte'
 import { tick } from 'svelte'
 import { describe, expect, it, vi } from 'vitest'
 import { get, type Readable } from 'svelte/store'
+import { type SelectionModel } from '@iris-ui-kit/core/table'
 import {
   type GridCore,
   type GridFilterValues,
   type GridFilteringModel,
   type GridSortingModel,
-  type SelectionModel,
   type SortState,
 } from '@iris-ui-kit/core/grid'
 import GridSelectionControlledHarness from './GridSelectionControlledHarness.svelte'

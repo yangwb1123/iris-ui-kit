@@ -1,4 +1,7 @@
 import { defineConfig } from 'tsup'
+import { execFileSync } from 'node:child_process'
+import { resolve } from 'node:path'
+import process from 'node:process'
 
 export default defineConfig({
   entry: [
@@ -8,6 +11,7 @@ export default defineConfig({
     'src/profile.ts',
     'src/commands.ts',
     'src/notifications.ts',
+    'src/owned-notifications.ts',
     'src/clipboard-history.ts',
     'src/fs.ts',
     'src/undo.ts',
@@ -27,5 +31,12 @@ export default defineConfig({
   sourcemap: true,
   clean: true,
   treeshake: true,
+  minifySyntax: true,
   target: 'es2022',
+  // Preserve consumer PURE metadata as well as public function/class names.
+  onSuccess: async () => {
+    execFileSync(process.execPath, [resolve('../../scripts/compact-published-js.mjs'), 'dist'], {
+      stdio: 'inherit',
+    })
+  },
 })

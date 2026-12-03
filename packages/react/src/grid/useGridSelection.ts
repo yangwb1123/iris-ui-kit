@@ -1,10 +1,6 @@
 import * as React from 'react'
-import {
-  createGridSelectionFeature,
-  type GridCore,
-  type SelectionKey,
-  type SelectionMode,
-} from '@iris-ui-kit/core/grid'
+import { type SelectionKey, type SelectionMode } from '@iris-ui-kit/core/table'
+import { createGridSelectionFeature, type GridCore } from '@iris-ui-kit/core/grid'
 import type { SelectionModel } from '@iris-ui-kit/core/table'
 import { useStore } from '../useStore'
 import { useGridFeature } from './useGridFeature'

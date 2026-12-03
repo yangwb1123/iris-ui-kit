@@ -8,6 +8,7 @@ import {
   type ComputedRef,
   type ShallowRef,
 } from 'vue'
+import { type SelectionModel, type SelectionKey, type SelectionMode } from '@iris-ui-kit/core/table'
 import {
   createGridColumnsFeature,
   createGridCore,
@@ -29,9 +30,6 @@ import {
   type GridRowsCommitOptions,
   type GridRowsModel,
   type GridRowsTransaction,
-  type SelectionModel,
-  type SelectionKey,
-  type SelectionMode,
 } from '@iris-ui-kit/core/grid'
 import type { ExpansionModel } from '@iris-ui-kit/core/table'
 import { useStore, useStoreSelector } from '../useStore'

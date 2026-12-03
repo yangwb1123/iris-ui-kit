@@ -1,4 +1,5 @@
 import { onDestroy, onMount } from 'svelte'
+import { type SelectionKey, type SelectionMode, type SelectionModel } from '@iris-ui-kit/core/table'
 import {
   createGridColumnsFeature,
   createGridCore,
@@ -27,12 +28,9 @@ import {
   type GridRowKey,
   type GridRowsModel,
   type GridRowsTransaction,
-  type SelectionKey,
   type GridSortingModel,
   type GridVirtualModel,
   type GridVirtualRangeChange,
-  type SelectionMode,
-  type SelectionModel,
   type SortState,
   type VirtualizerState,
 } from '@iris-ui-kit/core/grid'

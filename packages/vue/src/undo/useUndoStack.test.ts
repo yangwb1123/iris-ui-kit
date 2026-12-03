@@ -1,7 +1,7 @@
 import { describe, expect, it, vi } from 'vitest'
 import { defineComponent, h, nextTick, watch } from 'vue'
 import { mount } from '@vue/test-utils'
-import type { UndoStackOptions } from '@iris-ui-kit/core/undo'
+import type { UndoStackOptions } from '@iris-ui-kit/core/advanced'
 import { useUndoStack } from './useUndoStack'
 
 /** Mount a probe component that exposes the bridge's reactive state in the DOM. */

@@ -1,6 +1,7 @@
 <script lang="ts">
   import { onMount } from 'svelte'
-  import type { ExpansionModel, GridCore } from '@iris-ui-kit/core/grid'
+  import type { ExpansionModel } from '@iris-ui-kit/core/table'
+  import type { GridCore } from '@iris-ui-kit/core/grid'
   import { useGridCore, useGridExpansion, type UseGridExpansionOptions } from './useGrid'
 
   type Row = { id: string }

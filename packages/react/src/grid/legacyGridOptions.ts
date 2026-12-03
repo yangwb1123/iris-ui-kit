@@ -1,9 +1,5 @@
-import type {
-  GridExpansionKey,
-  GridPaginationChange,
-  GridRowKey,
-  SelectionKey,
-} from '@iris-ui-kit/core/grid'
+import type { SelectionKey } from '@iris-ui-kit/core/table'
+import type { GridExpansionKey, GridPaginationChange, GridRowKey } from '@iris-ui-kit/core/grid'
 import type { GridFilterColumn, UseGridFilteringOptions } from './useGridFiltering'
 import type { UseGridColumnsOptions } from './useGridColumns'
 import type { UseGridExpansionOptions } from './useGridExpansion'

@@ -1,7 +1,7 @@
 import { afterEach, describe, expect, it } from 'vitest'
 import { render, cleanup } from '@testing-library/svelte'
 import { flushSync } from 'svelte'
-import type { UndoStackOptions } from '@iris-ui-kit/core/undo'
+import type { UndoStackOptions } from '@iris-ui-kit/core/advanced'
 import type { useUndoStack } from './useUndoStack.svelte'
 import UndoStackHarness from './UndoStackHarness.svelte'
 

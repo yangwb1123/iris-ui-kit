@@ -11,6 +11,9 @@ export default defineConfig({
   vite: {
     resolve: {
       alias: {
+        '@iris-ui-kit/solid/table': fileURLToPath(
+          new URL('../../packages/solid/src/primitives/table/index.ts', import.meta.url),
+        ),
         '@iris-ui-kit/solid': irisSolidSource,
       },
     },

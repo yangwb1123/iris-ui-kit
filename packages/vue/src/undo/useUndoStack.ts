@@ -1,5 +1,5 @@
 import { shallowRef, type ShallowRef } from 'vue'
-import { createUndoStack, type UndoStack, type UndoStackOptions } from '@iris-ui-kit/core/undo'
+import { createUndoStack, type UndoStack, type UndoStackOptions } from '@iris-ui-kit/core/advanced'
 
 // ─── Helpers ────────────────────────────────────────────────────────────────
 

@@ -1,13 +1,12 @@
 import { get, writable, type Readable } from 'svelte/store'
 import type { ReadonlyStore } from '@iris-ui-kit/core'
+import type { SelectionKey, SelectionModel } from '@iris-ui-kit/core/table'
 import type {
   GridFilteringModel,
   GridFilteringState,
   GridFilterValues,
   GridSortingModel,
   GridSortingState,
-  SelectionKey,
-  SelectionModel,
   SortState,
 } from '@iris-ui-kit/core/grid'
 

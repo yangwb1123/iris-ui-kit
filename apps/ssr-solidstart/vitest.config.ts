@@ -25,7 +25,12 @@ const irisSolidSrc = fileURLToPath(new URL('../../packages/solid/src/index.tsx',
 export default defineConfig({
   plugins: [solid({ ssr: true })],
   resolve: {
-    alias: { '@iris-ui-kit/solid': irisSolidSrc },
+    alias: {
+      '@iris-ui-kit/solid/table': fileURLToPath(
+        new URL('../../packages/solid/src/primitives/table/index.ts', import.meta.url),
+      ),
+      '@iris-ui-kit/solid': irisSolidSrc,
+    },
     // Client (browser) build of solid-js/web so the test's own `hydrate`
     // import is the real DOM hydrator. The in-test SSR server overrides this
     // with the node condition for its own (server) module graph.

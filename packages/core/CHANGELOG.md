@@ -1,5 +1,54 @@
 # @iris-ui-kit/core
 
+## 0.3.0
+
+### Minor Changes
+
+- 598ebee: Split the core barrel into a small base plus domain sub-paths.
+
+  The base `@iris-ui-kit/core` entry now only carries always-needed primitives
+  (store, machine, path, i18n, locale, color, date, schema/state, progress, mask,
+  floating/hover/dismiss/long-press, menu direction, media query, recent filters).
+  Everything else moved to explicit entries:
+
+  - `@iris-ui-kit/core/table`
+  - `@iris-ui-kit/core/grid`
+  - `@iris-ui-kit/core/form`
+  - `@iris-ui-kit/core/data`
+  - `@iris-ui-kit/core/admin`
+  - `@iris-ui-kit/core/viz`
+  - `@iris-ui-kit/core/io`
+  - `@iris-ui-kit/core/advanced`
+
+  This keeps `import { createStore } from '@iris-ui-kit/core'` at ~15KB gzip
+  instead of ~95KB. Consumers must update imports for symbols that moved; the
+  adapter packages have already been migrated internally. 0.x minor is the
+  breaking-change channel here.
+
+- 21bb441: Add the opt-in `@iris-ui-kit/core/owned-notifications` entry with
+  `createOwnedNotificationCenter()`: frozen readonly views, current-snapshot
+  wake-ups for generic framework bridges, bounded import/export and rejection
+  instead of eviction. The legacy `./notifications` factory keeps its writable
+  `store`, copying `list()` and defaults unchanged; no automatic engine selection
+  and no default-consumer migration. This entry is candidate work for the next
+  approved minor line and is not part of the prepared core 0.2.7 release.
+
+### Patch Changes
+
+- 598ebee: Keep pinned columns stable while a table is scrolled horizontally.
+
+  - Rows (header, body, summary, footer, group and detail rows) now span the full
+    column-track width (`max-content` with `min-width: 100%`). Previously the row
+    box was only as wide as the viewport, so a sticky column was clamped by that
+    box near either scroll edge and left/right pinned columns could overlap.
+  - When at least one leaf column is pinned left, the leading utility tracks
+    (row drag, sequence, detail, selection) are now sticky in render order too.
+    They already consumed the pinned offset, but were not themselves pinned, so
+    scrolling left a blank gap before the first pinned column. With no
+    left-pinned leaf nothing becomes sticky.
+  - Core exports `computePinnedLeadingTrackOffsets` as the single offset source;
+    the four adapters only bridge it into their row styles.
+
 ## 0.2.7
 
 ### Patch Changes

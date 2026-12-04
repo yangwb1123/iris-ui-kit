@@ -1,5 +1,18 @@
 # desktop-os
 
+## 0.0.6
+
+### Patch Changes
+
+- Updated dependencies [598ebee]
+- Updated dependencies [598ebee]
+- Updated dependencies [598ebee]
+- Updated dependencies [598ebee]
+- Updated dependencies [21bb441]
+- Updated dependencies [598ebee]
+  - @iris-ui-kit/react@0.5.0
+  - @iris-ui-kit/core@0.3.0
+
 ## 0.0.5
 
 ### Patch Changes

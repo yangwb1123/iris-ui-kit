@@ -1,5 +1,22 @@
 # @iris-ui-kit/plugin-calendar
 
+## 0.1.2
+
+### Patch Changes
+
+- 598ebee: Trim published runtime without changing the API.
+
+  - Svelte: the build now strips comments from `dist` `.svelte`/`.js` files
+    (keeping `svelte-ignore`, `@__PURE__`, license and sourceMappingURL
+    directives). Published payload drops from 307.6KB to 271.4KB gzip.
+  - plugin-calendar: the Solid entry reuses the built `./core` entry instead of
+    inlining a second copy of the calendar core, dropping 16KB → 10KB raw.
+
+- Updated dependencies [598ebee]
+- Updated dependencies [21bb441]
+- Updated dependencies [598ebee]
+  - @iris-ui-kit/core@0.3.0
+
 ## 0.1.1
 
 ### Patch Changes

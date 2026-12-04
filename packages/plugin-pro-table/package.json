@@ -1,6 +1,6 @@
 {
   "name": "@iris-ui-kit/plugin-pro-table",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "vxe-table-style CRUD data table plugin for Iris UI: IrisProTable for react/vue/solid/svelte",
   "license": "MIT",
   "type": "module",

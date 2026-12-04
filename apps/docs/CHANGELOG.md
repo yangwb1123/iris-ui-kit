@@ -1,5 +1,17 @@
 # docs
 
+## 0.0.7
+
+### Patch Changes
+
+- Updated dependencies [598ebee]
+- Updated dependencies [598ebee]
+- Updated dependencies [598ebee]
+- Updated dependencies [598ebee]
+- Updated dependencies [598ebee]
+  - @iris-ui-kit/vue@0.4.0
+  - @iris-ui-kit/theme@0.3.3
+
 ## 0.0.6
 
 ### Patch Changes

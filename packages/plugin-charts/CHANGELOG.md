@@ -1,5 +1,14 @@
 # @iris-ui-kit/plugin-charts
 
+## 0.1.2
+
+### Patch Changes
+
+- Updated dependencies [598ebee]
+- Updated dependencies [21bb441]
+- Updated dependencies [598ebee]
+  - @iris-ui-kit/core@0.3.0
+
 ## 0.1.1
 
 ### Patch Changes

@@ -1,8 +1,8 @@
 {
   "name": "ssr-next",
-  "version": "0.0.5",
+  "version": "0.0.6",
   "private": true,
-  "description": "Next.js App Router smoke app \u2014 the canonical SSR/RSC-compat proof for @iris-ui-kit/react (ROADMAP v3 R14)",
+  "description": "Next.js App Router smoke app — the canonical SSR/RSC-compat proof for @iris-ui-kit/react (ROADMAP v3 R14)",
   "scripts": {
     "dev": "next dev -p 5180",
     "build": "next build",

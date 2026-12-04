@@ -1,5 +1,22 @@
 # cms-svelte
 
+## 0.0.6
+
+### Patch Changes
+
+- Updated dependencies [598ebee]
+- Updated dependencies [598ebee]
+- Updated dependencies [598ebee]
+- Updated dependencies [21bb441]
+- Updated dependencies [598ebee]
+- Updated dependencies [598ebee]
+  - @iris-ui-kit/svelte@0.4.0
+  - @iris-ui-kit/core@0.3.0
+  - @iris-ui-kit/plugin-form-builder@2.0.4
+  - @iris-ui-kit/cms-shared@0.0.4
+  - @iris-ui-kit/plugin-notifications@0.2.2
+  - @iris-ui-kit/plugin-query-builder@0.1.2
+
 ## 0.0.5
 
 ### Patch Changes

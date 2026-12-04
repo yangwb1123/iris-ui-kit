@@ -1,5 +1,97 @@
 # @iris-ui-kit/svelte
 
+## 0.4.0
+
+### Minor Changes
+
+- 598ebee: Move heavy surfaces to `@iris-ui-kit/<framework>/<component>` sub-paths.
+
+  `IrisAdminLayout`, `IrisAdminBreadcrumb`, `IrisAdminTabs`, `useAdminPreferences`
+  and the admin preference types moved to `/admin`; `IrisCascader`,
+  `IrisColorPicker` and `IrisMonthPicker` moved to `/cascader`, `/color-picker`
+  and `/month-picker`; `IrisTransfer`, `IrisCommandPalette`, `IrisTreeSelect`,
+  `IrisCarousel`, `IrisMentions`, `IrisTour`, `IrisMasonry` and `IrisWatermark`
+  moved to their matching sub-paths. `IrisTable` and its table types now live at
+  `/table` only. None are re-exported from the barrel any more.
+
+  ```diff
+  -import { IrisAdminLayout } from '@iris-ui-kit/react'
+  +import { IrisAdminLayout } from '@iris-ui-kit/react/admin'
+  ```
+
+  This keeps the convenience barrel from paying the admin bundle cost for pages
+  that never render the admin shell. The registry templates and `plugin-admin`
+  have been migrated; consumers must update their imports when upgrading.
+
+- 598ebee: Add a managed `viewport` scroll surface to `IrisTable` in all four adapters.
+
+  `viewport: { height?, minHeight?, maxHeight? }` turns the table root into one
+  bounded vertical scroll owner (`overflow: auto`, numbers become px, CSS length
+  strings pass through) and marks it with `data-iris-viewport`. Loading, empty and
+  error rows therefore share the same sized surface as data, and pinned columns
+  stick against the root scroller itself. Defaults off; when `virtualScroll` is
+  set the virtual scroller already owns the height and the option is ignored, so
+  the two height owners can never compete.
+
+  The same release adds `stickyHeader` / `stickyFooter`. Each pins the corresponding
+  row to the table's scroll surface (header `top: 0`, summary `bottom: 0`) with a
+  surface background and z-index above pinned cells, so the identity columns and
+  the header/footer stay visible together. Both default off.
+
+### Patch Changes
+
+- 598ebee: Split the core barrel into a small base plus domain sub-paths.
+
+  The base `@iris-ui-kit/core` entry now only carries always-needed primitives
+  (store, machine, path, i18n, locale, color, date, schema/state, progress, mask,
+  floating/hover/dismiss/long-press, menu direction, media query, recent filters).
+  Everything else moved to explicit entries:
+
+  - `@iris-ui-kit/core/table`
+  - `@iris-ui-kit/core/grid`
+  - `@iris-ui-kit/core/form`
+  - `@iris-ui-kit/core/data`
+  - `@iris-ui-kit/core/admin`
+  - `@iris-ui-kit/core/viz`
+  - `@iris-ui-kit/core/io`
+  - `@iris-ui-kit/core/advanced`
+
+  This keeps `import { createStore } from '@iris-ui-kit/core'` at ~15KB gzip
+  instead of ~95KB. Consumers must update imports for symbols that moved; the
+  adapter packages have already been migrated internally. 0.x minor is the
+  breaking-change channel here.
+
+- 598ebee: Keep pinned columns stable while a table is scrolled horizontally.
+
+  - Rows (header, body, summary, footer, group and detail rows) now span the full
+    column-track width (`max-content` with `min-width: 100%`). Previously the row
+    box was only as wide as the viewport, so a sticky column was clamped by that
+    box near either scroll edge and left/right pinned columns could overlap.
+  - When at least one leaf column is pinned left, the leading utility tracks
+    (row drag, sequence, detail, selection) are now sticky in render order too.
+    They already consumed the pinned offset, but were not themselves pinned, so
+    scrolling left a blank gap before the first pinned column. With no
+    left-pinned leaf nothing becomes sticky.
+  - Core exports `computePinnedLeadingTrackOffsets` as the single offset source;
+    the four adapters only bridge it into their row styles.
+
+- 598ebee: Trim published runtime without changing the API.
+
+  - Svelte: the build now strips comments from `dist` `.svelte`/`.js` files
+    (keeping `svelte-ignore`, `@__PURE__`, license and sourceMappingURL
+    directives). Published payload drops from 307.6KB to 271.4KB gzip.
+  - plugin-calendar: the Solid entry reuses the built `./core` entry instead of
+    inlining a second copy of the calendar core, dropping 16KB → 10KB raw.
+
+- Updated dependencies [598ebee]
+- Updated dependencies [598ebee]
+- Updated dependencies [21bb441]
+- Updated dependencies [598ebee]
+  - @iris-ui-kit/core@0.3.0
+  - @iris-ui-kit/icons@0.4.0
+  - @iris-ui-kit/skins@0.1.3
+  - @iris-ui-kit/theme@0.3.3
+
 ## 0.3.0
 
 ### Minor Changes

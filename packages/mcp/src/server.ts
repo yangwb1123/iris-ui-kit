@@ -298,7 +298,7 @@ server.registerTool(
         .optional()
         .describe('Optional: also check the component is available in this framework'),
       props: z
-        .record(z.string())
+        .record(z.string(), z.string())
         .optional()
         .describe('prop name → value (as written), e.g. { "variant": "solid", "size": "md" }'),
     },

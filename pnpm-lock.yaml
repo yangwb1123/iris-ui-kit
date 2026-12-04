@@ -64,7 +64,7 @@ overrides:
   typescript: 5.9.3
   undici: 7.30.1
   vinxi: 0.5.11
-  vite: 6.4.5
+  vite: 8.4.1
   '@hono/node-server': 2.1.6
   glob: 14.0.7
   qs: 6.16.1
@@ -72,6 +72,7 @@ overrides:
   vitepress: 1.6.4
   vue: 3.5.42
   '@testing-library/svelte': 5.4.2
+  '@sveltejs/vite-plugin-svelte': 7.3.3
 
 packageExtensionsChecksum: sha256-sVyoLTvCDvfTya6+KcysPm4CIw/aVC839Dyx7VBLUes=
 
@@ -173,7 +174,7 @@ importers:
         version: 8.66.0(eslint@9.39.4(jiti@2.7.0))(typescript@5.9.3)
       vitest:
         specifier: 4.1.11
-        version: 4.1.11(@types/node@20.19.41)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@6.4.5(@types/node@20.19.41)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.48.0)(yaml@2.9.0))
+        version: 4.1.11(@types/node@20.19.41)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@8.4.1(@types/node@20.19.41)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.48.0)(yaml@2.9.0))
       vue:
         specifier: 3.5.42
         version: 3.5.42(typescript@5.9.3)
@@ -204,7 +205,7 @@ importers:
         version: 18.3.7(@types/react@18.3.29)
       '@vitejs/plugin-react':
         specifier: ^4.3.4
-        version: 4.7.0(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+        version: 4.7.0(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       jsdom:
         specifier: 25.0.1
         version: 25.0.1
@@ -212,11 +213,11 @@ importers:
         specifier: 5.9.3
         version: 5.9.3
       vite:
-        specifier: 6.4.5
-        version: 6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)
+        specifier: 8.4.1
+        version: 8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)
       vitest:
         specifier: 4.1.11
-        version: 4.1.11(@types/node@24.13.2)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+        version: 4.1.11(@types/node@24.13.2)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
 
   apps/cms:
     dependencies:
@@ -247,10 +248,10 @@ importers:
         version: 1.62.1
       '@vitejs/plugin-vue':
         specifier: ^5.2.1
-        version: 5.2.4(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.42(typescript@5.9.3))
+        version: 5.2.4(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.42(typescript@5.9.3))
       vite:
-        specifier: 6.4.5
-        version: 6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)
+        specifier: 8.4.1
+        version: 8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)
       vue-tsc:
         specifier: ^2.1.10
         version: 2.2.12(typescript@5.9.3)
@@ -302,10 +303,10 @@ importers:
         version: 18.3.7(@types/react@18.3.29)
       '@vitejs/plugin-react':
         specifier: ^4.3.4
-        version: 4.7.0(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+        version: 4.7.0(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       vite:
-        specifier: 6.4.5
-        version: 6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)
+        specifier: 8.4.1
+        version: 8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)
 
   apps/cms-shared:
     dependencies:
@@ -315,7 +316,7 @@ importers:
     devDependencies:
       vitest:
         specifier: 4.1.11
-        version: 4.1.11(@types/node@24.13.2)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+        version: 4.1.11(@types/node@24.13.2)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
 
   apps/cms-solid:
     dependencies:
@@ -345,11 +346,11 @@ importers:
         specifier: ^1.49.1
         version: 1.62.1
       vite:
-        specifier: 6.4.5
-        version: 6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)
+        specifier: 8.4.1
+        version: 8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)
       vite-plugin-solid:
         specifier: ^2.11.0
-        version: 2.11.12(@testing-library/jest-dom@6.9.1)(solid-js@1.9.13)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+        version: 2.11.12(@testing-library/jest-dom@6.9.1)(solid-js@1.9.13)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
 
   apps/cms-svelte:
     dependencies:
@@ -382,14 +383,14 @@ importers:
         specifier: ^1.49.1
         version: 1.62.1
       '@sveltejs/vite-plugin-svelte':
-        specifier: ^4.0.4
-        version: 4.0.4(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+        specifier: 7.3.3
+        version: 7.3.3(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       svelte-check:
         specifier: ^4.1.1
         version: 4.5.0(picomatch@4.0.7)(svelte@5.57.1(@typescript-eslint/types@8.66.0))(typescript@5.9.3)
       vite:
-        specifier: 6.4.5
-        version: 6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)
+        specifier: 8.4.1
+        version: 8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)
 
   apps/desktop:
     devDependencies:
@@ -432,16 +433,16 @@ importers:
         version: 18.3.7(@types/react@18.3.29)
       '@vitejs/plugin-react':
         specifier: ^4.3.4
-        version: 4.7.0(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+        version: 4.7.0(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       jsdom:
         specifier: ^25.0.1
         version: 25.0.1
       vite:
-        specifier: 6.4.5
-        version: 6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)
+        specifier: 8.4.1
+        version: 8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)
       vitest:
         specifier: 4.1.11
-        version: 4.1.11(@types/node@24.13.2)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+        version: 4.1.11(@types/node@24.13.2)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
 
   apps/desktop-os-solid:
     dependencies:
@@ -465,14 +466,14 @@ importers:
         specifier: ^25.0.1
         version: 25.0.1
       vite:
-        specifier: 6.4.5
-        version: 6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)
+        specifier: 8.4.1
+        version: 8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)
       vite-plugin-solid:
         specifier: ^2.11.0
-        version: 2.11.12(@testing-library/jest-dom@6.9.1)(solid-js@1.9.13)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+        version: 2.11.12(@testing-library/jest-dom@6.9.1)(solid-js@1.9.13)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       vitest:
         specifier: 4.1.11
-        version: 4.1.11(@types/node@24.13.2)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+        version: 4.1.11(@types/node@24.13.2)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
 
   apps/desktop-os-svelte:
     dependencies:
@@ -493,8 +494,8 @@ importers:
         version: 5.57.1(@typescript-eslint/types@8.66.0)
     devDependencies:
       '@sveltejs/vite-plugin-svelte':
-        specifier: ^4.0.4
-        version: 4.0.4(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+        specifier: 7.3.3
+        version: 7.3.3(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       jsdom:
         specifier: ^25.0.1
         version: 25.0.1
@@ -502,11 +503,11 @@ importers:
         specifier: ^4.1.1
         version: 4.5.0(picomatch@4.0.7)(svelte@5.57.1(@typescript-eslint/types@8.66.0))(typescript@5.9.3)
       vite:
-        specifier: 6.4.5
-        version: 6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)
+        specifier: 8.4.1
+        version: 8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)
       vitest:
         specifier: 4.1.11
-        version: 4.1.11(@types/node@24.13.2)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+        version: 4.1.11(@types/node@24.13.2)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
 
   apps/desktop-os-vue:
     dependencies:
@@ -528,16 +529,16 @@ importers:
     devDependencies:
       '@vitejs/plugin-vue':
         specifier: ^5.2.1
-        version: 5.2.4(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.42(typescript@5.9.3))
+        version: 5.2.4(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.42(typescript@5.9.3))
       jsdom:
         specifier: ^25.0.1
         version: 25.0.1
       vite:
-        specifier: 6.4.5
-        version: 6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)
+        specifier: 8.4.1
+        version: 8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)
       vitest:
         specifier: 4.1.11
-        version: 4.1.11(@types/node@24.13.2)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+        version: 4.1.11(@types/node@24.13.2)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       vue-tsc:
         specifier: ^2.1.10
         version: 2.2.12(typescript@5.9.3)
@@ -568,8 +569,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/svelte
       '@sveltejs/vite-plugin-svelte':
-        specifier: ^4.0.4
-        version: 4.0.4(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+        specifier: 7.3.3
+        version: 7.3.3(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       react:
         specifier: ^18.3.1
         version: 18.3.1
@@ -584,7 +585,7 @@ importers:
         version: 5.57.1(@typescript-eslint/types@8.66.0)
       vitepress:
         specifier: 1.6.4
-        version: 1.6.4(@algolia/client-search@5.52.1)(@types/node@24.13.2)(@types/react@18.3.29)(fuse.js@7.5.0)(jiti@2.7.0)(lightningcss@1.33.0)(postcss@8.5.23)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(search-insights@2.17.3)(terser@5.51.4)(typescript@5.9.3)(yaml@2.9.0)
+        version: 1.6.4(@algolia/client-search@5.52.1)(@types/node@24.13.2)(@types/react@18.3.29)(esbuild@0.25.0)(fuse.js@7.5.0)(jiti@2.7.0)(postcss@8.5.23)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(search-insights@2.17.3)(terser@5.51.4)(typescript@5.9.3)(yaml@2.9.0)
       vue:
         specifier: 3.5.42
         version: 3.5.42(typescript@5.9.3)
@@ -615,10 +616,10 @@ importers:
     devDependencies:
       '@vitejs/plugin-vue':
         specifier: ^5.2.1
-        version: 5.2.4(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.42(typescript@5.9.3))
+        version: 5.2.4(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.42(typescript@5.9.3))
       vite:
-        specifier: 6.4.5
-        version: 6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)
+        specifier: 8.4.1
+        version: 8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)
       vue-tsc:
         specifier: ^2.1.10
         version: 2.2.12(typescript@5.9.3)
@@ -676,10 +677,10 @@ importers:
         version: 18.3.7(@types/react@18.3.29)
       '@vitejs/plugin-react':
         specifier: ^4.3.4
-        version: 4.7.0(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+        version: 4.7.0(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       vite:
-        specifier: 6.4.5
-        version: 6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)
+        specifier: 8.4.1
+        version: 8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)
 
   apps/ssr-next:
     dependencies:
@@ -734,7 +735,7 @@ importers:
         version: link:../../packages/vue
       nuxt:
         specifier: 3.21.11
-        version: 3.21.11(@oxc-project/types@0.160.0)(@parcel/watcher@2.5.6)(@types/node@24.13.2)(@vue/compiler-sfc@3.5.42)(acorn@8.18.0)(cac@6.7.14)(commander@13.1.0)(confbox@0.3.2)(db0@0.3.4)(dotenv@17.4.2)(esbuild@0.25.0)(eslint@9.39.4(jiti@2.7.0))(giget@3.3.1)(ioredis@5.11.1)(lightningcss@1.33.0)(magicast@0.5.5)(optionator@0.9.4)(rolldown@1.3.4)(rollup-plugin-visualizer@7.3.0(rolldown@1.3.4)(rollup@4.69.3))(rollup@4.69.3)(srvx@0.11.22)(terser@5.51.4)(typescript@5.9.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))(vue-tsc@2.2.12(typescript@5.9.3))(yaml@2.9.0)
+        version: 3.21.11(@oxc-project/types@0.160.0)(@parcel/watcher@2.5.6)(@types/node@24.13.2)(@vue/compiler-sfc@3.5.42)(acorn@8.18.0)(cac@6.7.14)(commander@13.1.0)(confbox@0.3.2)(db0@0.3.4)(dotenv@17.4.2)(esbuild@0.25.0)(eslint@9.39.4(jiti@2.7.0))(giget@3.3.1)(ioredis@5.11.1)(magicast@0.5.5)(optionator@0.9.4)(rolldown@1.3.4)(rollup-plugin-visualizer@7.3.0(rolldown@1.3.4)(rollup@4.69.3))(rollup@4.69.3)(srvx@0.11.22)(terser@5.51.4)(typescript@5.9.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vue-tsc@2.2.12(typescript@5.9.3))(yaml@2.9.0)
       vue:
         specifier: 3.5.42
         version: 3.5.42(typescript@5.9.3)
@@ -768,20 +769,20 @@ importers:
         version: 0.16.1(solid-js@1.9.13)
       '@solidjs/start':
         specifier: ^1.1.0
-        version: 1.3.2(@testing-library/jest-dom@6.9.1)(solid-js@1.9.13)(vinxi@0.5.11(@parcel/watcher@2.5.6)(@types/node@24.13.2)(db0@0.3.4)(encoding@0.1.13)(ioredis@5.11.1)(jiti@2.7.0)(lightningcss@1.33.0)(oxc-parser@0.143.0)(rolldown@1.3.4)(srvx@1.0.8)(terser@5.51.4)(yaml@2.9.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+        version: 1.3.2(@testing-library/jest-dom@6.9.1)(solid-js@1.9.13)(vinxi@0.5.11(@parcel/watcher@2.5.6)(@types/node@24.13.2)(db0@0.3.4)(encoding@0.1.13)(ioredis@5.11.1)(jiti@2.7.0)(oxc-parser@0.143.0)(rolldown@1.3.4)(srvx@1.0.8)(terser@5.51.4)(yaml@2.9.0))(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       solid-js:
         specifier: ^1.9.0
         version: 1.9.13
       vinxi:
         specifier: 0.5.11
-        version: 0.5.11(@parcel/watcher@2.5.6)(@types/node@24.13.2)(db0@0.3.4)(encoding@0.1.13)(ioredis@5.11.1)(jiti@2.7.0)(lightningcss@1.33.0)(oxc-parser@0.143.0)(rolldown@1.3.4)(srvx@1.0.8)(terser@5.51.4)(yaml@2.9.0)
+        version: 0.5.11(@parcel/watcher@2.5.6)(@types/node@24.13.2)(db0@0.3.4)(encoding@0.1.13)(ioredis@5.11.1)(jiti@2.7.0)(oxc-parser@0.143.0)(rolldown@1.3.4)(srvx@1.0.8)(terser@5.51.4)(yaml@2.9.0)
     devDependencies:
       typescript:
         specifier: 5.9.3
         version: 5.9.3
       vite-plugin-solid:
         specifier: ^2.11.0
-        version: 2.11.12(@testing-library/jest-dom@6.9.1)(solid-js@1.9.13)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+        version: 2.11.12(@testing-library/jest-dom@6.9.1)(solid-js@1.9.13)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
 
   apps/ssr-sveltekit:
     dependencies:
@@ -799,20 +800,20 @@ importers:
         version: link:../../packages/tokens
       '@sveltejs/kit':
         specifier: 2.70.2
-        version: 2.70.2(@sveltejs/vite-plugin-svelte@5.1.1(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)))(svelte@5.57.1(@typescript-eslint/types@8.66.0))(typescript@5.9.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+        version: 2.70.2(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)))(svelte@5.57.1(@typescript-eslint/types@8.66.0))(typescript@5.9.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       '@sveltejs/vite-plugin-svelte':
-        specifier: ^5.0.0
-        version: 5.1.1(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+        specifier: 7.3.3
+        version: 7.3.3(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       svelte:
         specifier: 5.57.1
         version: 5.57.1(@typescript-eslint/types@8.66.0)
       vite:
-        specifier: 6.4.5
-        version: 6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)
+        specifier: 8.4.1
+        version: 8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)
     devDependencies:
       '@sveltejs/adapter-node':
         specifier: ^5.5.7
-        version: 5.5.8(@sveltejs/kit@2.70.2(@sveltejs/vite-plugin-svelte@5.1.1(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)))(svelte@5.57.1(@typescript-eslint/types@8.66.0))(typescript@5.9.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)))
+        version: 5.5.8(@sveltejs/kit@2.70.2(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)))(svelte@5.57.1(@typescript-eslint/types@8.66.0))(typescript@5.9.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)))
       svelte-check:
         specifier: ^4.1.0
         version: 4.5.0(picomatch@4.0.7)(svelte@5.57.1(@typescript-eslint/types@8.66.0))(typescript@5.9.3)
@@ -852,10 +853,10 @@ importers:
         version: 18.3.7(@types/react@18.3.29)
       '@vitejs/plugin-react':
         specifier: ^4.3.4
-        version: 4.7.0(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+        version: 4.7.0(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       vite:
-        specifier: 6.4.5
-        version: 6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)
+        specifier: 8.4.1
+        version: 8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)
 
   packages/cli:
     dependencies:
@@ -936,8 +937,8 @@ importers:
         specifier: ^2.3.7
         version: 2.5.8(svelte@5.57.1(@typescript-eslint/types@8.66.0))(typescript@5.9.3)
       '@sveltejs/vite-plugin-svelte':
-        specifier: ^4.0.4
-        version: 4.0.4(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+        specifier: 7.3.3
+        version: 7.3.3(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       '@testing-library/jest-dom':
         specifier: ^6.6.3
         version: 6.9.1
@@ -946,7 +947,7 @@ importers:
         version: 16.3.2(@testing-library/dom@10.4.1)(@types/react-dom@18.3.7(@types/react@18.3.29))(@types/react@18.3.29)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@testing-library/svelte':
         specifier: 5.4.2
-        version: 5.4.2(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))(vitest@4.1.12(@types/node@24.13.2)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)))
+        version: 5.4.2(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vitest@4.1.12(@types/node@24.13.2)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)))
       '@types/react':
         specifier: ^18.3.0
         version: 18.3.29
@@ -982,7 +983,7 @@ importers:
         version: 8.5.0(jiti@2.7.0)(postcss@8.5.23)(typescript@5.9.3)(yaml@2.9.0)
       vite-plugin-solid:
         specifier: ^2.11.0
-        version: 2.11.12(@testing-library/jest-dom@6.9.1)(solid-js@1.9.13)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+        version: 2.11.12(@testing-library/jest-dom@6.9.1)(solid-js@1.9.13)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       vue:
         specifier: 3.5.42
         version: 3.5.42(typescript@5.9.3)
@@ -1000,8 +1001,8 @@ importers:
         specifier: ^2.3.7
         version: 2.5.8(svelte@5.57.1(@typescript-eslint/types@8.66.0))(typescript@5.9.3)
       '@sveltejs/vite-plugin-svelte':
-        specifier: ^4.0.4
-        version: 4.0.4(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+        specifier: 7.3.3
+        version: 7.3.3(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       '@testing-library/jest-dom':
         specifier: ^6.6.3
         version: 6.9.1
@@ -1010,7 +1011,7 @@ importers:
         version: 16.3.2(@testing-library/dom@10.4.1)(@types/react-dom@18.3.7(@types/react@18.3.29))(@types/react@18.3.29)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@testing-library/svelte':
         specifier: 5.4.2
-        version: 5.4.2(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))(vitest@4.1.12(@types/node@24.13.2)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)))
+        version: 5.4.2(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vitest@4.1.12(@types/node@24.13.2)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)))
       '@types/react':
         specifier: ^18.3.0
         version: 18.3.29
@@ -1046,7 +1047,7 @@ importers:
         version: 8.5.0(jiti@2.7.0)(postcss@8.5.23)(typescript@5.9.3)(yaml@2.9.0)
       vite-plugin-solid:
         specifier: ^2.11.0
-        version: 2.11.12(@testing-library/jest-dom@6.9.1)(solid-js@1.9.13)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+        version: 2.11.12(@testing-library/jest-dom@6.9.1)(solid-js@1.9.13)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       vue:
         specifier: 3.5.42
         version: 3.5.42(typescript@5.9.3)
@@ -1064,8 +1065,8 @@ importers:
         specifier: ^2.3.7
         version: 2.5.8(svelte@5.57.1(@typescript-eslint/types@8.66.0))(typescript@5.9.3)
       '@sveltejs/vite-plugin-svelte':
-        specifier: ^4.0.4
-        version: 4.0.4(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+        specifier: 7.3.3
+        version: 7.3.3(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       '@testing-library/jest-dom':
         specifier: ^6.6.3
         version: 6.9.1
@@ -1074,7 +1075,7 @@ importers:
         version: 16.3.2(@testing-library/dom@10.4.1)(@types/react-dom@18.3.7(@types/react@18.3.29))(@types/react@18.3.29)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@testing-library/svelte':
         specifier: 5.4.2
-        version: 5.4.2(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))(vitest@4.1.12(@types/node@24.13.2)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)))
+        version: 5.4.2(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vitest@4.1.12(@types/node@24.13.2)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)))
       '@types/react':
         specifier: ^18.3.0
         version: 18.3.29
@@ -1110,7 +1111,7 @@ importers:
         version: 8.5.0(jiti@2.7.0)(postcss@8.5.23)(typescript@5.9.3)(yaml@2.9.0)
       vite-plugin-solid:
         specifier: ^2.11.0
-        version: 2.11.12(@testing-library/jest-dom@6.9.1)(solid-js@1.9.13)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+        version: 2.11.12(@testing-library/jest-dom@6.9.1)(solid-js@1.9.13)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       vue:
         specifier: 3.5.42
         version: 3.5.42(typescript@5.9.3)
@@ -1128,8 +1129,8 @@ importers:
         specifier: ^2.3.7
         version: 2.5.8(svelte@5.57.1(@typescript-eslint/types@8.66.0))(typescript@5.9.3)
       '@sveltejs/vite-plugin-svelte':
-        specifier: ^4.0.4
-        version: 4.0.4(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+        specifier: 7.3.3
+        version: 7.3.3(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       '@testing-library/jest-dom':
         specifier: ^6.6.3
         version: 6.9.1
@@ -1138,7 +1139,7 @@ importers:
         version: 16.3.2(@testing-library/dom@10.4.1)(@types/react-dom@18.3.7(@types/react@18.3.29))(@types/react@18.3.29)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@testing-library/svelte':
         specifier: 5.4.2
-        version: 5.4.2(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))(vitest@4.1.12(@types/node@24.13.2)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)))
+        version: 5.4.2(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vitest@4.1.12(@types/node@24.13.2)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)))
       '@types/react':
         specifier: ^18.3.0
         version: 18.3.29
@@ -1174,7 +1175,7 @@ importers:
         version: 8.5.0(jiti@2.7.0)(postcss@8.5.23)(typescript@5.9.3)(yaml@2.9.0)
       vite-plugin-solid:
         specifier: ^2.11.0
-        version: 2.11.12(@testing-library/jest-dom@6.9.1)(solid-js@1.9.13)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+        version: 2.11.12(@testing-library/jest-dom@6.9.1)(solid-js@1.9.13)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       vue:
         specifier: 3.5.42
         version: 3.5.42(typescript@5.9.3)
@@ -1228,8 +1229,8 @@ importers:
         specifier: ^2.3.7
         version: 2.5.8(svelte@5.57.1(@typescript-eslint/types@8.66.0))(typescript@5.9.3)
       '@sveltejs/vite-plugin-svelte':
-        specifier: ^4.0.4
-        version: 4.0.4(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+        specifier: 7.3.3
+        version: 7.3.3(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       '@testing-library/jest-dom':
         specifier: ^6.6.3
         version: 6.9.1
@@ -1238,7 +1239,7 @@ importers:
         version: 16.3.2(@testing-library/dom@10.4.1)(@types/react-dom@18.3.7(@types/react@18.3.29))(@types/react@18.3.29)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@testing-library/svelte':
         specifier: 5.4.2
-        version: 5.4.2(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))(vitest@4.1.12(@types/node@24.13.2)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)))
+        version: 5.4.2(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vitest@4.1.12(@types/node@24.13.2)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)))
       '@types/react':
         specifier: ^18.3.0
         version: 18.3.29
@@ -1274,7 +1275,7 @@ importers:
         version: 8.5.0(jiti@2.7.0)(postcss@8.5.23)(typescript@5.9.3)(yaml@2.9.0)
       vite-plugin-solid:
         specifier: ^2.11.0
-        version: 2.11.12(@testing-library/jest-dom@6.9.1)(solid-js@1.9.13)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+        version: 2.11.12(@testing-library/jest-dom@6.9.1)(solid-js@1.9.13)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       vue:
         specifier: 3.5.42
         version: 3.5.42(typescript@5.9.3)
@@ -1304,8 +1305,8 @@ importers:
         specifier: ^2.3.7
         version: 2.5.8(svelte@5.57.1(@typescript-eslint/types@8.66.0))(typescript@5.9.3)
       '@sveltejs/vite-plugin-svelte':
-        specifier: ^4.0.4
-        version: 4.0.4(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+        specifier: 7.3.3
+        version: 7.3.3(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       '@testing-library/jest-dom':
         specifier: ^6.6.3
         version: 6.9.1
@@ -1314,7 +1315,7 @@ importers:
         version: 16.3.2(@testing-library/dom@10.4.1)(@types/react-dom@18.3.7(@types/react@18.3.29))(@types/react@18.3.29)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@testing-library/svelte':
         specifier: 5.4.2
-        version: 5.4.2(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))(vitest@4.1.12(@types/node@24.13.2)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)))
+        version: 5.4.2(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vitest@4.1.12(@types/node@24.13.2)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)))
       '@types/react':
         specifier: ^18.3.0
         version: 18.3.29
@@ -1350,7 +1351,7 @@ importers:
         version: 8.5.0(jiti@2.7.0)(postcss@8.5.23)(typescript@5.9.3)(yaml@2.9.0)
       vite-plugin-solid:
         specifier: ^2.11.0
-        version: 2.11.12(@testing-library/jest-dom@6.9.1)(solid-js@1.9.13)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+        version: 2.11.12(@testing-library/jest-dom@6.9.1)(solid-js@1.9.13)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       vue:
         specifier: 3.5.42
         version: 3.5.42(typescript@5.9.3)
@@ -1368,8 +1369,8 @@ importers:
         specifier: ^2.3.7
         version: 2.5.8(svelte@5.57.1(@typescript-eslint/types@8.66.0))(typescript@5.9.3)
       '@sveltejs/vite-plugin-svelte':
-        specifier: ^4.0.4
-        version: 4.0.4(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+        specifier: 7.3.3
+        version: 7.3.3(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       '@testing-library/jest-dom':
         specifier: ^6.6.3
         version: 6.9.1
@@ -1378,7 +1379,7 @@ importers:
         version: 16.3.2(@testing-library/dom@10.4.1)(@types/react-dom@18.3.7(@types/react@18.3.29))(@types/react@18.3.29)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@testing-library/svelte':
         specifier: 5.4.2
-        version: 5.4.2(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))(vitest@4.1.12(@types/node@24.13.2)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)))
+        version: 5.4.2(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vitest@4.1.12(@types/node@24.13.2)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)))
       '@types/react':
         specifier: ^18.3.0
         version: 18.3.29
@@ -1414,7 +1415,7 @@ importers:
         version: 8.5.0(jiti@2.7.0)(postcss@8.5.23)(typescript@5.9.3)(yaml@2.9.0)
       vite-plugin-solid:
         specifier: ^2.11.0
-        version: 2.11.12(@testing-library/jest-dom@6.9.1)(solid-js@1.9.13)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+        version: 2.11.12(@testing-library/jest-dom@6.9.1)(solid-js@1.9.13)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       vue:
         specifier: 3.5.42
         version: 3.5.42(typescript@5.9.3)
@@ -1438,8 +1439,8 @@ importers:
         specifier: ^2.3.7
         version: 2.5.8(svelte@5.57.1(@typescript-eslint/types@8.66.0))(typescript@5.9.3)
       '@sveltejs/vite-plugin-svelte':
-        specifier: ^4.0.4
-        version: 4.0.4(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+        specifier: 7.3.3
+        version: 7.3.3(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       '@testing-library/jest-dom':
         specifier: ^6.6.3
         version: 6.9.1
@@ -1448,7 +1449,7 @@ importers:
         version: 16.3.2(@testing-library/dom@10.4.1)(@types/react-dom@18.3.7(@types/react@18.3.29))(@types/react@18.3.29)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@testing-library/svelte':
         specifier: 5.4.2
-        version: 5.4.2(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))(vitest@4.1.12(@types/node@24.13.2)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)))
+        version: 5.4.2(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vitest@4.1.12(@types/node@24.13.2)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)))
       '@types/react':
         specifier: ^18.3.0
         version: 18.3.29
@@ -1484,7 +1485,7 @@ importers:
         version: 8.5.0(jiti@2.7.0)(postcss@8.5.23)(typescript@5.9.3)(yaml@2.9.0)
       vite-plugin-solid:
         specifier: ^2.11.0
-        version: 2.11.12(@testing-library/jest-dom@6.9.1)(solid-js@1.9.13)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+        version: 2.11.12(@testing-library/jest-dom@6.9.1)(solid-js@1.9.13)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       vue:
         specifier: 3.5.42
         version: 3.5.42(typescript@5.9.3)
@@ -1502,8 +1503,8 @@ importers:
         specifier: ^2.3.7
         version: 2.5.8(svelte@5.57.1(@typescript-eslint/types@8.66.0))(typescript@5.9.3)
       '@sveltejs/vite-plugin-svelte':
-        specifier: ^4.0.4
-        version: 4.0.4(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+        specifier: 7.3.3
+        version: 7.3.3(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       '@testing-library/jest-dom':
         specifier: ^6.6.3
         version: 6.9.1
@@ -1512,7 +1513,7 @@ importers:
         version: 16.3.2(@testing-library/dom@10.4.1)(@types/react-dom@18.3.7(@types/react@18.3.29))(@types/react@18.3.29)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@testing-library/svelte':
         specifier: 5.4.2
-        version: 5.4.2(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))(vitest@4.1.12(@types/node@24.13.2)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)))
+        version: 5.4.2(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vitest@4.1.12(@types/node@24.13.2)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)))
       '@types/react':
         specifier: ^18.3.0
         version: 18.3.29
@@ -1548,7 +1549,7 @@ importers:
         version: 8.5.0(jiti@2.7.0)(postcss@8.5.23)(typescript@5.9.3)(yaml@2.9.0)
       vite-plugin-solid:
         specifier: ^2.11.0
-        version: 2.11.12(@testing-library/jest-dom@6.9.1)(solid-js@1.9.13)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+        version: 2.11.12(@testing-library/jest-dom@6.9.1)(solid-js@1.9.13)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       vue:
         specifier: 3.5.42
         version: 3.5.42(typescript@5.9.3)
@@ -1566,8 +1567,8 @@ importers:
         specifier: ^2.3.7
         version: 2.5.8(svelte@5.57.1(@typescript-eslint/types@8.66.0))(typescript@5.9.3)
       '@sveltejs/vite-plugin-svelte':
-        specifier: ^4.0.4
-        version: 4.0.4(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+        specifier: 7.3.3
+        version: 7.3.3(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       '@testing-library/jest-dom':
         specifier: ^6.6.3
         version: 6.9.1
@@ -1576,7 +1577,7 @@ importers:
         version: 16.3.2(@testing-library/dom@10.4.1)(@types/react-dom@18.3.7(@types/react@18.3.29))(@types/react@18.3.29)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@testing-library/svelte':
         specifier: 5.4.2
-        version: 5.4.2(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))(vitest@4.1.12(@types/node@24.13.2)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)))
+        version: 5.4.2(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vitest@4.1.12(@types/node@24.13.2)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)))
       '@types/react':
         specifier: ^18.3.0
         version: 18.3.29
@@ -1612,7 +1613,7 @@ importers:
         version: 8.5.0(jiti@2.7.0)(postcss@8.5.23)(typescript@5.9.3)(yaml@2.9.0)
       vite-plugin-solid:
         specifier: ^2.11.0
-        version: 2.11.12(@testing-library/jest-dom@6.9.1)(solid-js@1.9.13)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+        version: 2.11.12(@testing-library/jest-dom@6.9.1)(solid-js@1.9.13)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       vue:
         specifier: 3.5.42
         version: 3.5.42(typescript@5.9.3)
@@ -1630,8 +1631,8 @@ importers:
         specifier: ^2.3.7
         version: 2.5.8(svelte@5.57.1(@typescript-eslint/types@8.66.0))(typescript@5.9.3)
       '@sveltejs/vite-plugin-svelte':
-        specifier: ^4.0.4
-        version: 4.0.4(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+        specifier: 7.3.3
+        version: 7.3.3(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       '@testing-library/jest-dom':
         specifier: ^6.6.3
         version: 6.9.1
@@ -1640,7 +1641,7 @@ importers:
         version: 16.3.2(@testing-library/dom@10.4.1)(@types/react-dom@18.3.7(@types/react@18.3.29))(@types/react@18.3.29)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@testing-library/svelte':
         specifier: 5.4.2
-        version: 5.4.2(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))(vitest@4.1.12(@types/node@24.13.2)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)))
+        version: 5.4.2(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vitest@4.1.12(@types/node@24.13.2)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)))
       '@types/react':
         specifier: ^18.3.0
         version: 18.3.29
@@ -1676,7 +1677,7 @@ importers:
         version: 8.5.0(jiti@2.7.0)(postcss@8.5.23)(typescript@5.9.3)(yaml@2.9.0)
       vite-plugin-solid:
         specifier: ^2.11.0
-        version: 2.11.12(@testing-library/jest-dom@6.9.1)(solid-js@1.9.13)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+        version: 2.11.12(@testing-library/jest-dom@6.9.1)(solid-js@1.9.13)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       vue:
         specifier: 3.5.42
         version: 3.5.42(typescript@5.9.3)
@@ -1773,7 +1774,7 @@ importers:
         version: 8.5.0(jiti@2.7.0)(postcss@8.5.23)(typescript@5.9.3)(yaml@2.9.0)
       vite-plugin-solid:
         specifier: ^2.11.0
-        version: 2.11.12(@testing-library/jest-dom@6.9.1)(solid-js@1.9.13)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+        version: 2.11.12(@testing-library/jest-dom@6.9.1)(solid-js@1.9.13)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
 
   packages/svelte:
     dependencies:
@@ -1800,11 +1801,11 @@ importers:
         specifier: ^2.3.7
         version: 2.5.8(svelte@5.57.1(@typescript-eslint/types@8.66.0))(typescript@5.9.3)
       '@sveltejs/vite-plugin-svelte':
-        specifier: ^4.0.4
-        version: 4.0.4(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+        specifier: 7.3.3
+        version: 7.3.3(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       '@testing-library/svelte':
         specifier: 5.4.2
-        version: 5.4.2(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))(vitest@4.1.12(@types/node@24.13.2)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)))
+        version: 5.4.2(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vitest@4.1.12(@types/node@24.13.2)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)))
       jsdom:
         specifier: ^25.0.1
         version: 25.0.1
@@ -1815,8 +1816,8 @@ importers:
         specifier: ^4.1.1
         version: 4.5.0(picomatch@4.0.7)(svelte@5.57.1(@typescript-eslint/types@8.66.0))(typescript@5.9.3)
       vite:
-        specifier: 6.4.5
-        version: 6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)
+        specifier: 8.4.1
+        version: 8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)
 
   packages/theme:
     dependencies:
@@ -2976,7 +2977,7 @@ packages:
   '@nuxt/devtools-kit@3.3.1':
     resolution: {integrity: sha512-abn6A4UY6c4q9p7tKALEvrBeU+NXEpY/TtrTEC4PYtOUGDODxQdVTud6nIn1aqCnAF1DTY1dZXg+APXt54D4xA==}
     peerDependencies:
-      vite: 6.4.5
+      vite: 8.4.1
 
   '@nuxt/devtools-wizard@3.3.1':
     resolution: {integrity: sha512-pWT/Cm1/ktgSWYwRl1yYASwTIWNK1VfT7TU8vZOAOFha9Kj5znr9xuGQIFqJ0IDW1PNGuR/EUQO4BAPUIPguWg==}
@@ -2987,7 +2988,7 @@ packages:
     hasBin: true
     peerDependencies:
       '@vitejs/devtools': '*'
-      vite: 6.4.5
+      vite: 8.4.1
     peerDependenciesMeta:
       '@vitejs/devtools':
         optional: true
@@ -4172,10 +4173,10 @@ packages:
     hasBin: true
     peerDependencies:
       '@opentelemetry/api': ^1.0.0
-      '@sveltejs/vite-plugin-svelte': ^3.0.0 || ^4.0.0-next.1 || ^5.0.0 || ^6.0.0-next.0 || ^7.0.0
+      '@sveltejs/vite-plugin-svelte': 7.3.3
       svelte: 5.57.1
       typescript: 5.9.3
-      vite: 6.4.5
+      vite: 8.4.1
     peerDependenciesMeta:
       '@opentelemetry/api':
         optional: true
@@ -4189,35 +4190,12 @@ packages:
     peerDependencies:
       svelte: 5.57.1
 
-  '@sveltejs/vite-plugin-svelte-inspector@3.0.1':
-    resolution: {integrity: sha512-2CKypmj1sM4GE7HjllT7UKmo4Q6L5xFRd7VMGEWhYnZ+wc6AUVU01IBd7yUi6WnFndEwWoMNOd6e8UjoN0nbvQ==}
-    engines: {node: ^18.0.0 || ^20.0.0 || >=22}
-    peerDependencies:
-      '@sveltejs/vite-plugin-svelte': ^4.0.0-next.0||^4.0.0
-      svelte: 5.57.1
-      vite: 6.4.5
-
-  '@sveltejs/vite-plugin-svelte-inspector@4.0.1':
-    resolution: {integrity: sha512-J/Nmb2Q2y7mck2hyCX4ckVHcR5tu2J+MtBEQqpDrrgELZ2uvraQcK/ioCV61AqkdXFgriksOKIceDcQmqnGhVw==}
-    engines: {node: ^18.0.0 || ^20.0.0 || >=22}
-    peerDependencies:
-      '@sveltejs/vite-plugin-svelte': ^5.0.0
-      svelte: 5.57.1
-      vite: 6.4.5
-
-  '@sveltejs/vite-plugin-svelte@4.0.4':
-    resolution: {integrity: sha512-0ba1RQ/PHen5FGpdSrW7Y3fAMQjrXantECALeOiOdBdzR5+5vPP6HVZRLmZaQL+W8m++o+haIAKq5qT+MiZ7VA==}
-    engines: {node: ^18.0.0 || ^20.0.0 || >=22}
+  '@sveltejs/vite-plugin-svelte@7.3.3':
+    resolution: {integrity: sha512-DRlbdAR4JPByiz+9MIUCS101Mx5xLHRAdj85qc0QJurwjsaS+0wt+pyDPqi7iN957mo+LqVqgKeN/F9iv7vqeQ==}
+    engines: {node: ^20.19 || ^22.12 || >=24}
     peerDependencies:
       svelte: 5.57.1
-      vite: 6.4.5
-
-  '@sveltejs/vite-plugin-svelte@5.1.1':
-    resolution: {integrity: sha512-Y1Cs7hhTc+a5E9Va/xwKlAJoariQyHY+5zBgCZg4PFWNYQ1nMN9sjK1zhw1gK69DuqVP++sht/1GZg1aRwmAXQ==}
-    engines: {node: ^18.0.0 || ^20.0.0 || >=22}
-    peerDependencies:
-      svelte: 5.57.1
-      vite: 6.4.5
+      vite: 8.4.1
 
   '@swc/helpers@0.5.15':
     resolution: {integrity: sha512-JQ5TuMi45Owi4/BIMAJBoSQoOJu12oOk/gADqlcUL9JEdHB8vyjUSsxqeNXnmXHjYKMi2WcYtezGEEhqUI/E2g==}
@@ -4230,7 +4208,7 @@ packages:
     resolution: {integrity: sha512-B9z/HbF7gJBaRHieyX7f2uQ4LpLLAVAEutBZipH6w+CYD6RHRJvSVPzECGHF7icFhNWTiJQL2QR6K07s59yzEw==}
     engines: {node: '>=12'}
     peerDependencies:
-      vite: 6.4.5
+      vite: 8.4.1
 
   '@tanstack/router-utils@1.162.2':
     resolution: {integrity: sha512-hTWqJtqIFFdvuCl8WXNyrodp2L9zo2G37xKRrcVmVRWpAB2h+U1LuRAfS4tsFTiWOIoE/B+WDVFB8JpoEdw6jQ==}
@@ -4274,7 +4252,7 @@ packages:
     engines: {node: '>= 10'}
     peerDependencies:
       svelte: 5.57.1
-      vite: 6.4.5
+      vite: 8.4.1
       vitest: '*'
     peerDependenciesMeta:
       vite:
@@ -4515,27 +4493,27 @@ packages:
     resolution: {integrity: sha512-gUu9hwfWvvEDBBmgtAowQCojwZmJ5mcLn3aufeCsitijs3+f2NsrPtlAWIR6OPiqljl96GVCUbLe0HyqIpVaoA==}
     engines: {node: ^14.18.0 || >=16.0.0}
     peerDependencies:
-      vite: 6.4.5
+      vite: 8.4.1
 
   '@vitejs/plugin-vue-jsx@5.1.6':
     resolution: {integrity: sha512-YXvi4as2clxt6DFw5+a0tTA97ntiQXm/raR8ofNj3aNwwdlVGTiG2gp7EvfZW17P50acL/9bP0ccF4XnqNmlgA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
-      vite: 6.4.5
+      vite: 8.4.1
       vue: 3.5.42
 
   '@vitejs/plugin-vue@5.2.4':
     resolution: {integrity: sha512-7Yx/SXSOcQq5HiiV3orevHUFn+pmMB4cgbEkDYgnkUWb0WfeQ/wa2yFv6D5ICiCQOVpjA7vYDXrC7AGO8yjDHA==}
     engines: {node: ^18.0.0 || >=20.0.0}
     peerDependencies:
-      vite: 6.4.5
+      vite: 8.4.1
       vue: 3.5.42
 
   '@vitejs/plugin-vue@6.1.1':
     resolution: {integrity: sha512-ESHe2nVa454xILK3YHLF0NCbtk6CMib3VdxAcGuyis1P6amD5WtTxkPXrQc6s6NtGzqz/Nf9aNA22wJJA8rK7g==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
-      vite: 6.4.5
+      vite: 8.4.1
       vue: 3.5.42
 
   '@vitest/coverage-v8@4.1.11':
@@ -4557,7 +4535,7 @@ packages:
     resolution: {integrity: sha512-2XJVD55d1o5AZous5CCGKS74g/riOj9odEt2bQpCVZeblHyHdnMeFl4jl0XjU21stf4mbjUkew2eXQZt65g5CQ==}
     peerDependencies:
       msw: ^2.4.9
-      vite: 6.4.5
+      vite: 8.4.1
     peerDependenciesMeta:
       msw:
         optional: true
@@ -4568,7 +4546,7 @@ packages:
     resolution: {integrity: sha512-fKShNpKZzupWZuY0z7egydvL0sqW4INEZBEExMBMAa6izlENEVHwoXgdaTCaBZ5fwlr4xf2o1wXC83n9RpO+NA==}
     peerDependencies:
       msw: ^2.4.9
-      vite: 6.4.5
+      vite: 8.4.1
     peerDependenciesMeta:
       msw:
         optional: true
@@ -7086,6 +7064,12 @@ packages:
   nanotar@0.3.0:
     resolution: {integrity: sha512-Kv2JYYiCzt16Kt5QwAc9BFG89xfPNBx+oQL4GQXD9nLqPkZBiNaqaCWtwnbk/q7UVsTYevvM1b0UF8zmEI4pCg==}
 
+  napi-windows-process-start-time@0.1.0:
+    resolution: {integrity: sha512-zHxhzKsIFu3elch3eFw69WEUGc79DFhbc3nD/WEOzWL/pFFLZRW13EHnuO0c+0YjncE5uCaS9ICHxOBXkb6vPw==}
+    engines: {node: '>=20'}
+    cpu: [x64, arm64]
+    os: [win32]
+
   natural-compare@1.4.0:
     resolution: {integrity: sha512-OWND8ei3VtNC9h7V60qff3SVobHr996CTwgxubgyQYEpg290h9J0buyECNNJexkFm5sOajh5G116RYA1c8ZMSw==}
 
@@ -7251,6 +7235,10 @@ packages:
 
   obug@2.1.4:
     resolution: {integrity: sha512-4a+OsYv9UktOJKE+l1A4OufDgdRF9PifWj+tJnHURo/P+WOxpG4GzUFL9qCalmWauao6ogiG+QvnCovwPoyAWA==}
+    engines: {node: '>=12.20.0'}
+
+  obug@3.0.0:
+    resolution: {integrity: sha512-5vvB5+W7ePv+p3uqxi+RcW1XAzLW0/hxt3/4X4Lc4qHudzOhmBiBwOY6DRob4WnanAEGvNcLjF+KNOufrUoEQw==}
     engines: {node: '>=12.20.0'}
 
   ofetch@1.5.1:
@@ -8794,7 +8782,7 @@ packages:
       rolldown: '*'
       rollup: '*'
       unloader: '*'
-      vite: 6.4.5
+      vite: 8.4.1
       webpack: '*'
     peerDependenciesMeta:
       '@farmfe/core':
@@ -9008,12 +8996,12 @@ packages:
   vite-dev-rpc@2.0.0:
     resolution: {integrity: sha512-yKwbTwdHKSD2k/aGqyWpPHepo45OQc8lH3/6IfT4ZqeKE26ooKvi4WIEKzqWav8v+9Is8u1k8q54hvOmqASazA==}
     peerDependencies:
-      vite: 6.4.5
+      vite: 8.4.1
 
   vite-hot-client@2.2.0:
     resolution: {integrity: sha512-76Zs9zrHbH7M7wqeyooGQKdX+yg0pQ0xuQ1PbFp4z5a0Lzn2e5IPFoCswnmqZ4GiwqB4Jo3WcDAMO9jARTJl8w==}
     peerDependencies:
-      vite: 6.4.5
+      vite: 8.4.1
 
   vite-node@5.3.0:
     resolution: {integrity: sha512-8f20COPYJujc3OKPX6OuyBy3ZIv2det4eRRU4GY1y2MjbeGSUmPjedxg1b72KnTagCofwvZ65ThzjxDW2AtQFQ==}
@@ -9031,7 +9019,7 @@ packages:
       oxlint: '>=1'
       stylelint: '>=16.26.1'
       typescript: 5.9.3
-      vite: 6.4.5
+      vite: 8.4.1
       vue-tsc: ~2.2.10 || ^3.0.0
     peerDependenciesMeta:
       '@biomejs/biome':
@@ -9056,7 +9044,7 @@ packages:
     engines: {node: '>=14'}
     peerDependencies:
       '@nuxt/kit': '*'
-      vite: 6.4.5
+      vite: 8.4.1
     peerDependenciesMeta:
       '@nuxt/kit':
         optional: true
@@ -9066,7 +9054,7 @@ packages:
     peerDependencies:
       '@testing-library/jest-dom': ^5.16.6 || ^5.17.0 || ^6.*
       solid-js: ^1.7.2
-      vite: 6.4.5
+      vite: 8.4.1
     peerDependenciesMeta:
       '@testing-library/jest-dom':
         optional: true
@@ -9074,33 +9062,36 @@ packages:
   vite-plugin-vue-tracer@1.4.0:
     resolution: {integrity: sha512-0tQCjCqZWVSK6UeRW9S4ABbf47lKQ68zvrT2FNvZmiL+alDydCVyH/T3Jlfbdc3T3C2Iuyyl5aVsMbF8IQIoxA==}
     peerDependencies:
-      vite: 6.4.5
+      vite: 8.4.1
       vue: 3.5.42
 
-  vite@6.4.5:
-    resolution: {integrity: sha512-4enwjFfi4IwtEh0w+jPzpLVOFQiPHmmzPxcHXQOyEur47o6u0jE573DmGpjA+7irXoMLYRZD5ZaFUEneS3abPg==}
-    engines: {node: ^18.0.0 || ^20.0.0 || >=22.0.0}
+  vite@8.4.1:
+    resolution: {integrity: sha512-2bl8n3+GkKBKQQR8CZC+t+3NvjWCBNh9S0Dbfu7hr7+Jjeg71jcZk7uKF6mo8GZXjIws+Nl6jhvAfHUO320VuQ==}
+    engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
-      '@types/node': ^18.0.0 || ^20.0.0 || >=22.0.0
+      '@types/node': ^20.19.0 || >=22.12.0
+      '@vitejs/devtools': ^0.7.1 || ^0.8.0
+      esbuild: 0.25.0
       jiti: '>=1.21.0'
-      less: '*'
-      lightningcss: ^1.21.0
-      sass: '*'
-      sass-embedded: '*'
-      stylus: '*'
-      sugarss: '*'
+      less: ^4.0.0
+      sass: ^1.70.0
+      sass-embedded: ^1.70.0
+      stylus: '>=0.54.8'
+      sugarss: ^5.0.0
       terser: ^5.16.0
       tsx: ^4.8.1
       yaml: ^2.4.2
     peerDependenciesMeta:
       '@types/node':
         optional: true
+      '@vitejs/devtools':
+        optional: true
+      esbuild:
+        optional: true
       jiti:
         optional: true
       less:
-        optional: true
-      lightningcss:
         optional: true
       sass:
         optional: true
@@ -9120,7 +9111,7 @@ packages:
   vitefu@1.1.3:
     resolution: {integrity: sha512-ub4okH7Z5KLjb6hDyjqrGXqWtWvoYdU3IGm/NorpgHncKoLTCfRIbvlhBm7r0YstIaQRYlp4yEbFqDcKSzXSSg==}
     peerDependencies:
-      vite: 6.4.5
+      vite: 8.4.1
     peerDependenciesMeta:
       vite:
         optional: true
@@ -9153,7 +9144,7 @@ packages:
       '@vitest/ui': 4.1.11
       happy-dom: '*'
       jsdom: '*'
-      vite: 6.4.5
+      vite: 8.4.1
     peerDependenciesMeta:
       '@edge-runtime/vm':
         optional: true
@@ -9194,7 +9185,7 @@ packages:
       '@vitest/ui': 4.1.12
       happy-dom: '*'
       jsdom: '*'
-      vite: 6.4.5
+      vite: 8.4.1
     peerDependenciesMeta:
       '@edge-runtime/vm':
         optional: true
@@ -10097,17 +10088,17 @@ snapshots:
     transitivePeerDependencies:
       - '@algolia/client-search'
 
-  '@dxup/nuxt@0.5.11(@nuxt/schema@3.21.11)(confbox@0.3.2)(dotenv@17.4.2)(esbuild@0.25.0)(giget@3.3.1)(jiti@2.7.0)(mlly@1.8.2)(oxc-parser@0.143.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))':
+  '@dxup/nuxt@0.5.11(@nuxt/schema@3.21.11)(confbox@0.3.2)(dotenv@17.4.2)(esbuild@0.25.0)(giget@3.3.1)(jiti@2.7.0)(mlly@1.8.2)(oxc-parser@0.143.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))':
     dependencies:
       '@dxup/unimport': 0.1.2
-      '@nuxt/kit': 4.7.1(@nuxt/schema@3.21.11)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.143.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)))
+      '@nuxt/kit': 4.7.1(@nuxt/schema@3.21.11)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.143.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)))
       '@vue/compiler-dom': 3.5.47
       chokidar: 6.0.0
       knitwork: 1.3.0
       magic-string: 1.4.5
       pathe: 2.0.3
       tinyglobby: 0.2.17
-      unplugin: 3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+      unplugin: 3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
     transitivePeerDependencies:
       - '@farmfe/core'
       - '@nuxt/schema'
@@ -10753,11 +10744,11 @@ snapshots:
 
   '@nuxt/devalue@2.0.2': {}
 
-  '@nuxt/devtools-kit@3.3.1(@nuxt/schema@3.21.11)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@0.30.21)(mlly@1.8.2)(oxc-parser@0.143.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))':
+  '@nuxt/devtools-kit@3.3.1(@nuxt/schema@3.21.11)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@0.30.21)(mlly@1.8.2)(oxc-parser@0.143.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)))(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))':
     dependencies:
-      '@nuxt/kit': 4.7.1(@nuxt/schema@3.21.11)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@0.30.21)(mlly@1.8.2)(oxc-parser@0.143.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)))
+      '@nuxt/kit': 4.7.1(@nuxt/schema@3.21.11)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@0.30.21)(mlly@1.8.2)(oxc-parser@0.143.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)))
       execa: 8.0.1
-      vite: 6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)
+      vite: 8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)
     transitivePeerDependencies:
       - '@nuxt/schema'
       - confbox
@@ -10781,11 +10772,11 @@ snapshots:
       pkg-types: 2.4.0
       semver: 7.8.6
 
-  '@nuxt/devtools@3.3.1(@nuxt/schema@3.21.11)(confbox@0.3.2)(db0@0.3.4)(dotenv@17.4.2)(giget@3.3.1)(ioredis@5.11.1)(jiti@2.7.0)(magic-string@0.30.21)(mlly@1.8.2)(oxc-parser@0.143.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.42(typescript@5.9.3))':
+  '@nuxt/devtools@3.3.1(@nuxt/schema@3.21.11)(confbox@0.3.2)(db0@0.3.4)(dotenv@17.4.2)(giget@3.3.1)(ioredis@5.11.1)(jiti@2.7.0)(magic-string@0.30.21)(mlly@1.8.2)(oxc-parser@0.143.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)))(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.42(typescript@5.9.3))':
     dependencies:
-      '@nuxt/devtools-kit': 3.3.1(@nuxt/schema@3.21.11)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@0.30.21)(mlly@1.8.2)(oxc-parser@0.143.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+      '@nuxt/devtools-kit': 3.3.1(@nuxt/schema@3.21.11)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@0.30.21)(mlly@1.8.2)(oxc-parser@0.143.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)))(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       '@nuxt/devtools-wizard': 3.3.1
-      '@nuxt/kit': 4.7.1(@nuxt/schema@3.21.11)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@0.30.21)(mlly@1.8.2)(oxc-parser@0.143.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)))
+      '@nuxt/kit': 4.7.1(@nuxt/schema@3.21.11)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@0.30.21)(mlly@1.8.2)(oxc-parser@0.143.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)))
       '@vue/devtools-core': 8.2.1(vue@3.5.42(typescript@5.9.3))
       '@vue/devtools-kit': 8.2.1
       birpc: 4.0.0
@@ -10812,9 +10803,9 @@ snapshots:
       structured-clone-es: 2.0.1
       tinyglobby: 0.2.17
       unstorage: 1.17.6(db0@0.3.4)(ioredis@5.11.1)
-      vite: 6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)
-      vite-plugin-inspect: 11.4.1(@nuxt/kit@4.7.1(@nuxt/schema@3.21.11)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@0.30.21)(mlly@1.8.2)(oxc-parser@0.143.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
-      vite-plugin-vue-tracer: 1.4.0(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.42(typescript@5.9.3))
+      vite: 8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)
+      vite-plugin-inspect: 11.4.1(@nuxt/kit@4.7.1(@nuxt/schema@3.21.11)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@0.30.21)(mlly@1.8.2)(oxc-parser@0.143.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))))(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
+      vite-plugin-vue-tracer: 1.4.0(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.42(typescript@5.9.3))
       which: 6.0.1
       ws: 8.23.1
     transitivePeerDependencies:
@@ -10878,7 +10869,7 @@ snapshots:
     transitivePeerDependencies:
       - magicast
 
-  '@nuxt/kit@4.7.1(@nuxt/schema@3.21.11)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@0.30.21)(mlly@1.8.2)(oxc-parser@0.143.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)))':
+  '@nuxt/kit@4.7.1(@nuxt/schema@3.21.11)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@0.30.21)(mlly@1.8.2)(oxc-parser@0.143.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)))':
     dependencies:
       consola: 3.4.2
       defu: 6.1.7
@@ -10897,7 +10888,7 @@ snapshots:
       std-env: 4.3.0
       tinyexec: 1.4.0
       tinyglobby: 0.2.17
-      unctx: 3.0.1(magic-string@0.30.21)(oxc-parser@0.143.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)))
+      unctx: 3.0.1(magic-string@0.30.21)(oxc-parser@0.143.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)))
       unrouting: 0.3.3
       verkit: 0.5.0
     optionalDependencies:
@@ -10913,7 +10904,7 @@ snapshots:
       - magic-string
       - unplugin
 
-  '@nuxt/kit@4.7.1(@nuxt/schema@3.21.11)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.143.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)))':
+  '@nuxt/kit@4.7.1(@nuxt/schema@3.21.11)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.143.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)))':
     dependencies:
       consola: 3.4.2
       defu: 6.1.7
@@ -10932,7 +10923,7 @@ snapshots:
       std-env: 4.3.0
       tinyexec: 1.4.0
       tinyglobby: 0.2.17
-      unctx: 3.0.1(magic-string@1.4.5)(oxc-parser@0.143.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)))
+      unctx: 3.0.1(magic-string@1.4.5)(oxc-parser@0.143.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)))
       unrouting: 0.3.3
       verkit: 0.5.0
     optionalDependencies:
@@ -10948,7 +10939,7 @@ snapshots:
       - magic-string
       - unplugin
 
-  '@nuxt/nitro-server@3.21.11(@parcel/watcher@2.5.6)(acorn@8.18.0)(db0@0.3.4)(esbuild@0.25.0)(ioredis@5.11.1)(magicast@0.5.5)(nuxt@3.21.11(@oxc-project/types@0.160.0)(@parcel/watcher@2.5.6)(@types/node@24.13.2)(@vue/compiler-sfc@3.5.42)(acorn@8.18.0)(cac@6.7.14)(commander@13.1.0)(confbox@0.3.2)(db0@0.3.4)(dotenv@17.4.2)(esbuild@0.25.0)(eslint@9.39.4(jiti@2.7.0))(giget@3.3.1)(ioredis@5.11.1)(lightningcss@1.33.0)(magicast@0.5.5)(optionator@0.9.4)(rolldown@1.3.4)(rollup-plugin-visualizer@7.3.0(rolldown@1.3.4)(rollup@4.69.3))(rollup@4.69.3)(srvx@0.11.22)(terser@5.51.4)(typescript@5.9.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))(vue-tsc@2.2.12(typescript@5.9.3))(yaml@2.9.0))(oxc-parser@0.143.0)(rolldown@1.3.4)(rollup@4.69.3)(srvx@0.11.22)(typescript@5.9.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))':
+  '@nuxt/nitro-server@3.21.11(@parcel/watcher@2.5.6)(acorn@8.18.0)(db0@0.3.4)(esbuild@0.25.0)(ioredis@5.11.1)(magicast@0.5.5)(nuxt@3.21.11(@oxc-project/types@0.160.0)(@parcel/watcher@2.5.6)(@types/node@24.13.2)(@vue/compiler-sfc@3.5.42)(acorn@8.18.0)(cac@6.7.14)(commander@13.1.0)(confbox@0.3.2)(db0@0.3.4)(dotenv@17.4.2)(esbuild@0.25.0)(eslint@9.39.4(jiti@2.7.0))(giget@3.3.1)(ioredis@5.11.1)(magicast@0.5.5)(optionator@0.9.4)(rolldown@1.3.4)(rollup-plugin-visualizer@7.3.0(rolldown@1.3.4)(rollup@4.69.3))(rollup@4.69.3)(srvx@0.11.22)(terser@5.51.4)(typescript@5.9.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vue-tsc@2.2.12(typescript@5.9.3))(yaml@2.9.0))(oxc-parser@0.143.0)(rolldown@1.3.4)(rollup@4.69.3)(srvx@0.11.22)(typescript@5.9.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))':
     dependencies:
       '@nuxt/devalue': 2.0.2
       '@nuxt/kit': 3.21.11(magicast@0.5.5)
@@ -10962,11 +10953,11 @@ snapshots:
       escape-string-regexp: 5.0.0
       exsolve: 1.2.0
       h3: 1.15.11
-      impound: 1.2.1(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+      impound: 1.2.1(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       klona: 2.0.6
       mocked-exports: 0.1.1
-      nitropack: 2.14.0(@parcel/watcher@2.5.6)(acorn@8.18.0)(ioredis@5.11.1)(oxc-parser@0.143.0)(rolldown@1.3.4)(srvx@0.11.22)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
-      nuxt: 3.21.11(@oxc-project/types@0.160.0)(@parcel/watcher@2.5.6)(@types/node@24.13.2)(@vue/compiler-sfc@3.5.42)(acorn@8.18.0)(cac@6.7.14)(commander@13.1.0)(confbox@0.3.2)(db0@0.3.4)(dotenv@17.4.2)(esbuild@0.25.0)(eslint@9.39.4(jiti@2.7.0))(giget@3.3.1)(ioredis@5.11.1)(lightningcss@1.33.0)(magicast@0.5.5)(optionator@0.9.4)(rolldown@1.3.4)(rollup-plugin-visualizer@7.3.0(rolldown@1.3.4)(rollup@4.69.3))(rollup@4.69.3)(srvx@0.11.22)(terser@5.51.4)(typescript@5.9.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))(vue-tsc@2.2.12(typescript@5.9.3))(yaml@2.9.0)
+      nitropack: 2.14.0(@parcel/watcher@2.5.6)(acorn@8.18.0)(ioredis@5.11.1)(oxc-parser@0.143.0)(rolldown@1.3.4)(srvx@0.11.22)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
+      nuxt: 3.21.11(@oxc-project/types@0.160.0)(@parcel/watcher@2.5.6)(@types/node@24.13.2)(@vue/compiler-sfc@3.5.42)(acorn@8.18.0)(cac@6.7.14)(commander@13.1.0)(confbox@0.3.2)(db0@0.3.4)(dotenv@17.4.2)(esbuild@0.25.0)(eslint@9.39.4(jiti@2.7.0))(giget@3.3.1)(ioredis@5.11.1)(magicast@0.5.5)(optionator@0.9.4)(rolldown@1.3.4)(rollup-plugin-visualizer@7.3.0(rolldown@1.3.4)(rollup@4.69.3))(rollup@4.69.3)(srvx@0.11.22)(terser@5.51.4)(typescript@5.9.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vue-tsc@2.2.12(typescript@5.9.3))(yaml@2.9.0)
       ohash: 2.0.12
       pathe: 2.0.3
       pkg-types: 2.4.0
@@ -11043,12 +11034,12 @@ snapshots:
       rc9: 3.1.0
       std-env: 4.3.0
 
-  '@nuxt/vite-builder@3.21.11(@types/node@24.13.2)(eslint@9.39.4(jiti@2.7.0))(lightningcss@1.33.0)(magicast@0.5.5)(nuxt@3.21.11(@oxc-project/types@0.160.0)(@parcel/watcher@2.5.6)(@types/node@24.13.2)(@vue/compiler-sfc@3.5.42)(acorn@8.18.0)(cac@6.7.14)(commander@13.1.0)(confbox@0.3.2)(db0@0.3.4)(dotenv@17.4.2)(esbuild@0.25.0)(eslint@9.39.4(jiti@2.7.0))(giget@3.3.1)(ioredis@5.11.1)(lightningcss@1.33.0)(magicast@0.5.5)(optionator@0.9.4)(rolldown@1.3.4)(rollup-plugin-visualizer@7.3.0(rolldown@1.3.4)(rollup@4.69.3))(rollup@4.69.3)(srvx@0.11.22)(terser@5.51.4)(typescript@5.9.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))(vue-tsc@2.2.12(typescript@5.9.3))(yaml@2.9.0))(optionator@0.9.4)(rolldown@1.3.4)(rollup-plugin-visualizer@7.3.0(rolldown@1.3.4)(rollup@4.69.3))(rollup@4.69.3)(terser@5.51.4)(typescript@5.9.3)(vue-tsc@2.2.12(typescript@5.9.3))(vue@3.5.42(typescript@5.9.3))(yaml@2.9.0)':
+  '@nuxt/vite-builder@3.21.11(@types/node@24.13.2)(esbuild@0.25.0)(eslint@9.39.4(jiti@2.7.0))(magicast@0.5.5)(nuxt@3.21.11(@oxc-project/types@0.160.0)(@parcel/watcher@2.5.6)(@types/node@24.13.2)(@vue/compiler-sfc@3.5.42)(acorn@8.18.0)(cac@6.7.14)(commander@13.1.0)(confbox@0.3.2)(db0@0.3.4)(dotenv@17.4.2)(esbuild@0.25.0)(eslint@9.39.4(jiti@2.7.0))(giget@3.3.1)(ioredis@5.11.1)(magicast@0.5.5)(optionator@0.9.4)(rolldown@1.3.4)(rollup-plugin-visualizer@7.3.0(rolldown@1.3.4)(rollup@4.69.3))(rollup@4.69.3)(srvx@0.11.22)(terser@5.51.4)(typescript@5.9.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vue-tsc@2.2.12(typescript@5.9.3))(yaml@2.9.0))(optionator@0.9.4)(rolldown@1.3.4)(rollup-plugin-visualizer@7.3.0(rolldown@1.3.4)(rollup@4.69.3))(rollup@4.69.3)(terser@5.51.4)(typescript@5.9.3)(vue-tsc@2.2.12(typescript@5.9.3))(vue@3.5.42(typescript@5.9.3))(yaml@2.9.0)':
     dependencies:
       '@nuxt/kit': 3.21.11(magicast@0.5.5)
       '@rollup/plugin-replace': 6.0.3(rollup@4.69.3)
-      '@vitejs/plugin-vue': 6.1.1(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.42(typescript@5.9.3))
-      '@vitejs/plugin-vue-jsx': 5.1.6(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.42(typescript@5.9.3))
+      '@vitejs/plugin-vue': 6.1.1(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.42(typescript@5.9.3))
+      '@vitejs/plugin-vue-jsx': 5.1.6(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.42(typescript@5.9.3))
       autoprefixer: 10.7.1(postcss@8.5.23)
       consola: 3.4.2
       cssnano: 7.1.9(postcss@8.5.23)
@@ -11063,7 +11054,7 @@ snapshots:
       magic-string: 0.30.21
       mlly: 1.8.2
       mocked-exports: 0.1.1
-      nuxt: 3.21.11(@oxc-project/types@0.160.0)(@parcel/watcher@2.5.6)(@types/node@24.13.2)(@vue/compiler-sfc@3.5.42)(acorn@8.18.0)(cac@6.7.14)(commander@13.1.0)(confbox@0.3.2)(db0@0.3.4)(dotenv@17.4.2)(esbuild@0.25.0)(eslint@9.39.4(jiti@2.7.0))(giget@3.3.1)(ioredis@5.11.1)(lightningcss@1.33.0)(magicast@0.5.5)(optionator@0.9.4)(rolldown@1.3.4)(rollup-plugin-visualizer@7.3.0(rolldown@1.3.4)(rollup@4.69.3))(rollup@4.69.3)(srvx@0.11.22)(terser@5.51.4)(typescript@5.9.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))(vue-tsc@2.2.12(typescript@5.9.3))(yaml@2.9.0)
+      nuxt: 3.21.11(@oxc-project/types@0.160.0)(@parcel/watcher@2.5.6)(@types/node@24.13.2)(@vue/compiler-sfc@3.5.42)(acorn@8.18.0)(cac@6.7.14)(commander@13.1.0)(confbox@0.3.2)(db0@0.3.4)(dotenv@17.4.2)(esbuild@0.25.0)(eslint@9.39.4(jiti@2.7.0))(giget@3.3.1)(ioredis@5.11.1)(magicast@0.5.5)(optionator@0.9.4)(rolldown@1.3.4)(rollup-plugin-visualizer@7.3.0(rolldown@1.3.4)(rollup@4.69.3))(rollup@4.69.3)(srvx@0.11.22)(terser@5.51.4)(typescript@5.9.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vue-tsc@2.2.12(typescript@5.9.3))(yaml@2.9.0)
       nypm: 0.6.9
       ohash: 2.0.12
       pathe: 2.0.3
@@ -11074,9 +11065,9 @@ snapshots:
       std-env: 4.3.0
       ufo: 1.6.4
       unenv: 2.0.0-rc.25
-      vite: 6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)
-      vite-node: 5.3.0(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)
-      vite-plugin-checker: 0.14.5(eslint@9.39.4(jiti@2.7.0))(optionator@0.9.4)(typescript@5.9.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))(vue-tsc@2.2.12(typescript@5.9.3))
+      vite: 8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)
+      vite-node: 5.3.0(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)
+      vite-plugin-checker: 0.14.5(eslint@9.39.4(jiti@2.7.0))(optionator@0.9.4)(typescript@5.9.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vue-tsc@2.2.12(typescript@5.9.3))
       vue: 3.5.42(typescript@5.9.3)
       vue-bundle-renderer: 2.5.0
     optionalDependencies:
@@ -11085,9 +11076,10 @@ snapshots:
     transitivePeerDependencies:
       - '@biomejs/biome'
       - '@types/node'
+      - '@vitejs/devtools'
+      - esbuild
       - eslint
       - less
-      - lightningcss
       - magicast
       - meow
       - optionator
@@ -11223,8 +11215,7 @@ snapshots:
 
   '@oxc-project/types@0.143.0': {}
 
-  '@oxc-project/types@0.160.0':
-    optional: true
+  '@oxc-project/types@0.160.0': {}
 
   '@oxc-transform/binding-android-arm-eabi@0.143.0':
     optional: true
@@ -11842,11 +11833,11 @@ snapshots:
     dependencies:
       solid-js: 1.9.13
 
-  '@solidjs/start@1.3.2(@testing-library/jest-dom@6.9.1)(solid-js@1.9.13)(vinxi@0.5.11(@parcel/watcher@2.5.6)(@types/node@24.13.2)(db0@0.3.4)(encoding@0.1.13)(ioredis@5.11.1)(jiti@2.7.0)(lightningcss@1.33.0)(oxc-parser@0.143.0)(rolldown@1.3.4)(srvx@1.0.8)(terser@5.51.4)(yaml@2.9.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))':
+  '@solidjs/start@1.3.2(@testing-library/jest-dom@6.9.1)(solid-js@1.9.13)(vinxi@0.5.11(@parcel/watcher@2.5.6)(@types/node@24.13.2)(db0@0.3.4)(encoding@0.1.13)(ioredis@5.11.1)(jiti@2.7.0)(oxc-parser@0.143.0)(rolldown@1.3.4)(srvx@1.0.8)(terser@5.51.4)(yaml@2.9.0))(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))':
     dependencies:
-      '@tanstack/server-functions-plugin': 1.121.21(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
-      '@vinxi/plugin-directives': 0.5.1(vinxi@0.5.11(@parcel/watcher@2.5.6)(@types/node@24.13.2)(db0@0.3.4)(encoding@0.1.13)(ioredis@5.11.1)(jiti@2.7.0)(lightningcss@1.33.0)(oxc-parser@0.143.0)(rolldown@1.3.4)(srvx@1.0.8)(terser@5.51.4)(yaml@2.9.0))
-      '@vinxi/server-components': 0.5.1(vinxi@0.5.11(@parcel/watcher@2.5.6)(@types/node@24.13.2)(db0@0.3.4)(encoding@0.1.13)(ioredis@5.11.1)(jiti@2.7.0)(lightningcss@1.33.0)(oxc-parser@0.143.0)(rolldown@1.3.4)(srvx@1.0.8)(terser@5.51.4)(yaml@2.9.0))
+      '@tanstack/server-functions-plugin': 1.121.21(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
+      '@vinxi/plugin-directives': 0.5.1(vinxi@0.5.11(@parcel/watcher@2.5.6)(@types/node@24.13.2)(db0@0.3.4)(encoding@0.1.13)(ioredis@5.11.1)(jiti@2.7.0)(oxc-parser@0.143.0)(rolldown@1.3.4)(srvx@1.0.8)(terser@5.51.4)(yaml@2.9.0))
+      '@vinxi/server-components': 0.5.1(vinxi@0.5.11(@parcel/watcher@2.5.6)(@types/node@24.13.2)(db0@0.3.4)(encoding@0.1.13)(ioredis@5.11.1)(jiti@2.7.0)(oxc-parser@0.143.0)(rolldown@1.3.4)(srvx@1.0.8)(terser@5.51.4)(yaml@2.9.0))
       cookie-es: 2.0.1
       defu: 6.1.7
       error-stack-parser: 2.1.4
@@ -11858,8 +11849,8 @@ snapshots:
       source-map-js: 1.2.2
       terracotta: 1.1.0(solid-js@1.9.13)
       tinyglobby: 0.2.17
-      vinxi: 0.5.11(@parcel/watcher@2.5.6)(@types/node@24.13.2)(db0@0.3.4)(encoding@0.1.13)(ioredis@5.11.1)(jiti@2.7.0)(lightningcss@1.33.0)(oxc-parser@0.143.0)(rolldown@1.3.4)(srvx@1.0.8)(terser@5.51.4)(yaml@2.9.0)
-      vite-plugin-solid: 2.11.12(@testing-library/jest-dom@6.9.1)(solid-js@1.9.13)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+      vinxi: 0.5.11(@parcel/watcher@2.5.6)(@types/node@24.13.2)(db0@0.3.4)(encoding@0.1.13)(ioredis@5.11.1)(jiti@2.7.0)(oxc-parser@0.143.0)(rolldown@1.3.4)(srvx@1.0.8)(terser@5.51.4)(yaml@2.9.0)
+      vite-plugin-solid: 2.11.12(@testing-library/jest-dom@6.9.1)(solid-js@1.9.13)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
     transitivePeerDependencies:
       - '@testing-library/jest-dom'
       - solid-js
@@ -11883,20 +11874,20 @@ snapshots:
     dependencies:
       acorn: 8.18.0
 
-  '@sveltejs/adapter-node@5.5.8(@sveltejs/kit@2.70.2(@sveltejs/vite-plugin-svelte@5.1.1(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)))(svelte@5.57.1(@typescript-eslint/types@8.66.0))(typescript@5.9.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)))':
+  '@sveltejs/adapter-node@5.5.8(@sveltejs/kit@2.70.2(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)))(svelte@5.57.1(@typescript-eslint/types@8.66.0))(typescript@5.9.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)))':
     dependencies:
       '@rollup/plugin-commonjs': 29.0.3(rollup@4.69.3)
       '@rollup/plugin-json': 6.1.0(rollup@4.69.3)
       '@rollup/plugin-node-resolve': 16.0.3(rollup@4.69.3)
       '@rollup/plugin-replace': 6.0.3(rollup@4.69.3)
-      '@sveltejs/kit': 2.70.2(@sveltejs/vite-plugin-svelte@5.1.1(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)))(svelte@5.57.1(@typescript-eslint/types@8.66.0))(typescript@5.9.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+      '@sveltejs/kit': 2.70.2(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)))(svelte@5.57.1(@typescript-eslint/types@8.66.0))(typescript@5.9.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       rollup: 4.69.3
 
-  '@sveltejs/kit@2.70.2(@sveltejs/vite-plugin-svelte@5.1.1(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)))(svelte@5.57.1(@typescript-eslint/types@8.66.0))(typescript@5.9.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))':
+  '@sveltejs/kit@2.70.2(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)))(svelte@5.57.1(@typescript-eslint/types@8.66.0))(typescript@5.9.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))':
     dependencies:
       '@standard-schema/spec': 1.1.0
       '@sveltejs/acorn-typescript': 1.0.13(acorn@8.18.0)
-      '@sveltejs/vite-plugin-svelte': 5.1.1(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+      '@sveltejs/vite-plugin-svelte': 7.3.3(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       '@types/cookie': 0.6.0
       acorn: 8.18.0
       cookie: 0.7.2
@@ -11908,7 +11899,7 @@ snapshots:
       set-cookie-parser: 3.2.3
       sirv: 3.0.2
       svelte: 5.57.1(@typescript-eslint/types@8.66.0)
-      vite: 6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)
+      vite: 8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)
     optionalDependencies:
       typescript: 5.9.3
 
@@ -11923,49 +11914,12 @@ snapshots:
     transitivePeerDependencies:
       - typescript
 
-  '@sveltejs/vite-plugin-svelte-inspector@3.0.1(@sveltejs/vite-plugin-svelte@4.0.4(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)))(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))':
+  '@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))':
     dependencies:
-      '@sveltejs/vite-plugin-svelte': 4.0.4(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
-      debug: 4.4.3
+      obug: 3.0.0
       svelte: 5.57.1(@typescript-eslint/types@8.66.0)
-      vite: 6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)
-    transitivePeerDependencies:
-      - supports-color
-
-  '@sveltejs/vite-plugin-svelte-inspector@4.0.1(@sveltejs/vite-plugin-svelte@5.1.1(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)))(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))':
-    dependencies:
-      '@sveltejs/vite-plugin-svelte': 5.1.1(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
-      debug: 4.4.3
-      svelte: 5.57.1(@typescript-eslint/types@8.66.0)
-      vite: 6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)
-    transitivePeerDependencies:
-      - supports-color
-
-  '@sveltejs/vite-plugin-svelte@4.0.4(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))':
-    dependencies:
-      '@sveltejs/vite-plugin-svelte-inspector': 3.0.1(@sveltejs/vite-plugin-svelte@4.0.4(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)))(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
-      debug: 4.4.3
-      deepmerge: 4.3.1
-      kleur: 4.1.5
-      magic-string: 0.30.21
-      svelte: 5.57.1(@typescript-eslint/types@8.66.0)
-      vite: 6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)
-      vitefu: 1.1.3(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
-    transitivePeerDependencies:
-      - supports-color
-
-  '@sveltejs/vite-plugin-svelte@5.1.1(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))':
-    dependencies:
-      '@sveltejs/vite-plugin-svelte-inspector': 4.0.1(@sveltejs/vite-plugin-svelte@5.1.1(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)))(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
-      debug: 4.4.3
-      deepmerge: 4.3.1
-      kleur: 4.1.5
-      magic-string: 0.30.21
-      svelte: 5.57.1(@typescript-eslint/types@8.66.0)
-      vite: 6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)
-      vitefu: 1.1.3(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
-    transitivePeerDependencies:
-      - supports-color
+      vite: 8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)
+      vitefu: 1.1.3(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
 
   '@swc/helpers@0.5.15':
     dependencies:
@@ -11975,7 +11929,7 @@ snapshots:
     dependencies:
       defer-to-connect: 2.0.1
 
-  '@tanstack/directive-functions-plugin@1.121.21(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))':
+  '@tanstack/directive-functions-plugin@1.121.21(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))':
     dependencies:
       '@babel/code-frame': 7.26.2
       '@babel/core': 7.29.7
@@ -11984,7 +11938,7 @@ snapshots:
       '@tanstack/router-utils': 1.162.2
       babel-dead-code-elimination: 1.0.12
       tiny-invariant: 1.3.3
-      vite: 6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)
+      vite: 8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)
     transitivePeerDependencies:
       - supports-color
 
@@ -12001,7 +11955,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@tanstack/server-functions-plugin@1.121.21(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))':
+  '@tanstack/server-functions-plugin@1.121.21(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))':
     dependencies:
       '@babel/code-frame': 7.26.2
       '@babel/core': 7.29.7
@@ -12010,7 +11964,7 @@ snapshots:
       '@babel/template': 7.29.7
       '@babel/traverse': 7.29.8
       '@babel/types': 7.29.8
-      '@tanstack/directive-functions-plugin': 1.121.21(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+      '@tanstack/directive-functions-plugin': 1.121.21(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       babel-dead-code-elimination: 1.0.12
       tiny-invariant: 1.3.3
     transitivePeerDependencies:
@@ -12051,14 +12005,14 @@ snapshots:
     dependencies:
       svelte: 5.57.1(@typescript-eslint/types@8.66.0)
 
-  '@testing-library/svelte@5.4.2(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))(vitest@4.1.12(@types/node@24.13.2)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)))':
+  '@testing-library/svelte@5.4.2(svelte@5.57.1(@typescript-eslint/types@8.66.0))(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vitest@4.1.12(@types/node@24.13.2)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)))':
     dependencies:
       '@testing-library/dom': 10.4.1
       '@testing-library/svelte-core': 1.1.3(svelte@5.57.1(@typescript-eslint/types@8.66.0))
       svelte: 5.57.1(@typescript-eslint/types@8.66.0)
     optionalDependencies:
-      vite: 6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)
-      vitest: 4.1.12(@types/node@24.13.2)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+      vite: 8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)
+      vitest: 4.1.12(@types/node@24.13.2)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
 
   '@ts-morph/common@0.12.3':
     dependencies:
@@ -12345,7 +12299,7 @@ snapshots:
       untun: 0.1.3
       uqr: 0.1.3
 
-  '@vinxi/plugin-directives@0.5.1(vinxi@0.5.11(@parcel/watcher@2.5.6)(@types/node@24.13.2)(db0@0.3.4)(encoding@0.1.13)(ioredis@5.11.1)(jiti@2.7.0)(lightningcss@1.33.0)(oxc-parser@0.143.0)(rolldown@1.3.4)(srvx@1.0.8)(terser@5.51.4)(yaml@2.9.0))':
+  '@vinxi/plugin-directives@0.5.1(vinxi@0.5.11(@parcel/watcher@2.5.6)(@types/node@24.13.2)(db0@0.3.4)(encoding@0.1.13)(ioredis@5.11.1)(jiti@2.7.0)(oxc-parser@0.143.0)(rolldown@1.3.4)(srvx@1.0.8)(terser@5.51.4)(yaml@2.9.0))':
     dependencies:
       '@babel/parser': 7.29.8
       acorn: 8.18.0
@@ -12356,20 +12310,20 @@ snapshots:
       magicast: 0.2.11
       recast: 0.23.11
       tslib: 2.8.1
-      vinxi: 0.5.11(@parcel/watcher@2.5.6)(@types/node@24.13.2)(db0@0.3.4)(encoding@0.1.13)(ioredis@5.11.1)(jiti@2.7.0)(lightningcss@1.33.0)(oxc-parser@0.143.0)(rolldown@1.3.4)(srvx@1.0.8)(terser@5.51.4)(yaml@2.9.0)
+      vinxi: 0.5.11(@parcel/watcher@2.5.6)(@types/node@24.13.2)(db0@0.3.4)(encoding@0.1.13)(ioredis@5.11.1)(jiti@2.7.0)(oxc-parser@0.143.0)(rolldown@1.3.4)(srvx@1.0.8)(terser@5.51.4)(yaml@2.9.0)
 
-  '@vinxi/server-components@0.5.1(vinxi@0.5.11(@parcel/watcher@2.5.6)(@types/node@24.13.2)(db0@0.3.4)(encoding@0.1.13)(ioredis@5.11.1)(jiti@2.7.0)(lightningcss@1.33.0)(oxc-parser@0.143.0)(rolldown@1.3.4)(srvx@1.0.8)(terser@5.51.4)(yaml@2.9.0))':
+  '@vinxi/server-components@0.5.1(vinxi@0.5.11(@parcel/watcher@2.5.6)(@types/node@24.13.2)(db0@0.3.4)(encoding@0.1.13)(ioredis@5.11.1)(jiti@2.7.0)(oxc-parser@0.143.0)(rolldown@1.3.4)(srvx@1.0.8)(terser@5.51.4)(yaml@2.9.0))':
     dependencies:
-      '@vinxi/plugin-directives': 0.5.1(vinxi@0.5.11(@parcel/watcher@2.5.6)(@types/node@24.13.2)(db0@0.3.4)(encoding@0.1.13)(ioredis@5.11.1)(jiti@2.7.0)(lightningcss@1.33.0)(oxc-parser@0.143.0)(rolldown@1.3.4)(srvx@1.0.8)(terser@5.51.4)(yaml@2.9.0))
+      '@vinxi/plugin-directives': 0.5.1(vinxi@0.5.11(@parcel/watcher@2.5.6)(@types/node@24.13.2)(db0@0.3.4)(encoding@0.1.13)(ioredis@5.11.1)(jiti@2.7.0)(oxc-parser@0.143.0)(rolldown@1.3.4)(srvx@1.0.8)(terser@5.51.4)(yaml@2.9.0))
       acorn: 8.18.0
       acorn-loose: 8.5.2
       acorn-typescript: 1.4.13(acorn@8.18.0)
       astring: 1.9.0
       magicast: 0.2.11
       recast: 0.23.11
-      vinxi: 0.5.11(@parcel/watcher@2.5.6)(@types/node@24.13.2)(db0@0.3.4)(encoding@0.1.13)(ioredis@5.11.1)(jiti@2.7.0)(lightningcss@1.33.0)(oxc-parser@0.143.0)(rolldown@1.3.4)(srvx@1.0.8)(terser@5.51.4)(yaml@2.9.0)
+      vinxi: 0.5.11(@parcel/watcher@2.5.6)(@types/node@24.13.2)(db0@0.3.4)(encoding@0.1.13)(ioredis@5.11.1)(jiti@2.7.0)(oxc-parser@0.143.0)(rolldown@1.3.4)(srvx@1.0.8)(terser@5.51.4)(yaml@2.9.0)
 
-  '@vitejs/plugin-react@4.7.0(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))':
+  '@vitejs/plugin-react@4.7.0(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))':
     dependencies:
       '@babel/core': 7.29.7
       '@babel/plugin-transform-react-jsx-self': 7.27.1(@babel/core@7.29.7)
@@ -12377,31 +12331,31 @@ snapshots:
       '@rolldown/pluginutils': 1.0.0-beta.27
       '@types/babel__core': 7.20.5
       react-refresh: 0.17.0
-      vite: 6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)
+      vite: 8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)
     transitivePeerDependencies:
       - supports-color
 
-  '@vitejs/plugin-vue-jsx@5.1.6(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.42(typescript@5.9.3))':
+  '@vitejs/plugin-vue-jsx@5.1.6(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.42(typescript@5.9.3))':
     dependencies:
       '@babel/core': 7.29.7
       '@babel/plugin-syntax-typescript': 7.29.7(@babel/core@7.29.7)
       '@babel/plugin-transform-typescript': 7.29.7(@babel/core@7.29.7)
       '@rolldown/pluginutils': 1.1.1
       '@vue/babel-plugin-jsx': 2.0.1(@babel/core@7.29.7)
-      vite: 6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)
+      vite: 8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)
       vue: 3.5.42(typescript@5.9.3)
     transitivePeerDependencies:
       - supports-color
 
-  '@vitejs/plugin-vue@5.2.4(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.42(typescript@5.9.3))':
+  '@vitejs/plugin-vue@5.2.4(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.42(typescript@5.9.3))':
     dependencies:
-      vite: 6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)
+      vite: 8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)
       vue: 3.5.42(typescript@5.9.3)
 
-  '@vitejs/plugin-vue@6.1.1(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.42(typescript@5.9.3))':
+  '@vitejs/plugin-vue@6.1.1(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.42(typescript@5.9.3))':
     dependencies:
       '@rolldown/pluginutils': 1.1.1
-      vite: 6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)
+      vite: 8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)
       vue: 3.5.42(typescript@5.9.3)
 
   '@vitest/coverage-v8@4.1.11(vitest@4.1.11)':
@@ -12416,7 +12370,7 @@ snapshots:
       obug: 2.1.4
       std-env: 4.2.0
       tinyrainbow: 3.1.1
-      vitest: 4.1.11(@types/node@24.13.2)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+      vitest: 4.1.11(@types/node@24.13.2)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
 
   '@vitest/expect@4.1.11':
     dependencies:
@@ -12437,29 +12391,29 @@ snapshots:
       tinyrainbow: 3.1.1
     optional: true
 
-  '@vitest/mocker@4.1.11(vite@6.4.5(@types/node@20.19.41)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.48.0)(yaml@2.9.0))':
+  '@vitest/mocker@4.1.11(vite@8.4.1(@types/node@20.19.41)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.48.0)(yaml@2.9.0))':
     dependencies:
       '@vitest/spy': 4.1.11
       estree-walker: 3.0.3
       magic-string: 0.30.21
     optionalDependencies:
-      vite: 6.4.5(@types/node@20.19.41)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.48.0)(yaml@2.9.0)
+      vite: 8.4.1(@types/node@20.19.41)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.48.0)(yaml@2.9.0)
 
-  '@vitest/mocker@4.1.11(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))':
+  '@vitest/mocker@4.1.11(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))':
     dependencies:
       '@vitest/spy': 4.1.11
       estree-walker: 3.0.3
       magic-string: 0.30.21
     optionalDependencies:
-      vite: 6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)
+      vite: 8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)
 
-  '@vitest/mocker@4.1.12(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))':
+  '@vitest/mocker@4.1.12(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))':
     dependencies:
       '@vitest/spy': 4.1.12
       estree-walker: 3.0.3
       magic-string: 0.30.21
     optionalDependencies:
-      vite: 6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)
+      vite: 8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)
     optional: true
 
   '@vitest/pretty-format@4.1.11':
@@ -14531,12 +14485,12 @@ snapshots:
       parent-module: 1.0.1
       resolve-from: 4.0.0
 
-  impound@1.2.1(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)):
+  impound@1.2.1(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)):
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       es-module-lexer: 3.0.5
       pathe: 2.0.3
-      unplugin: 3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+      unplugin: 3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       unplugin-utils: 0.3.2
     transitivePeerDependencies:
       - '@farmfe/core'
@@ -14845,7 +14799,6 @@ snapshots:
       lightningcss-linux-x64-musl: 1.33.0
       lightningcss-win32-arm64-msvc: 1.33.0
       lightningcss-win32-x64-msvc: 1.33.0
-    optional: true
 
   lilconfig@2.1.0: {}
 
@@ -15156,6 +15109,9 @@ snapshots:
 
   nanotar@0.3.0: {}
 
+  napi-windows-process-start-time@0.1.0:
+    optional: true
+
   natural-compare@1.4.0: {}
 
   negotiator@1.0.0: {}
@@ -15185,7 +15141,7 @@ snapshots:
       - '@types/node'
       - babel-plugin-macros
 
-  nitropack@2.13.4(@parcel/watcher@2.5.6)(encoding@0.1.13)(oxc-parser@0.143.0)(rolldown@1.3.4)(srvx@1.0.8)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)):
+  nitropack@2.13.4(@parcel/watcher@2.5.6)(encoding@0.1.13)(oxc-parser@0.143.0)(rolldown@1.3.4)(srvx@1.0.8)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)):
     dependencies:
       '@cloudflare/kv-asset-handler': 0.4.2
       '@rollup/plugin-alias': 6.0.1(rollup@4.69.3)
@@ -15250,7 +15206,7 @@ snapshots:
       uncrypto: 0.1.3
       unctx: 2.5.0
       unenv: 2.0.0-rc.24
-      unimport: 6.4.0(esbuild@0.25.0)(oxc-parser@0.143.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+      unimport: 6.4.0(esbuild@0.25.0)(oxc-parser@0.143.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       unplugin-utils: 0.3.2
       unstorage: 1.17.6(db0@0.3.4)(ioredis@5.11.1)
       untyped: 2.0.0
@@ -15298,7 +15254,7 @@ snapshots:
       - vite
       - webpack
 
-  nitropack@2.14.0(@parcel/watcher@2.5.6)(acorn@8.18.0)(ioredis@5.11.1)(oxc-parser@0.143.0)(rolldown@1.3.4)(srvx@0.11.22)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)):
+  nitropack@2.14.0(@parcel/watcher@2.5.6)(acorn@8.18.0)(ioredis@5.11.1)(oxc-parser@0.143.0)(rolldown@1.3.4)(srvx@0.11.22)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)):
     dependencies:
       '@cloudflare/kv-asset-handler': 0.4.2
       '@rollup/plugin-alias': 6.0.1(rollup@4.69.3)
@@ -15362,7 +15318,7 @@ snapshots:
       uncrypto: 0.1.3
       unctx: 2.5.0
       unenv: 2.0.0-rc.24
-      unimport: 7.0.3(acorn@8.18.0)(esbuild@0.25.0)(oxc-parser@0.143.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+      unimport: 7.0.3(acorn@8.18.0)(esbuild@0.25.0)(oxc-parser@0.143.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       unplugin-utils: 0.3.2
       unstorage: 1.17.6(db0@0.3.4)(ioredis@5.11.1)
       untyped: 2.0.0
@@ -15484,16 +15440,16 @@ snapshots:
     dependencies:
       boolbase: 1.0.0
 
-  nuxt@3.21.11(@oxc-project/types@0.160.0)(@parcel/watcher@2.5.6)(@types/node@24.13.2)(@vue/compiler-sfc@3.5.42)(acorn@8.18.0)(cac@6.7.14)(commander@13.1.0)(confbox@0.3.2)(db0@0.3.4)(dotenv@17.4.2)(esbuild@0.25.0)(eslint@9.39.4(jiti@2.7.0))(giget@3.3.1)(ioredis@5.11.1)(lightningcss@1.33.0)(magicast@0.5.5)(optionator@0.9.4)(rolldown@1.3.4)(rollup-plugin-visualizer@7.3.0(rolldown@1.3.4)(rollup@4.69.3))(rollup@4.69.3)(srvx@0.11.22)(terser@5.51.4)(typescript@5.9.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))(vue-tsc@2.2.12(typescript@5.9.3))(yaml@2.9.0):
+  nuxt@3.21.11(@oxc-project/types@0.160.0)(@parcel/watcher@2.5.6)(@types/node@24.13.2)(@vue/compiler-sfc@3.5.42)(acorn@8.18.0)(cac@6.7.14)(commander@13.1.0)(confbox@0.3.2)(db0@0.3.4)(dotenv@17.4.2)(esbuild@0.25.0)(eslint@9.39.4(jiti@2.7.0))(giget@3.3.1)(ioredis@5.11.1)(magicast@0.5.5)(optionator@0.9.4)(rolldown@1.3.4)(rollup-plugin-visualizer@7.3.0(rolldown@1.3.4)(rollup@4.69.3))(rollup@4.69.3)(srvx@0.11.22)(terser@5.51.4)(typescript@5.9.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vue-tsc@2.2.12(typescript@5.9.3))(yaml@2.9.0):
     dependencies:
-      '@dxup/nuxt': 0.5.11(@nuxt/schema@3.21.11)(confbox@0.3.2)(dotenv@17.4.2)(esbuild@0.25.0)(giget@3.3.1)(jiti@2.7.0)(mlly@1.8.2)(oxc-parser@0.143.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+      '@dxup/nuxt': 0.5.11(@nuxt/schema@3.21.11)(confbox@0.3.2)(dotenv@17.4.2)(esbuild@0.25.0)(giget@3.3.1)(jiti@2.7.0)(mlly@1.8.2)(oxc-parser@0.143.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       '@nuxt/cli': 3.37.0(@nuxt/schema@3.21.11)(@parcel/watcher@2.5.6)(cac@6.7.14)(commander@13.1.0)(magicast@0.5.5)
-      '@nuxt/devtools': 3.3.1(@nuxt/schema@3.21.11)(confbox@0.3.2)(db0@0.3.4)(dotenv@17.4.2)(giget@3.3.1)(ioredis@5.11.1)(jiti@2.7.0)(magic-string@0.30.21)(mlly@1.8.2)(oxc-parser@0.143.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.42(typescript@5.9.3))
+      '@nuxt/devtools': 3.3.1(@nuxt/schema@3.21.11)(confbox@0.3.2)(db0@0.3.4)(dotenv@17.4.2)(giget@3.3.1)(ioredis@5.11.1)(jiti@2.7.0)(magic-string@0.30.21)(mlly@1.8.2)(oxc-parser@0.143.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)))(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.42(typescript@5.9.3))
       '@nuxt/kit': 3.21.11(magicast@0.5.5)
-      '@nuxt/nitro-server': 3.21.11(@parcel/watcher@2.5.6)(acorn@8.18.0)(db0@0.3.4)(esbuild@0.25.0)(ioredis@5.11.1)(magicast@0.5.5)(nuxt@3.21.11(@oxc-project/types@0.160.0)(@parcel/watcher@2.5.6)(@types/node@24.13.2)(@vue/compiler-sfc@3.5.42)(acorn@8.18.0)(cac@6.7.14)(commander@13.1.0)(confbox@0.3.2)(db0@0.3.4)(dotenv@17.4.2)(esbuild@0.25.0)(eslint@9.39.4(jiti@2.7.0))(giget@3.3.1)(ioredis@5.11.1)(lightningcss@1.33.0)(magicast@0.5.5)(optionator@0.9.4)(rolldown@1.3.4)(rollup-plugin-visualizer@7.3.0(rolldown@1.3.4)(rollup@4.69.3))(rollup@4.69.3)(srvx@0.11.22)(terser@5.51.4)(typescript@5.9.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))(vue-tsc@2.2.12(typescript@5.9.3))(yaml@2.9.0))(oxc-parser@0.143.0)(rolldown@1.3.4)(rollup@4.69.3)(srvx@0.11.22)(typescript@5.9.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+      '@nuxt/nitro-server': 3.21.11(@parcel/watcher@2.5.6)(acorn@8.18.0)(db0@0.3.4)(esbuild@0.25.0)(ioredis@5.11.1)(magicast@0.5.5)(nuxt@3.21.11(@oxc-project/types@0.160.0)(@parcel/watcher@2.5.6)(@types/node@24.13.2)(@vue/compiler-sfc@3.5.42)(acorn@8.18.0)(cac@6.7.14)(commander@13.1.0)(confbox@0.3.2)(db0@0.3.4)(dotenv@17.4.2)(esbuild@0.25.0)(eslint@9.39.4(jiti@2.7.0))(giget@3.3.1)(ioredis@5.11.1)(magicast@0.5.5)(optionator@0.9.4)(rolldown@1.3.4)(rollup-plugin-visualizer@7.3.0(rolldown@1.3.4)(rollup@4.69.3))(rollup@4.69.3)(srvx@0.11.22)(terser@5.51.4)(typescript@5.9.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vue-tsc@2.2.12(typescript@5.9.3))(yaml@2.9.0))(oxc-parser@0.143.0)(rolldown@1.3.4)(rollup@4.69.3)(srvx@0.11.22)(typescript@5.9.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       '@nuxt/schema': 3.21.11
       '@nuxt/telemetry': 2.9.2(@nuxt/kit@3.21.11(magicast@0.5.5))
-      '@nuxt/vite-builder': 3.21.11(@types/node@24.13.2)(eslint@9.39.4(jiti@2.7.0))(lightningcss@1.33.0)(magicast@0.5.5)(nuxt@3.21.11(@oxc-project/types@0.160.0)(@parcel/watcher@2.5.6)(@types/node@24.13.2)(@vue/compiler-sfc@3.5.42)(acorn@8.18.0)(cac@6.7.14)(commander@13.1.0)(confbox@0.3.2)(db0@0.3.4)(dotenv@17.4.2)(esbuild@0.25.0)(eslint@9.39.4(jiti@2.7.0))(giget@3.3.1)(ioredis@5.11.1)(lightningcss@1.33.0)(magicast@0.5.5)(optionator@0.9.4)(rolldown@1.3.4)(rollup-plugin-visualizer@7.3.0(rolldown@1.3.4)(rollup@4.69.3))(rollup@4.69.3)(srvx@0.11.22)(terser@5.51.4)(typescript@5.9.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))(vue-tsc@2.2.12(typescript@5.9.3))(yaml@2.9.0))(optionator@0.9.4)(rolldown@1.3.4)(rollup-plugin-visualizer@7.3.0(rolldown@1.3.4)(rollup@4.69.3))(rollup@4.69.3)(terser@5.51.4)(typescript@5.9.3)(vue-tsc@2.2.12(typescript@5.9.3))(vue@3.5.42(typescript@5.9.3))(yaml@2.9.0)
+      '@nuxt/vite-builder': 3.21.11(@types/node@24.13.2)(esbuild@0.25.0)(eslint@9.39.4(jiti@2.7.0))(magicast@0.5.5)(nuxt@3.21.11(@oxc-project/types@0.160.0)(@parcel/watcher@2.5.6)(@types/node@24.13.2)(@vue/compiler-sfc@3.5.42)(acorn@8.18.0)(cac@6.7.14)(commander@13.1.0)(confbox@0.3.2)(db0@0.3.4)(dotenv@17.4.2)(esbuild@0.25.0)(eslint@9.39.4(jiti@2.7.0))(giget@3.3.1)(ioredis@5.11.1)(magicast@0.5.5)(optionator@0.9.4)(rolldown@1.3.4)(rollup-plugin-visualizer@7.3.0(rolldown@1.3.4)(rollup@4.69.3))(rollup@4.69.3)(srvx@0.11.22)(terser@5.51.4)(typescript@5.9.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vue-tsc@2.2.12(typescript@5.9.3))(yaml@2.9.0))(optionator@0.9.4)(rolldown@1.3.4)(rollup-plugin-visualizer@7.3.0(rolldown@1.3.4)(rollup@4.69.3))(rollup@4.69.3)(terser@5.51.4)(typescript@5.9.3)(vue-tsc@2.2.12(typescript@5.9.3))(vue@3.5.42(typescript@5.9.3))(yaml@2.9.0)
       '@unhead/vue': 2.1.19(vue@3.5.42(typescript@5.9.3))
       '@vue/shared': 3.5.47
       c12: 3.3.4(magicast@0.5.5)
@@ -15510,7 +15466,7 @@ snapshots:
       h3: 1.15.11
       hookable: 5.5.3
       ignore: 7.0.17
-      impound: 1.2.1(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+      impound: 1.2.1(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       jiti: 2.7.0
       klona: 2.0.6
       knitwork: 1.3.0
@@ -15537,8 +15493,8 @@ snapshots:
       ultrahtml: 1.7.0
       uncrypto: 0.1.3
       unctx: 2.5.0
-      unimport: 6.4.0(esbuild@0.25.0)(oxc-parser@0.143.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
-      unplugin: 3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+      unimport: 6.4.0(esbuild@0.25.0)(oxc-parser@0.143.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
+      unplugin: 3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       unplugin-vue-router: 0.19.2(@vue/compiler-sfc@3.5.42)(vue-router@4.6.4(vue@3.5.42(typescript@5.9.3)))(vue@3.5.42(typescript@5.9.3))
       untyped: 2.0.0
       vue: 3.5.42(typescript@5.9.3)
@@ -15590,7 +15546,6 @@ snapshots:
       - idb-keyval
       - ioredis
       - less
-      - lightningcss
       - magicast
       - meow
       - mysql2
@@ -15636,6 +15591,8 @@ snapshots:
     optional: true
 
   obug@2.1.4: {}
+
+  obug@3.0.0: {}
 
   ofetch@1.5.1:
     dependencies:
@@ -16343,7 +16300,6 @@ snapshots:
       '@rolldown/binding-wasm32-wasi': 1.3.4
       '@rolldown/binding-win32-arm64-msvc': 1.3.4
       '@rolldown/binding-win32-x64-msvc': 1.3.4
-    optional: true
 
   rollup-plugin-visualizer@7.3.0(rolldown@1.3.4)(rollup@4.69.3):
     dependencies:
@@ -17190,19 +17146,19 @@ snapshots:
       magic-string: 0.30.21
       unplugin: 2.3.11
 
-  unctx@3.0.1(magic-string@0.30.21)(oxc-parser@0.143.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))):
+  unctx@3.0.1(magic-string@0.30.21)(oxc-parser@0.143.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))):
     optionalDependencies:
       magic-string: 0.30.21
       oxc-parser: 0.143.0
       rolldown: 1.3.4
-      unplugin: 3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+      unplugin: 3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
 
-  unctx@3.0.1(magic-string@1.4.5)(oxc-parser@0.143.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))):
+  unctx@3.0.1(magic-string@1.4.5)(oxc-parser@0.143.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))):
     optionalDependencies:
       magic-string: 1.4.5
       oxc-parser: 0.143.0
       rolldown: 1.3.4
-      unplugin: 3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+      unplugin: 3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
 
   undici-types@5.28.4: {}
 
@@ -17237,7 +17193,7 @@ snapshots:
 
   unicorn-magic@0.4.0: {}
 
-  unimport@6.4.0(esbuild@0.25.0)(oxc-parser@0.143.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)):
+  unimport@6.4.0(esbuild@0.25.0)(oxc-parser@0.143.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)):
     dependencies:
       acorn: 8.18.0
       escape-string-regexp: 5.0.0
@@ -17251,7 +17207,7 @@ snapshots:
       scule: 1.3.0
       strip-literal: 4.0.0
       tinyglobby: 0.2.17
-      unplugin: 3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+      unplugin: 3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       unplugin-utils: 0.3.2
     optionalDependencies:
       oxc-parser: 0.143.0
@@ -17267,7 +17223,7 @@ snapshots:
       - vite
       - webpack
 
-  unimport@7.0.3(acorn@8.18.0)(esbuild@0.25.0)(oxc-parser@0.143.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)):
+  unimport@7.0.3(acorn@8.18.0)(esbuild@0.25.0)(oxc-parser@0.143.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)):
     dependencies:
       escape-string-regexp: 5.0.0
       estree-walker: 3.0.3
@@ -17280,7 +17236,7 @@ snapshots:
       scule: 1.3.0
       strip-literal: 4.0.0
       tinyglobby: 0.2.17
-      unplugin: 3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+      unplugin: 3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       unplugin-utils: 0.3.2
     optionalDependencies:
       acorn: 8.18.0
@@ -17363,7 +17319,7 @@ snapshots:
       picomatch: 4.0.7
       webpack-virtual-modules: 0.6.2
 
-  unplugin@3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)):
+  unplugin@3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)):
     dependencies:
       '@jridgewell/remapping': 2.3.5
       '@rolldown/pluginutils': 1.1.1
@@ -17373,7 +17329,7 @@ snapshots:
       esbuild: 0.25.0
       rolldown: 1.3.4
       rollup: 4.69.3
-      vite: 6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)
+      vite: 8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)
 
   unrouting@0.3.3:
     dependencies:
@@ -17477,7 +17433,7 @@ snapshots:
       '@types/unist': 3.0.3
       vfile-message: 4.0.3
 
-  vinxi@0.5.11(@parcel/watcher@2.5.6)(@types/node@24.13.2)(db0@0.3.4)(encoding@0.1.13)(ioredis@5.11.1)(jiti@2.7.0)(lightningcss@1.33.0)(oxc-parser@0.143.0)(rolldown@1.3.4)(srvx@1.0.8)(terser@5.51.4)(yaml@2.9.0):
+  vinxi@0.5.11(@parcel/watcher@2.5.6)(@types/node@24.13.2)(db0@0.3.4)(encoding@0.1.13)(ioredis@5.11.1)(jiti@2.7.0)(oxc-parser@0.143.0)(rolldown@1.3.4)(srvx@1.0.8)(terser@5.51.4)(yaml@2.9.0):
     dependencies:
       '@babel/core': 7.29.7
       '@babel/plugin-syntax-jsx': 7.29.7(@babel/core@7.29.7)
@@ -17498,7 +17454,7 @@ snapshots:
       hookable: 5.5.3
       http-proxy: 1.18.1
       micromatch: 4.0.8
-      nitropack: 2.13.4(@parcel/watcher@2.5.6)(encoding@0.1.13)(oxc-parser@0.143.0)(rolldown@1.3.4)(srvx@1.0.8)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+      nitropack: 2.13.4(@parcel/watcher@2.5.6)(encoding@0.1.13)(oxc-parser@0.143.0)(rolldown@1.3.4)(srvx@1.0.8)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       node-fetch-native: 1.6.7
       path-to-regexp: 6.3.0
       pathe: 1.1.2
@@ -17511,7 +17467,7 @@ snapshots:
       unctx: 2.5.0
       unenv: 1.10.0
       unstorage: 1.17.5(db0@0.3.4)(ioredis@5.11.1)
-      vite: 6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)
+      vite: 8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)
       zod: 4.6.7
     transitivePeerDependencies:
       - '@azure/app-configuration'
@@ -17535,6 +17491,7 @@ snapshots:
       - '@vercel/blob'
       - '@vercel/functions'
       - '@vercel/kv'
+      - '@vitejs/devtools'
       - aws4fetch
       - bare-abort-controller
       - bare-buffer
@@ -17548,7 +17505,6 @@ snapshots:
       - ioredis
       - jiti
       - less
-      - lightningcss
       - mysql2
       - oxc-parser
       - react-native-b4a
@@ -17568,28 +17524,29 @@ snapshots:
       - xml2js
       - yaml
 
-  vite-dev-rpc@2.0.0(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)):
+  vite-dev-rpc@2.0.0(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)):
     dependencies:
       birpc: 4.0.0
-      vite: 6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)
-      vite-hot-client: 2.2.0(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+      vite: 8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)
+      vite-hot-client: 2.2.0(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
 
-  vite-hot-client@2.2.0(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)):
+  vite-hot-client@2.2.0(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)):
     dependencies:
-      vite: 6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)
+      vite: 8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)
 
-  vite-node@5.3.0(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0):
+  vite-node@5.3.0(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0):
     dependencies:
       cac: 6.7.14
       es-module-lexer: 2.3.1
       obug: 2.1.4
       pathe: 2.0.3
-      vite: 6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)
+      vite: 8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)
     transitivePeerDependencies:
       - '@types/node'
+      - '@vitejs/devtools'
+      - esbuild
       - jiti
       - less
-      - lightningcss
       - sass
       - sass-embedded
       - stylus
@@ -17598,7 +17555,7 @@ snapshots:
       - tsx
       - yaml
 
-  vite-plugin-checker@0.14.5(eslint@9.39.4(jiti@2.7.0))(optionator@0.9.4)(typescript@5.9.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))(vue-tsc@2.2.12(typescript@5.9.3)):
+  vite-plugin-checker@0.14.5(eslint@9.39.4(jiti@2.7.0))(optionator@0.9.4)(typescript@5.9.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vue-tsc@2.2.12(typescript@5.9.3)):
     dependencies:
       '@babel/code-frame': 7.29.7
       chokidar: 5.0.0
@@ -17607,14 +17564,14 @@ snapshots:
       picomatch: 4.0.7
       proper-lockfile: 4.1.2
       tiny-invariant: 1.3.3
-      vite: 6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)
+      vite: 8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)
     optionalDependencies:
       eslint: 9.39.4(jiti@2.7.0)
       optionator: 0.9.4
       typescript: 5.9.3
       vue-tsc: 2.2.12(typescript@5.9.3)
 
-  vite-plugin-inspect@11.4.1(@nuxt/kit@4.7.1(@nuxt/schema@3.21.11)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@0.30.21)(mlly@1.8.2)(oxc-parser@0.143.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))))(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)):
+  vite-plugin-inspect@11.4.1(@nuxt/kit@4.7.1(@nuxt/schema@3.21.11)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@0.30.21)(mlly@1.8.2)(oxc-parser@0.143.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))))(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)):
     dependencies:
       ansis: 4.3.1
       error-stack-parser-es: 1.0.5
@@ -17624,12 +17581,12 @@ snapshots:
       perfect-debounce: 2.1.0
       sirv: 3.0.2
       unplugin-utils: 0.3.2
-      vite: 6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)
-      vite-dev-rpc: 2.0.0(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+      vite: 8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)
+      vite-dev-rpc: 2.0.0(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
     optionalDependencies:
-      '@nuxt/kit': 4.7.1(@nuxt/schema@3.21.11)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@0.30.21)(mlly@1.8.2)(oxc-parser@0.143.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)))
+      '@nuxt/kit': 4.7.1(@nuxt/schema@3.21.11)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@0.30.21)(mlly@1.8.2)(oxc-parser@0.143.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.25.0)(rolldown@1.3.4)(rollup@4.69.3)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)))
 
-  vite-plugin-solid@2.11.12(@testing-library/jest-dom@6.9.1)(solid-js@1.9.13)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)):
+  vite-plugin-solid@2.11.12(@testing-library/jest-dom@6.9.1)(solid-js@1.9.13)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)):
     dependencies:
       '@babel/core': 7.29.7
       '@types/babel__core': 7.20.5
@@ -17637,60 +17594,60 @@ snapshots:
       merge-anything: 5.1.7
       solid-js: 1.9.13
       solid-refresh: 0.6.3(solid-js@1.9.13)
-      vite: 6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)
-      vitefu: 1.1.3(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+      vite: 8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)
+      vitefu: 1.1.3(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
     optionalDependencies:
       '@testing-library/jest-dom': 6.9.1
     transitivePeerDependencies:
       - supports-color
 
-  vite-plugin-vue-tracer@1.4.0(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.42(typescript@5.9.3)):
+  vite-plugin-vue-tracer@1.4.0(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.42(typescript@5.9.3)):
     dependencies:
       estree-walker: 3.0.3
       exsolve: 1.2.0
       magic-string: 0.30.21
       pathe: 2.0.3
       source-map-js: 1.2.2
-      vite: 6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)
+      vite: 8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)
       vue: 3.5.42(typescript@5.9.3)
 
-  vite@6.4.5(@types/node@20.19.41)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.48.0)(yaml@2.9.0):
+  vite@8.4.1(@types/node@20.19.41)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.48.0)(yaml@2.9.0):
     dependencies:
-      esbuild: 0.25.0
-      fdir: 6.5.0(picomatch@4.0.7)
+      lightningcss: 1.33.0
       picomatch: 4.0.7
       postcss: 8.5.23
-      rollup: 4.69.3
+      rolldown: 1.3.4
       tinyglobby: 0.2.17
     optionalDependencies:
       '@types/node': 20.19.41
+      esbuild: 0.25.0
       fsevents: 2.3.3
       jiti: 2.7.0
-      lightningcss: 1.33.0
+      napi-windows-process-start-time: 0.1.0
       terser: 5.48.0
       yaml: 2.9.0
 
-  vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0):
+  vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0):
     dependencies:
-      esbuild: 0.25.0
-      fdir: 6.5.0(picomatch@4.0.7)
+      lightningcss: 1.33.0
       picomatch: 4.0.7
       postcss: 8.5.23
-      rollup: 4.69.3
+      rolldown: 1.3.4
       tinyglobby: 0.2.17
     optionalDependencies:
       '@types/node': 24.13.2
+      esbuild: 0.25.0
       fsevents: 2.3.3
       jiti: 2.7.0
-      lightningcss: 1.33.0
+      napi-windows-process-start-time: 0.1.0
       terser: 5.51.4
       yaml: 2.9.0
 
-  vitefu@1.1.3(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)):
+  vitefu@1.1.3(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)):
     optionalDependencies:
-      vite: 6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)
+      vite: 8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)
 
-  vitepress@1.6.4(@algolia/client-search@5.52.1)(@types/node@24.13.2)(@types/react@18.3.29)(fuse.js@7.5.0)(jiti@2.7.0)(lightningcss@1.33.0)(postcss@8.5.23)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(search-insights@2.17.3)(terser@5.51.4)(typescript@5.9.3)(yaml@2.9.0):
+  vitepress@1.6.4(@algolia/client-search@5.52.1)(@types/node@24.13.2)(@types/react@18.3.29)(esbuild@0.25.0)(fuse.js@7.5.0)(jiti@2.7.0)(postcss@8.5.23)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(search-insights@2.17.3)(terser@5.51.4)(typescript@5.9.3)(yaml@2.9.0):
     dependencies:
       '@docsearch/css': 3.8.2
       '@docsearch/js': 3.8.2(@algolia/client-search@5.52.1)(@types/react@18.3.29)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(search-insights@2.17.3)
@@ -17699,7 +17656,7 @@ snapshots:
       '@shikijs/transformers': 2.5.0
       '@shikijs/types': 2.5.0
       '@types/markdown-it': 14.1.2
-      '@vitejs/plugin-vue': 5.2.4(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.42(typescript@5.9.3))
+      '@vitejs/plugin-vue': 5.2.4(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.42(typescript@5.9.3))
       '@vue/devtools-api': 7.7.9
       '@vue/shared': 3.5.41
       '@vueuse/core': 12.8.2(typescript@5.9.3)
@@ -17708,7 +17665,7 @@ snapshots:
       mark.js: 8.11.1
       minisearch: 7.2.0
       shiki: 2.5.0
-      vite: 6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)
+      vite: 8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)
       vue: 3.5.42(typescript@5.9.3)
     optionalDependencies:
       postcss: 8.5.23
@@ -17716,16 +17673,17 @@ snapshots:
       - '@algolia/client-search'
       - '@types/node'
       - '@types/react'
+      - '@vitejs/devtools'
       - async-validator
       - axios
       - change-case
       - drauu
+      - esbuild
       - fuse.js
       - idb-keyval
       - jiti
       - jwt-decode
       - less
-      - lightningcss
       - nprogress
       - qrcode
       - react
@@ -17742,10 +17700,10 @@ snapshots:
       - universal-cookie
       - yaml
 
-  vitest@4.1.11(@types/node@20.19.41)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@6.4.5(@types/node@20.19.41)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.48.0)(yaml@2.9.0)):
+  vitest@4.1.11(@types/node@20.19.41)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@8.4.1(@types/node@20.19.41)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.48.0)(yaml@2.9.0)):
     dependencies:
       '@vitest/expect': 4.1.11
-      '@vitest/mocker': 4.1.11(vite@6.4.5(@types/node@20.19.41)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.48.0)(yaml@2.9.0))
+      '@vitest/mocker': 4.1.11(vite@8.4.1(@types/node@20.19.41)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.48.0)(yaml@2.9.0))
       '@vitest/pretty-format': 4.1.11
       '@vitest/runner': 4.1.11
       '@vitest/snapshot': 4.1.11
@@ -17762,7 +17720,7 @@ snapshots:
       tinyexec: 1.4.0
       tinyglobby: 0.2.17
       tinyrainbow: 3.1.1
-      vite: 6.4.5(@types/node@20.19.41)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.48.0)(yaml@2.9.0)
+      vite: 8.4.1(@types/node@20.19.41)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.48.0)(yaml@2.9.0)
       why-is-node-running: 2.3.0
     optionalDependencies:
       '@types/node': 20.19.41
@@ -17771,10 +17729,10 @@ snapshots:
     transitivePeerDependencies:
       - msw
 
-  vitest@4.1.11(@types/node@24.13.2)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)):
+  vitest@4.1.11(@types/node@24.13.2)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)):
     dependencies:
       '@vitest/expect': 4.1.11
-      '@vitest/mocker': 4.1.11(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+      '@vitest/mocker': 4.1.11(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       '@vitest/pretty-format': 4.1.11
       '@vitest/runner': 4.1.11
       '@vitest/snapshot': 4.1.11
@@ -17791,7 +17749,7 @@ snapshots:
       tinyexec: 1.4.0
       tinyglobby: 0.2.17
       tinyrainbow: 3.1.1
-      vite: 6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)
+      vite: 8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)
       why-is-node-running: 2.3.0
     optionalDependencies:
       '@types/node': 24.13.2
@@ -17800,10 +17758,10 @@ snapshots:
     transitivePeerDependencies:
       - msw
 
-  vitest@4.1.12(@types/node@24.13.2)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)):
+  vitest@4.1.12(@types/node@24.13.2)(@vitest/coverage-v8@4.1.11)(jsdom@25.0.1)(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)):
     dependencies:
       '@vitest/expect': 4.1.12
-      '@vitest/mocker': 4.1.12(vite@6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0))
+      '@vitest/mocker': 4.1.12(vite@8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       '@vitest/pretty-format': 4.1.12
       '@vitest/runner': 4.1.12
       '@vitest/snapshot': 4.1.12
@@ -17820,7 +17778,7 @@ snapshots:
       tinyexec: 1.4.0
       tinyglobby: 0.2.17
       tinyrainbow: 3.1.1
-      vite: 6.4.5(@types/node@24.13.2)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.0)
+      vite: 8.4.1(@types/node@24.13.2)(esbuild@0.25.0)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)
       why-is-node-running: 2.3.0
     optionalDependencies:
       '@types/node': 24.13.2

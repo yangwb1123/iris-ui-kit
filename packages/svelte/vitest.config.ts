@@ -16,6 +16,10 @@ export default defineConfig({
     // `render()` cannot consume the client build, so exclude it here.
     exclude: [
       'src/hydration.test.ts',
+      'src/primitives/table/scroll-to-top.ssr.test.ts',
+      'src/primitives/table/persist-state-ssr.test.ts',
+      'src/primitives/table/formula-tables.ssr.test.ts',
+      'src/primitives/icon/IrisIcon.ssr.test.ts',
       'src/provider/ControlLayout.ssr.test.ts',
       'src/provider/ComponentSize.hydration.test.ts',
       'src/primitives/table/undo.ssr.test.ts',

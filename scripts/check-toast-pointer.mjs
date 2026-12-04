@@ -12,9 +12,11 @@ const require = createRequire(join(root, 'packages/svelte/package.json'))
 const { createServer } = await import(pathToFileURL(require.resolve('vite')).href)
 const pluginDirectory = join(root, 'packages/svelte/node_modules/@sveltejs/vite-plugin-svelte')
 const pluginManifest = JSON.parse(readFileSync(join(pluginDirectory, 'package.json'), 'utf8'))
-const { svelte } = await import(
-  pathToFileURL(join(pluginDirectory, pluginManifest.exports['.'].import.default)).href
-)
+const rootExport = pluginManifest.exports['.']
+const pluginEntry =
+  rootExport.import?.default ?? rootExport.import ?? rootExport.default ?? rootExport
+if (typeof pluginEntry !== 'string') throw new Error('Unsupported vite-plugin-svelte export map')
+const { svelte } = await import(pathToFileURL(join(pluginDirectory, pluginEntry)).href)
 const frameworks = ['vue', 'react', 'solid', 'svelte']
 const boot = `
   const expose = api => {

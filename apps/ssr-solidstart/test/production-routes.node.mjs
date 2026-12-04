@@ -65,7 +65,7 @@ before(
 
     const port = await freePort()
     baseUrl = `http://127.0.0.1:${port}`
-    appServer = spawn(process.execPath, ['.output/server/index.mjs'], {
+    appServer = spawn(process.execPath, ['scripts/serve.mjs'], {
       cwd: appRoot,
       env: {
         ...process.env,

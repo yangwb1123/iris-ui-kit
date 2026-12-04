@@ -785,6 +785,9 @@ importers:
       solid-js:
         specifier: 1.9.15
         version: 1.9.15
+      srvx:
+        specifier: ^0.12.4
+        version: 0.12.8
     devDependencies:
       typescript:
         specifier: 5.9.3

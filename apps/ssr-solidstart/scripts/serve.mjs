@@ -1,3 +1,4 @@
+import process from 'node:process'
 import { serve } from 'srvx'
 import handler from '../dist/server/entry-server.js'
 

@@ -5,7 +5,7 @@ import CountdownFeedbackHarness from './CountdownFeedbackHarness.svelte'
 import IrisCountdown from './IrisCountdown.svelte'
 
 beforeEach(() => {
-  vi.useFakeTimers()
+  vi.useFakeTimers({ toFake: ['setInterval', 'clearInterval', 'Date'] })
   vi.setSystemTime(1000)
 })
 afterEach(() => {

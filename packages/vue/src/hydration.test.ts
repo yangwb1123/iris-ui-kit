@@ -1,4 +1,4 @@
-import { describe, it, expect } from 'vitest'
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 // Real SSR + hydration test (ROADMAP v3 R8, Vue side).
 //
 // The sibling `ssr.test.ts` only proves components render to a *string* in a
@@ -26,7 +26,6 @@ import { describe, it, expect } from 'vitest'
 //   The summary is guarded by a *module-global* flag (`hasLoggedMismatchError`)
 //   so it only ever fires once per process — therefore the reliable, per-case
 //   signal is the `console.warn` path, which we spy on and assert against.
-import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { createSSRApp, h, type VNode } from 'vue'
 import { renderToString } from '@vue/server-renderer'
 

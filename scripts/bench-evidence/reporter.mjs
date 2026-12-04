@@ -85,7 +85,7 @@ export default class EvidenceReporter {
     this.expected = JSON.parse(process.env.IRIS_BENCH_CASES)
     this.persisted = new Set()
     this.total = 0
-    if (context.version !== '4.1.11') throw new Error('Unreviewed Vitest reporter version')
+    if (!['4.1.11', '4.1.12'].includes(context.version)) throw new Error('Unreviewed Vitest reporter version')
   }
 
   onTestCaseResult(testCase) {

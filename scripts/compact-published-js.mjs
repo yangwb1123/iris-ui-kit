@@ -52,7 +52,7 @@ export async function compactJavaScript(code, filename, inputMap) {
       },
       ...(inputMap !== undefined
         ? {
-            sourceMap: { content: inputMap, filename, url: filename + '.map' },
+            sourceMap: { content: inputMap, filename, url: filename + '.map', includeSources: true },
           }
         : {}),
     },

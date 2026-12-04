@@ -1,7 +1,6 @@
 import * as React from 'react'
-import { describe, expect, it, vi } from 'vitest'
+import { afterEach, describe, expect, it, vi } from 'vitest'
 import { render, fireEvent, cleanup } from '@testing-library/react'
-import { afterEach } from 'vitest'
 import { useDismiss, type UseDismissOptions } from './useDismiss'
 
 afterEach(cleanup)

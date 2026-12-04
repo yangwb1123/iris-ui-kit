@@ -1,4 +1,4 @@
-import { describe, it, expect, vi } from 'vitest'
+import { describe, expect, it, vi } from 'vitest'
 // @vitest-environment node
 //
 // Server-side rendering smoke harness (ROADMAP #1, Vue side — mirrors
@@ -14,7 +14,6 @@ import { describe, it, expect, vi } from 'vitest'
 //      that drifted server vs client and broke hydration + ARIA links.
 //   3. ARIA associations (`for` / `aria-describedby`) survive SSR with matching
 //      ids, so screen-reader wiring is intact before hydration.
-import { describe, expect, it } from 'vitest'
 import { createSSRApp, defineComponent, h, type VNode } from 'vue'
 import { renderToString } from '@vue/server-renderer'
 

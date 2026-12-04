@@ -24,14 +24,14 @@ overrides:
   # All X509 classes and their decorators must share the same schema storage.
   '@peculiar/x509>@peculiar/asn1-schema': '2.10.0'
   '@simple-git/argv-parser@<2.0.1': '2.0.1'
-  '@sveltejs/kit': '2.70.2'
+  '@sveltejs/kit': '3.1.1'
   '@vue/server-renderer': '3.5.42'
   '@xmldom/xmldom@^0.8.0': '0.8.15'
   '@xmldom/xmldom@^0.9.0': '0.9.12'
   'baseline-browser-mapping@<2.11.0': '2.11.12'
   'brace-expansion': '5.0.12'
   'browserslist@<4.28.7': '4.28.7'
-  'cookie': '0.7.2'
+  'cookie': '2.0.2'
   cross-spawn@>=7.0.0 <7.1.0: '>=7.1.0'
   'devalue@<5.9.3': '5.9.3'
   body-parser@>=2.0.0 <2.4.0: '>=2.4.0'
@@ -57,14 +57,14 @@ overrides:
   'minimatch': '11.0.8'
   'nanoid@>=4.0.0 <5.1.16': '>=5.1.16'
   'next': '15.5.29'
-  'nuxt': '3.21.11'
+  'nuxt': '4.6.4'
   'postcss': '8.5.23'
   'postcss-selector-parser@<7.1.6': '7.1.6'
   'proxy-addr@>=1.1.0 <2.0.8': '2.0.8'
   # Retain ManyPkg v1's root API. The YAML reader's v2 keeps async/sync reads
   # but uses js-yaml 4, removing argparse 1/sprintf-js from workspace discovery.
   'read-yaml-file@^1.1.0': '2.1.0'
-  seroval: '1.6.11'
+  'seroval': '1.8.1'
   zod: '4.6.7'
   tar: '8.0.2'
   'sharp': '0.35.5'
@@ -87,6 +87,15 @@ overrides:
   'vue': '3.5.42'
   '@testing-library/svelte': '5.4.2'
   '@sveltejs/vite-plugin-svelte': '7.3.3'
+  '@nuxt/schema': '4.6.4'
+  '@nuxt/vite-builder': '4.6.3'
+  '@solidjs/start>h3': '2.0.8'
+  'solid-js': '1.9.15'
+  '@vitejs/plugin-react': '6.3.1'
+  '@vitejs/plugin-vue': '6.1.1'
+  'vitest': '4.1.12'
+  '@vitest/mocker': '4.1.12'
+  'terser': '5.51.4'
 packageExtensions:
   '@changesets/config@3.1.4':
     dependencies:
@@ -94,10 +103,6 @@ packageExtensions:
   'listhen@1.10.1':
     dependencies:
       '@iris-ui-kit/dev-certificate': 'workspace:*'
-  '@vinxi/listhen@1.5.6':
-    dependencies:
-      '@iris-ui-kit/dev-certificate': 'workspace:*'
 patchedDependencies:
   '@changesets/config@3.1.4': patches/@changesets__config@3.1.4.patch
   'listhen@1.10.1': patches/listhen@1.10.1.patch
-  '@vinxi/listhen@1.5.6': patches/@vinxi__listhen@1.5.6.patch

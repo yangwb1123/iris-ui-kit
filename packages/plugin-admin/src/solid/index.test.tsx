@@ -1,7 +1,6 @@
-import { afterEach, describe, expect, it } from 'vitest'
+import { afterEach, describe, expect, it, vi } from 'vitest'
 import { cleanup, render, fireEvent, waitFor, within } from '@solidjs/testing-library'
 import { createSignal } from 'solid-js'
-import { vi } from 'vitest'
 import { IrisAdminApp } from './index'
 import type { AdminAppSchema } from '../core'
 

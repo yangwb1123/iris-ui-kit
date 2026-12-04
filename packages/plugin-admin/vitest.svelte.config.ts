@@ -15,5 +15,6 @@ export default defineConfig({
   test: {
     environment: 'jsdom',
     include: ['src/svelte/**/*.test.ts'],
+    exclude: ['src/svelte/**/*.ssr.test.ts'],
   },
 })

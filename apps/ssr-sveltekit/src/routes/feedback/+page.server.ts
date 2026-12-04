@@ -1,5 +1,5 @@
 import { fail } from '@sveltejs/kit'
-import { validateFeedback } from '$lib/server/feedback'
+import { validateFeedback } from '#lib/server/feedback'
 import type { Actions } from './$types'
 
 export const actions = {

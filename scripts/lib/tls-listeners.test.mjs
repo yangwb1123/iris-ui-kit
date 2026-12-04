@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import { execFileSync } from 'node:child_process'
-import { mkdtempSync, readFileSync, realpathSync, rmSync, writeFileSync } from 'node:fs'
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { get } from 'node:https'
 import { createRequire } from 'node:module'
 import { tmpdir } from 'node:os'
@@ -11,14 +11,8 @@ import { pathToFileURL } from 'node:url'
 const nuxtApp = createRequire(new URL('../../apps/ssr-nuxt/package.json', import.meta.url))
 const nuxt = createRequire(nuxtApp.resolve('nuxt/package.json'))
 const cli = createRequire(nuxt.resolve('@nuxt/cli'))
-const vinxi = createRequire(
-  realpathSync(
-    new URL('../../apps/ssr-solidstart/node_modules/vinxi/package.json', import.meta.url),
-  ),
-)
 const consumers = [
   ['Nuxt', cli, 'listhen'],
-  ['Vinxi', vinxi, '@vinxi/listhen'],
 ]
 
 function request(port, ca, rejectUnauthorized = true) {

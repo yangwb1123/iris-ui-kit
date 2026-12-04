@@ -38,7 +38,7 @@
   "sideEffects": false,
   "scripts": {
     "build": "node ../../scripts/clean-plugin-dist.mjs && tsup && svelte-package -i src/svelte -o dist/svelte --tsconfig tsconfig.svelte.json && node ../../scripts/prune-package-dist.mjs dist/svelte",
-    "test": "vitest run -c vitest.main.config.ts && vitest run -c vitest.solid.config.ts && vitest run -c vitest.svelte.config.ts",
+    "test": "vitest run -c vitest.main.config.ts && vitest run -c vitest.solid.config.ts && vitest run -c vitest.svelte.config.ts && vitest run -c vitest.svelte-ssr.config.ts",
     "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.solid.json --noEmit && svelte-check --tsconfig ./tsconfig.svelte.json",
     "lint": "eslint src",
     "clean": "rm -rf dist .turbo .svelte-kit"

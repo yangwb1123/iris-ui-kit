@@ -10,6 +10,9 @@ on:
 # Never automatically replay a failed/unknown release. Inspect its receipt first.
 concurrency: release-${{ github.event.workflow_run.head_branch }}
 
+env:
+  NODE_OPTIONS: --max-old-space-size=8192
+
 jobs:
   release:
     # Explicitly approve this exact versioned SHA and source digest only after

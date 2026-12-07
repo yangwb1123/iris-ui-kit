@@ -11,16 +11,16 @@
   },
   "dependenciesByFramework": {
     "react": {
-      "@iris-ui-kit/react": "^0.5.0"
+      "@iris-ui-kit/react": "^0.5.1"
     },
     "vue": {
-      "@iris-ui-kit/vue": "^0.4.0"
+      "@iris-ui-kit/vue": "^0.4.1"
     },
     "solid": {
-      "@iris-ui-kit/solid": "^0.4.0"
+      "@iris-ui-kit/solid": "^0.4.1"
     },
     "svelte": {
-      "@iris-ui-kit/svelte": "^0.4.0"
+      "@iris-ui-kit/svelte": "^0.4.1"
     }
   },
   "files": [

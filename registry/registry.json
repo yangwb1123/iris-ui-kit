@@ -9,7 +9,7 @@
       "version": "1.0.0",
       "description": "Stable admin layout with persistent preferences, tabs, horizontal/sidebar navigation, and static page imports.",
       "url": "./items/admin-layout.json",
-      "integrity": "sha256-9888ff4f1d7482021b46f6e057549d2efe2d9e0c9f495b543de991f29c23cacf",
+      "integrity": "sha256-130d53571a0e80229aa098a6c1e9ac1e8da69882b62b3d362ede64874596b124",
       "frameworks": ["react", "vue", "solid", "svelte"]
     }
   ]

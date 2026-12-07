@@ -1,5 +1,13 @@
 # @iris-ui-kit/mcp
 
+## 0.1.2
+
+### Patch Changes
+
+- Bump already-published versions so the whole release graph is immutable-safe.
+- Updated dependencies
+  - @iris-ui-kit/manifest@0.2.2
+
 ## 0.1.1
 
 ### Patch Changes

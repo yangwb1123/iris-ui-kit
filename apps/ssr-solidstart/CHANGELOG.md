@@ -1,5 +1,14 @@
 # ssr-solidstart
 
+## 0.0.7
+
+### Patch Changes
+
+- Updated dependencies
+  - @iris-ui-kit/tokens@0.3.2
+  - @iris-ui-kit/solid@0.4.1
+  - @iris-ui-kit/theme@0.3.4
+
 ## 0.0.6
 
 ### Patch Changes

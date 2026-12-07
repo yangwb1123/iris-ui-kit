@@ -1,5 +1,11 @@
 # @iris-ui-kit/manifest
 
+## 0.2.2
+
+### Patch Changes
+
+- Bump already-published versions so the whole release graph is immutable-safe.
+
 ## 0.2.1
 
 ### Patch Changes

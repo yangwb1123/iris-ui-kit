@@ -1,5 +1,13 @@
 # @iris-ui-kit/skins
 
+## 0.1.4
+
+### Patch Changes
+
+- Updated dependencies
+  - @iris-ui-kit/tokens@0.3.2
+  - @iris-ui-kit/theme@0.3.4
+
 ## 0.1.3
 
 ### Patch Changes

@@ -1,5 +1,12 @@
 # @iris-ui-kit/theme
 
+## 0.3.4
+
+### Patch Changes
+
+- Updated dependencies
+  - @iris-ui-kit/tokens@0.3.2
+
 ## 0.3.3
 
 ### Patch Changes

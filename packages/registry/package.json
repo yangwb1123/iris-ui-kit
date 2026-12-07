@@ -1,6 +1,6 @@
 {
   "name": "@iris-ui-kit/registry",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Typed source registry and declarative marketplace contracts for Iris UI",
   "license": "MIT",
   "type": "module",

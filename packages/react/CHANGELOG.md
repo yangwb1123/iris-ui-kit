@@ -1,5 +1,14 @@
 # @iris-ui-kit/react
 
+## 0.5.1
+
+### Patch Changes
+
+- Updated dependencies
+  - @iris-ui-kit/tokens@0.3.2
+  - @iris-ui-kit/skins@0.1.4
+  - @iris-ui-kit/theme@0.3.4
+
 ## 0.5.0
 
 ### Minor Changes

@@ -1,5 +1,13 @@
 # @iris-ui-kit/marketplace
 
+## 0.1.5
+
+### Patch Changes
+
+- Updated dependencies
+  - @iris-ui-kit/registry@0.1.2
+  - @iris-ui-kit/skins@0.1.4
+
 ## 0.1.4
 
 ### Patch Changes

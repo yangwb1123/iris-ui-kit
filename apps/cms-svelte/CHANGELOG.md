@@ -1,5 +1,13 @@
 # cms-svelte
 
+## 0.0.7
+
+### Patch Changes
+
+- Updated dependencies
+  - @iris-ui-kit/tokens@0.3.2
+  - @iris-ui-kit/svelte@0.4.1
+
 ## 0.0.6
 
 ### Patch Changes

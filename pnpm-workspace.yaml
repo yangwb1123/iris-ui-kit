@@ -96,6 +96,7 @@ overrides:
   'vitest': '4.1.12'
   '@vitest/mocker': '4.1.12'
   'terser': '5.51.4'
+  '@playwright/test': '1.61.1'
 packageExtensions:
   '@changesets/config@3.1.4':
     dependencies:

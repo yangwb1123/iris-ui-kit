@@ -242,4 +242,11 @@ export const TABLE_ROW_CSS = `
   white-space: normal !important;
   word-break: break-word;
 }
+
+/* Constrain adaptive rows to the table width so long content wraps instead of
+   widening the grid track (pinned-column rows use max-content for sticky math). */
+[data-iris-table][data-iris-adaptive-height="true"] [role="row"] {
+  width: auto !important;
+  min-width: 100% !important;
+}
 `

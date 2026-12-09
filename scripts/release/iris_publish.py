@@ -114,9 +114,20 @@ def qualify_and_pack(root, stage, output, baseline):
 
 def publish_graph(root, packs, output, receipt, persist):
     already = registry_preflight(root, packs)  # reject ANY conflicting version before the first write
-    username = capture(["npm", "whoami", "--registry=https://registry.npmjs.org"], root, limit=4096).decode().strip()
-    if not re.fullmatch(r"[a-zA-Z0-9_.-]{1,128}", username):
+    raw_identity = capture(
+        ["npm", "whoami", "--registry=https://registry.npmjs.org"], root, limit=4096
+    ).decode()
+    # npm may print config warnings alongside the identity. Accept only the
+    # final line that is a valid npm username; no valid line still fails closed.
+    identity_re = re.compile(r"[a-zA-Z0-9_.-]{1,128}")
+    candidates = []
+    for line in raw_identity.splitlines():
+        candidate = re.sub(r"\x1b\[[0-9;]*m", "", line).strip().strip('"').strip("'")
+        if identity_re.fullmatch(candidate):
+            candidates.append(candidate)
+    if not candidates:
         raise ValueError("Npm publication identity missing/invalid")
+    username = candidates[-1]
     receipt["npm_identity"] = username
     for pack in packs:
         if pack["name"] in already:

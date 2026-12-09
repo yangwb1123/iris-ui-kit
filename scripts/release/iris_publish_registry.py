@@ -131,13 +131,14 @@ def verify_published(root, pack, current):
             raise ValueError(f"Registry artifact content differs: {pack['name']}@{pack['version']}")
 
 
-def reconcile_registry(root, pack, attempts=10, delay=15.0):
+def reconcile_registry(root, pack, attempts=30, delay=15.0):
     """Read the version back within a bounded window after the single external write.
 
-    npm's publish pipeline commits the version asynchronously (observed 55-80s after
-    the CLI returns), so one immediate read-back reports a false unknown. Only the
-    read is retried; the write still happens exactly once and an unconfirmed result
-    after the window remains outcome_unknown, never auto-replayed.
+    npm's publish pipeline commits the version asynchronously (observed 55-80s, and
+    several minutes under load, after the CLI returns), so one immediate read-back
+    reports a false unknown. Only the read is retried; the write still happens
+    exactly once and an unconfirmed result after the 7.5-minute window remains
+    outcome_unknown, never auto-replayed.
     """
     for attempt in range(attempts):
         current = registry_view(root, pack)
